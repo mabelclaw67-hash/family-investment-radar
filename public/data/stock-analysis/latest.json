@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:49:21+00:00",
+  "generatedAt": "2026-12-08T08:07:45+00:00",
   "marketDate": "2026-12-08",
   "watchlistSource": "Google Sheet '11 Stock Analysis' via Apps Script (read-only)",
   "engine": "dsa-adapter (daily_stock_analysis vendored modules + yfinance)",
@@ -24,13 +24,13 @@
     "placeholder": 4
   },
   "rateLimitEvents": 0,
-  "runSeconds": 256.5,
+  "runSeconds": 259.3,
   "aiAnalyzed": 72,
   "newsCovered": 62,
   "thisRunAi": {
     "generated": 30,
     "failed": 0,
-    "skippedOverBudget": 42,
+    "skippedOverBudget": 24,
     "budget": 30
   },
   "stocks": {
@@ -98,7 +98,7 @@
       "changePercent": -2.33,
       "volume": 328936700,
       "marketCap": 3160117772094.7266,
-      "quoteUpdatedAt": "2026-12-08T04:45:04+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:25+00:00",
       "revenue": 361808003072.0,
       "revenueGrowth": 103.2,
       "roe": 117.364,
@@ -106,13 +106,13 @@
       "dividendYield": 0.5807,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:04+00:00",
-      "pe": 14.905467,
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:25+00:00",
+      "pe": 14.056927,
       "forwardPe": 7.881228,
       "peg": 0.17,
       "profitMargin": 62.53,
       "operatingMargin": 66.08,
-      "eps": 8.78,
+      "eps": 9.31,
       "week52High": 243.37,
       "week52Low": 124.5,
       "week52PositionPercent": 5.4,
@@ -123,7 +123,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:04+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:25+00:00"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -189,9 +189,9 @@
       "changePercent": -0.79,
       "volume": 39286000,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:47:30+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:02+00:00",
       "dividendYield": 0.4798,
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:30+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:02+00:00",
       "pe": 24.194117,
       "week52High": 762.86,
       "week52Low": 555.6,
@@ -203,7 +203,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:30+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:02+00:00"
     },
     "VFV.TO": {
       "symbol": "VFV.TO",
@@ -214,28 +214,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "VFV.TO 当前报价约181.30，日跌0.55%，P/E约22.43，股息率约0.89%。在缺乏近期新闻支撑的情况下，价格显示小幅回落，规模化指数型基金对宏观波动的敏感性较高。波动风险存在，需关注市场情绪及宏观因素对股指的传导。",
+        "summary": "VFV.TO 当前价格约182.80，日内下跌0.8%。市盈率约22.6，股息率约0.89%。52周内位置处于中高位（约64.1%）。缺乏近期新闻信息，基本面信息有限，需结合市场情绪与宏观因素留意波动风险。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "全球与区内宏观经济数据变化对股市指数的影响",
-          "VFV跟踪标普500的表现及美国市场波动性变化",
-          "美元走强或利率路径变动对多元化指数ETF的影响",
-          "分红与再投资策略对长期资金流入的潜在影响"
+          "全球宏观经济与美股相关指数走向影响VFV的波动",
+          "汇率波动可能影响以加元计价的ETF回报与美元指数相关性",
+          "投资者对指数化被动投资的资金流向变化",
+          "股息与估值水平在市场波动时的相对吸引力"
         ],
-        "note": "信息不足以判断未来方向，需结合宏观与市场情绪综合评估。",
-        "generatedAt": "2026-11-26T04:49:20+00:00",
+        "note": "信息不足以判断长期趋势，请关注后续新闻与宏观因素。",
+        "generatedAt": "2026-12-08T08:07:44+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 182.8000030517578,
       "change": -1.4799957275390625,
       "changePercent": -0.8,
-      "volume": 223529,
+      "volume": 223500,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:47:23+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:54+00:00",
       "dividendYield": 0.8862,
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:23+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:54+00:00",
       "pe": 22.61446,
       "week52High": 197.83,
       "week52Low": 155.95,
@@ -247,7 +247,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:23+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:54+00:00"
     },
     "HXQ.TO": {
       "symbol": "HXQ.TO",
@@ -258,27 +258,27 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "HXQ.TO 现价约110.21，日涨跌-2.81%，52周位置在中位偏上区间。公开信息缺失，未见盈利、成长、派息等关键指标，近期新闻为空，趋势判断需谨慎。",
+        "summary": "Globl X 纳斯达克100 ETF HXQ.TO 当前价格约108.60，日内下跌约1.46%，52周内位置处于中位段（约46.4%），尚无公开新闻驱动信息。整体信息偏向中性，缺乏盈利、估值等关键指标的公开数据。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "全球科技股波动可能影响纳指相关 ETF",
-          "美股大盘与纳指成分股表现波动",
-          "潜在的市场情绪变化对高科技股ETF的短期影响",
-          "可能的流动性与成交量变化"
+          "纳斯达克100成分股整体表现及科技股估值波动",
+          "全球市场对科技股盈利前景的再评估",
+          "美股相关指数基金的资金流向变动",
+          "宏观经济与利率预期对成长股的影响"
         ],
-        "note": "信息不足以判断长期趋势，需关注日内成交量与后续披露的财务信息。",
-        "generatedAt": "2026-12-05T04:12:30+00:00",
+        "note": "当前缺少PE、ROE、营收等关键财务信息，趋势判断需结合未来披露的季度业绩和分红信息再更新。",
+        "generatedAt": "2026-12-08T08:07:25+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 108.5999984741211,
       "change": -1.6100006103515625,
       "changePercent": -1.46,
-      "volume": 22706,
+      "volume": 22700,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:48:00+00:00",
-      "fundamentalsUpdatedAt": "2026-12-08T04:48:00+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:30+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:30+00:00",
       "week52High": 128.37,
       "week52Low": 91.48,
       "week52PositionPercent": 46.4,
@@ -289,7 +289,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:48:00+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:30+00:00"
     },
     "XIU.TO": {
       "symbol": "XIU.TO",
@@ -317,11 +317,11 @@
       "price": 52.7400016784668,
       "change": -0.21999740600585938,
       "changePercent": -0.42,
-      "volume": 5345935,
+      "volume": 5345900,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:45:50+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:21+00:00",
       "dividendYield": 2.154,
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:50+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:21+00:00",
       "pe": 18.364481,
       "week52High": 55.0,
       "week52Low": 46.02,
@@ -333,7 +333,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:50+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:21+00:00"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -371,25 +371,26 @@
           "url": "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html"
         },
         {
-          "title": "Tesla drops 10% as SpaceX merger talks collapse: Winners and losers",
-          "summary": "Wall Street had two very different reactions to the end of Elon Musk's biggest merger pitch, with Tesla stock plunging in disappointment on the news.",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-07T13:34:47Z",
-          "url": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html"
+          "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
+          "summary": "Cathie Wood's Ark Invest continues to load up on key positions.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-08T06:55:02Z",
+          "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "特斯拉近期股价大幅下跌，日跌幅显著，市场对与SpaceX的潜在合并传闻终止产生冲击，股价与估值水平偏高的前提下趋势偏弱，短期不确定性来自于公司战略整合与资本市场对未来增长的解读。",
-        "trend": "偏空",
+        "summary": "特斯拉近期股价受挫，日内下跌显著，市盈率高企且前瞻性盈利指标一般，营收增速微降；与SpaceX的合并谈判结束可能对公司多元化战略产生影响。新闻提示市场对AI与高增长叙事的关注仍在，但短期波动性上升，需关注并购话题的消失对估值情绪的影响。",
+        "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "SpaceX与特斯拉合并传闻终止的消息影响股价与情绪",
-          "高PE及ForwardPE水平反映市场对增长预期的再评估",
-          "公司营收增速接近0甚至负值对盈利能力的压力"
+          "SpaceX合并谈判正式结束的消息及其对公司资本结构和战略的影响",
+          "行业对AI与高增长叙事的持续关注以及相关资金流向",
+          "Cathie Wood等机构的买入/增持动作可能对短期情绪产生波动",
+          "市场对特斯拉高估值与盈利可持续性的再评估"
         ],
-        "note": "信息显示为新闻事件后的市场反应，未来走向存在不确定性，需关注后续公司披露与行业环境变化。",
-        "generatedAt": "2026-12-08T04:48:15+00:00",
+        "note": "信息来源为公开新闻与财务数据，未来若披露新并购、盈利改善或重大事件，趋势判断可能需要调整。",
+        "generatedAt": "2026-12-08T08:06:45+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -398,7 +399,7 @@
       "changePercent": -9.4,
       "volume": 73427200,
       "marketCap": 1455089235780.944,
-      "quoteUpdatedAt": "2026-12-08T04:45:08+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:29+00:00",
       "revenue": 103569997824.0,
       "revenueGrowth": -0.2,
       "roe": 3.844,
@@ -406,7 +407,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:08+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:29+00:00",
       "pe": 404.52747,
       "forwardPe": 170.48749,
       "peg": 41.87,
@@ -423,7 +424,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:08+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:29+00:00"
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -438,6 +439,13 @@
           "source": "Yahoo Finance Video",
           "publishedAt": "2026-12-07T22:22:10Z",
           "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
+        },
+        {
+          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+          "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
+          "source": "BeInCrypto",
+          "publishedAt": "2026-12-08T05:01:12Z",
+          "url": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/"
         },
         {
           "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
@@ -459,28 +467,21 @@
           "source": "TIKR",
           "publishedAt": "2026-12-07T22:43:07Z",
           "url": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp"
-        },
-        {
-          "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
-          "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry.",
-          "source": "Yahoo Finance Video",
-          "publishedAt": "2026-12-07T22:18:42Z",
-          "url": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "谷歌母公司在AI热潮下呈现相对稳健的盈利指标与成长性，近期资讯聚焦AI生态的资金紧张及云端扩张成本压力，可能对估值与盈利路径带来分歧影响。",
+        "summary": "谷歌母公司GOOGL当前价287.75，日涨1.92%，PE约15，ForwardPE约18.8，营收增速24.7%，ROE高达44%，股息率0.30%。AI相关资金链紧张及云计算、数据中心投资动向，以及 Waymo等业务成本压力可能对盈利节奏产生影响，需关注资本开支与盈利回升路径。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "AI云端支出与融资环境变化可能影响Neocloud相关公司及行业资金流动",
-          "谷歌在AI生态中的市场份额与投资回报潜力，以及Waymo等子公司成本压力传导",
-          "数据中心基建投资趋势及外部资本成本波动对AI基础设施的影响",
-          "宏观利率及关于AI硬件需求的市场情绪变化"
+          "AI云端投资环境变化及资本市场对neocloud支出预期调整",
+          "数据中心和云服务需求与扩张步伐对谷歌盈利影响",
+          "Waymo等业务的成本结构与长期盈利能力变化",
+          "宏观利率变化对科技股估值与资金获取成本的影响"
         ],
-        "note": "信息源涉及多家公司及市场情绪，具体对谷歌的直接影响需结合后续财报和资本开支细节判断。",
-        "generatedAt": "2026-12-08T04:48:58+00:00",
+        "note": "信息源自公开新闻，存在对云端投资与自动驾驶业务成本的不确定性，需结合后续财报及资本开支披露继续观察。",
+        "generatedAt": "2026-12-08T08:07:05+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -489,15 +490,15 @@
       "changePercent": 1.92,
       "volume": 25557200,
       "marketCap": 3537598500000.0,
-      "quoteUpdatedAt": "2026-12-08T04:45:10+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:31+00:00",
       "revenue": 471097999360.0,
       "revenueGrowth": 24.7,
       "roe": 44.286,
       "grossMargin": 60.857,
-      "dividendYield": 0.3753,
+      "dividendYield": 0.3023,
       "reportDate": "2026-09-30",
       "sector": "Communication Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:10+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:31+00:00",
       "pe": 15.02611,
       "forwardPe": 18.81041,
       "peg": 0.51,
@@ -514,7 +515,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:10+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:31+00:00"
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -531,18 +532,11 @@
           "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
         },
         {
-          "title": "Why OpenAI's growth rate is becoming Microsoft's problem",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake.",
-          "source": "Yahoo Finance Video",
-          "publishedAt": "2026-12-07T15:23:50Z",
-          "url": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html"
-        },
-        {
-          "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-          "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down the biggest stories of the market trading day, including the merger between Tesla (TSLA) and SpaceX (SPCX)  that is no longer on the table, according to recently released security filings. Plus, Sozzi's hot takes on Nvidia  (NVDA) and the company's current problems, besides the Jensen Huang scandal. \n\nBrian Sozzi also goes 1-on-1 with Cerence AI CEO Brian Krzanich on the US government taking a 10% stake in Intel (INTC).",
-          "source": "Yahoo Finance Video",
-          "publishedAt": "2026-12-07T15:11:51Z",
-          "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html"
+          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+          "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
+          "source": "BeInCrypto",
+          "publishedAt": "2026-12-08T05:01:12Z",
+          "url": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/"
         },
         {
           "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
@@ -557,21 +551,28 @@
           "source": "Stocktwits",
           "publishedAt": "2026-12-08T02:33:19Z",
           "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB"
+        },
+        {
+          "title": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+          "summary": "Recent reporting highlights investor concern that OpenAI's slower revenue growth and large share of Microsoft's commercial backlog could weigh on Azure demand and future AI-related economics. The key operational issue for Microsoft is concentration risk, since OpenAI reportedly represents about 45% of the firm's commercial AI backlog and roughly a 24% equity stake exposure. This analysis examines how Microsoft's long-term compounding narrative aligns with rising unease over OpenAI...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-08T01:11:47Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "微软当前股价小幅上涨，市盈率约23.9，ForwardPE约18.9，营收增长18.8%，ROE高企。近期行业新闻聚焦AI投入的资金压力及OpenAI增长放缓对微软的影响，市场对 neocloud 高额借贷与融资成本的担忧正在扩散，可能对相关股价形成短期压力与不确定性。",
+        "summary": "微软仍处于强劲营收增速与高 ROE 背景，但 AI 业务的增长可见性与 OpenAI 的盈利性存在不确定性，市场对 neocloud 投资成本与融资压力亦可能带来波动。当前价格反映一定乐观情绪，但外部资金紧缩与行业竞争风险需关注。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "OpenAI增长放缓对微软盈利预期的潜在影响",
-          "全球央行可能再度加息带来的融资成本上行",
-          "Bloomberg 对 neocloud 投资与资金成本的压力扩散",
-          "核心云服务及AI相关资本支出节奏的变化"
+          "OpenAI 在微软商业背书下的长期AI backlog 及 Azure 需求的持续性与定价能力",
+          "Bloomberg/行业对 neocloud 成本与融资环境的压力及相关投资者情绪变化",
+          "宏观环境对科技股融资成本与利率走向的影响",
+          "行业竞争格局变化，如其他云巨头在 AI 领域的资本投入与回报预期"
         ],
-        "note": "信息来源指出行业资金成本上升及相关公司融资压力，需关注后续财报对OpenAI关联收益及AI投资回报的披露变化。",
-        "generatedAt": "2026-12-08T04:48:49+00:00",
+        "note": "信息来源对 OpenAI 与 neocloud 投资成本的不确定性可能影响微软的长期增长前景，需关注后续财报及行业资金流向。",
+        "generatedAt": "2026-12-08T08:07:01+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -580,7 +581,7 @@
       "changePercent": 2.34,
       "volume": 22016700,
       "marketCap": 3405430090101.7134,
-      "quoteUpdatedAt": "2026-12-08T04:45:14+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:34+00:00",
       "revenue": 346444988416.0,
       "revenueGrowth": 18.8,
       "roe": 34.221,
@@ -588,7 +589,7 @@
       "dividendYield": 0.809,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:14+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:34+00:00",
       "pe": 23.933716,
       "forwardPe": 18.927423,
       "peg": 1.48,
@@ -605,7 +606,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:14+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:34+00:00"
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -629,6 +630,13 @@
           "url": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html"
         },
         {
+          "title": "Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check",
+          "summary": "Steve Huffman calls AI agents the next computing wave as the company builds a ‘paved road’ for authorized third-party agents to access its platform safely.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-08T06:57:52Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM"
+        },
+        {
           "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
           "summary": "Bloomberg Intelligence trimmed spending forecasts for Microsoft and Amazon, too. What leaves CoreWeave far more exposed has little to do with demand.",
           "source": "TheStreet",
@@ -641,28 +649,21 @@
           "source": "Stocktwits",
           "publishedAt": "2026-12-08T02:33:19Z",
           "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB"
-        },
-        {
-          "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
-          "summary": "Investing.com-- Amazon is the favorite to build the UK’s biggest data center on the former Redcar Steelworks site in Teesside, North East England, ITV News reported on Monday, citing government sources.",
-          "source": "Investing.com",
-          "publishedAt": "2026-12-08T00:02:09Z",
-          "url": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "亚马逊当前股价上涨，日内涨幅积极，但行业环境因AI支出前景不确定而承压，行业龙头周边资本与融资成本分化。短期内需关注Neocloud投资热度与资金成本上升对相关公司估值的影响。",
+        "summary": "亚马逊当前股价小幅上涨，市盈率与前瞻PE处于合理区间，营收增长与ROE表现尚可；近期报道显示AI云竞争格局及资金紧张可能影响相关企业的扩张成本与筹资环境。对比行业动向，需关注云端AI投资回报与宏观利率影响。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "AI相关投资热度与资金成本变化对云计算与半导体相关公司估值的再定价",
-          "蓝色起源等大额融资事件及对科技股情绪的影响",
-          "关于英国Teesside数据中心项目等潜在扩张对亚马逊数据基础设施需求的信号",
-          "Bloomberg等机构对Neocloud支出预测下调对同行业龙头的压力分散效应"
+          "AI云投资与资金环境变化对相关公司扩张节奏的影响",
+          "Bloomberg 对 neocloud 的支出预测下调及筹资成本上升",
+          "Blue Origin 融资及其产业生态对科技股情绪的潜在影响",
+          "市场对 AI 相关股票的资金分配与风险偏好变化"
         ],
-        "note": "信息来源含多方定价与资金成本因素，短期趋势存在不确定性，请结合后续财经数据谨慎评估。",
-        "generatedAt": "2026-12-08T04:49:20+00:00",
+        "note": "信息来源多为市场情绪和行业资金动向，实际业绩驱动需结合后续财报披露与宏观利率走势。",
+        "generatedAt": "2026-12-08T08:07:09+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -671,7 +672,7 @@
       "changePercent": 1.07,
       "volume": 30105600,
       "marketCap": 2760161624591.2173,
-      "quoteUpdatedAt": "2026-12-08T04:45:16+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:36+00:00",
       "revenue": 797455024128.0,
       "revenueGrowth": 12.1,
       "roe": 27.416,
@@ -679,7 +680,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:16+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:36+00:00",
       "pe": 20.635408,
       "forwardPe": 23.36245,
       "peg": 0.56,
@@ -696,7 +697,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:16+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:36+00:00"
     },
     "HSAI": {
       "symbol": "HSAI",
@@ -715,17 +716,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "禾赛科技正经历股价下跌与估值调整，近期披露的回购计划显示管理层倾向于用自有现金回购股本，可能传递出对未来现金流与股本价值的信心，但当前盈利能力与ROE相对较低，52周内位置偏低，需关注市场对其成长与盈利展望的持续解读。",
+        "summary": "禾赛科技近期股价下跌，日线下挫约4.9%，市盈率适中但前瞻估值偏高；营收增速仍有正向支撑，但ROE较低，股息为0。公司宣布回购计划，显示管理层对现金使用有积极信号，可能影响股本结构与长期股东回报，但需关注回购对短期股价的提振是否可持续。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "董事会批准回购高达1亿美元的B股及ADS，资金来源为现有现金，可能提振市场对股本价值的认知",
-          "营收增长率高于行业平均水平，显示增长势头，但需要持续利润改善以支撑估值",
-          "Forward P/E低于当前P/E，可能反映对未来盈利的乐观或市场再估值压力",
-          "52周位置处于低位，若市场情绪改善或回购持续推进，或对股价形成支撑"
+          "董事会批准回购高达1亿美元的股票，资金来自现有现金，或对每股价值及市场情绪产生影响",
+          "营收同比增长仍然正向，但ROE较低，盈利质量需观察",
+          "ForwardPE相对较低，若市场对成长性重新定价，或带来估值修复的可能性",
+          "日内波动与消息面可能带来短期情绪波动，需要关注成交量变化"
         ],
-        "note": "信息来源仅限披露的公开资料，回购计划的执行效果以及是否能持续改善盈利能力存在不确定性",
-        "generatedAt": "2026-12-05T04:11:39+00:00",
+        "note": "信息基于公开新闻与财务数据，后续披露与市场环境变化均可能改变判断。",
+        "generatedAt": "2026-12-08T08:07:12+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -734,7 +735,7 @@
       "changePercent": -4.88,
       "volume": 1393600,
       "marketCap": 1928928072.383583,
-      "quoteUpdatedAt": "2026-12-08T04:45:19+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:38+00:00",
       "revenue": 3610162944.0,
       "revenueGrowth": 34.3,
       "roe": 3.615,
@@ -742,7 +743,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:19+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:38+00:00",
       "pe": 42.31035,
       "forwardPe": 16.439886,
       "peg": 0.14,
@@ -759,7 +760,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:19+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:38+00:00"
     },
     "BABA": {
       "symbol": "BABA",
@@ -825,7 +826,7 @@
       "changePercent": 2.3,
       "volume": 7346100,
       "marketCap": 215194126893.09003,
-      "quoteUpdatedAt": "2026-12-08T04:45:22+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:41+00:00",
       "revenue": 1068695027712.0,
       "revenueGrowth": 9.6,
       "roe": 9.7,
@@ -833,7 +834,7 @@
       "dividendYield": 1.2147,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:22+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:41+00:00",
       "pe": 12.843983,
       "forwardPe": 9.450256,
       "peg": 26.46,
@@ -850,7 +851,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:22+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:41+00:00"
     },
     "CVE.TO": {
       "symbol": "CVE.TO",
@@ -914,9 +915,9 @@
       "price": 39.81999969482422,
       "change": -0.470001220703125,
       "changePercent": -1.17,
-      "volume": 3790930,
+      "volume": 3797300,
       "marketCap": 73229862606.55496,
-      "quoteUpdatedAt": "2026-12-08T04:45:24+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:44+00:00",
       "revenue": 56649998336.0,
       "revenueGrowth": 21.1,
       "roe": 27.44,
@@ -924,7 +925,7 @@
       "dividendYield": 2.1095,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:24+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:44+00:00",
       "pe": 8.472341,
       "forwardPe": 8.0157175,
       "peg": 0.12,
@@ -941,7 +942,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:24+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:44+00:00"
     },
     "SU.TO": {
       "symbol": "SU.TO",
@@ -1004,9 +1005,9 @@
       "price": 96.77999877929688,
       "change": 0.2299957275390625,
       "changePercent": 0.24,
-      "volume": 15182732,
+      "volume": 15223100,
       "marketCap": 111415479767.65698,
-      "quoteUpdatedAt": "2026-12-08T04:45:27+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:46+00:00",
       "revenue": 62897000448.0,
       "revenueGrowth": 50.4,
       "roe": 23.455,
@@ -1014,13 +1015,13 @@
       "dividendYield": 2.5418,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:27+00:00",
-      "pe": 10.284803,
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:46+00:00",
+      "pe": 10.306708,
       "forwardPe": 9.326692,
       "peg": 0.24,
       "profitMargin": 17.68,
       "operatingMargin": 24.04,
-      "eps": 9.41,
+      "eps": 9.39,
       "week52High": 112.8,
       "week52Low": 57.95,
       "week52PositionPercent": 70.8,
@@ -1031,7 +1032,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:27+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:46+00:00"
     },
     "XOM": {
       "symbol": "XOM",
@@ -1097,21 +1098,21 @@
       "changePercent": -0.21,
       "volume": 9700500,
       "marketCap": 661445894397.0021,
-      "quoteUpdatedAt": "2026-12-08T04:45:29+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:03:49+00:00",
       "revenue": 388231987200.0,
       "revenueGrowth": 32.6,
       "roe": 15.528,
       "grossMargin": 29.808,
-      "dividendYield": 2.5655,
+      "dividendYield": 2.5409,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:29+00:00",
-      "pe": 16.682098,
+      "fundamentalsUpdatedAt": "2026-12-08T08:03:49+00:00",
+      "pe": 16.699278,
       "forwardPe": 12.987335,
       "peg": 0.3,
       "profitMargin": 10.46,
       "operatingMargin": 12.88,
-      "eps": 9.72,
+      "eps": 9.71,
       "week52High": 188.5,
       "week52Low": 114.61,
       "week52PositionPercent": 64.3,
@@ -1122,7 +1123,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:29+00:00"
+      "newsUpdatedAt": "2026-12-08T08:03:49+00:00"
     },
     "CVX": {
       "symbol": "CVX",
@@ -1188,7 +1189,7 @@
       "changePercent": -0.14,
       "volume": 6272700,
       "marketCap": 413704814842.3751,
-      "quoteUpdatedAt": "2026-12-08T04:45:32+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:02+00:00",
       "revenue": 226256994304.0,
       "revenueGrowth": 34.8,
       "roe": 13.853,
@@ -1196,7 +1197,7 @@
       "dividendYield": 3.3582,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:32+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:02+00:00",
       "pe": 15.81059,
       "forwardPe": 12.804833,
       "peg": 0.73,
@@ -1213,7 +1214,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:32+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:02+00:00"
     },
     "REI": {
       "symbol": "REI",
@@ -1239,17 +1240,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "REI当前股价小幅下跌，市盈率前瞻较低、ROE为负，营收同比增长显著但仍存在估值与盈利波动风险。近期技术上处于超卖区间，分析师对盈利估值有乐观修正的共识，但缺乏稳定盈利能力的强力信号，需警惕估值回落与盈利持续性的不确定性。",
+        "summary": "Ring Energy近期股价小幅反弹，日度显示上涨；市盈率未确定，Forward PEG较低，营收同比增长显现基本面改善，但ROE为负，估值与盈利波动性需警惕，技术面显示超卖区间后的回调风险仍存。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "分析师普遍提高盈利估值预期，可能带来短期回升",
-          "股价被认为处于超卖区，若买盘回补可能触发反转",
-          "营收同比增长显著，但ROE为负，盈利质量仍需观察",
-          "ForwardPE相对较低，若盈利改善得以兑现可能支撑估值"
+          "股价处于超卖区间可能出现短期反弹趋势",
+          "分析师对盈利估计的一致提升可能带来情绪修复效应",
+          "营收同比增长30.5%对基本面的支撑",
+          "Forward PE较低可能反映市场对盈利前景的谨慎"
         ],
-        "note": "信息不足以判断长期盈利能力与现金流改善的持续性，应关注后续财报及盈利质量变化。",
-        "generatedAt": "2026-12-03T17:45:38+00:00",
+        "note": "信息来源含有对盈利预期的主观判断，实际走向需结合后续公告与业绩披露。",
+        "generatedAt": "2026-12-08T08:07:15+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -1258,7 +1259,7 @@
       "changePercent": 3.01,
       "volume": 2109900,
       "marketCap": 268355787.75590205,
-      "quoteUpdatedAt": "2026-12-08T04:45:35+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:05+00:00",
       "revenue": 331169184.0,
       "revenueGrowth": 30.5,
       "roe": -23.345,
@@ -1266,7 +1267,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:35+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:05+00:00",
       "forwardPe": 3.1855998,
       "profitMargin": -55.94,
       "operatingMargin": 9.84,
@@ -1281,7 +1282,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:35+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:05+00:00"
     },
     "RY.TO": {
       "symbol": "RY.TO",
@@ -1345,9 +1346,9 @@
       "price": 268.07000732421875,
       "change": -1.29998779296875,
       "changePercent": -0.48,
-      "volume": 2780968,
+      "volume": 2789900,
       "marketCap": 368833963375.7653,
-      "quoteUpdatedAt": "2026-12-08T04:45:38+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:08+00:00",
       "revenue": 68280999936.0,
       "revenueGrowth": 7.0,
       "roe": 16.2,
@@ -1355,7 +1356,7 @@
       "dividendYield": 2.5367,
       "reportDate": "2026-07-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:38+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:08+00:00",
       "pe": 16.902271,
       "forwardPe": 13.702384,
       "peg": 2.11,
@@ -1372,7 +1373,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:38+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:08+00:00"
     },
     "TD.TO": {
       "symbol": "TD.TO",
@@ -1436,9 +1437,9 @@
       "price": 159.1699981689453,
       "change": -0.9300079345703125,
       "changePercent": -0.58,
-      "volume": 3987954,
+      "volume": 4021500,
       "marketCap": 258365441216.654,
-      "quoteUpdatedAt": "2026-12-08T04:45:40+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:10+00:00",
       "revenue": 61997998080.0,
       "revenueGrowth": 8.1,
       "roe": 13.527,
@@ -1446,13 +1447,13 @@
       "dividendYield": 2.7643,
       "reportDate": "2026-07-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:40+00:00",
-      "pe": 16.013079,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:10+00:00",
+      "pe": 15.917,
       "forwardPe": 12.841199,
       "peg": 3.11,
       "profitMargin": 27.6,
       "operatingMargin": 36.18,
-      "eps": 9.94,
+      "eps": 10.0,
       "week52High": 179.8,
       "week52Low": 121.71,
       "week52PositionPercent": 64.5,
@@ -1463,7 +1464,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:40+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:10+00:00"
     },
     "SHOP.TO": {
       "symbol": "SHOP.TO",
@@ -1526,9 +1527,9 @@
       "price": 209.6300048828125,
       "change": 8.040008544921875,
       "changePercent": 3.99,
-      "volume": 2916895,
+      "volume": 2916900,
       "marketCap": 269693615657.40576,
-      "quoteUpdatedAt": "2026-12-08T04:45:43+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:13+00:00",
       "revenue": 14167000064.0,
       "revenueGrowth": 31.6,
       "roe": 16.833,
@@ -1536,13 +1537,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:43+00:00",
-      "pe": 92.75664,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:13+00:00",
+      "pe": 96.16055,
       "forwardPe": 60.69255,
       "peg": 3.03,
       "profitMargin": 15.01,
       "operatingMargin": 18.07,
-      "eps": 2.26,
+      "eps": 2.18,
       "week52High": 255.95,
       "week52Low": 129.01,
       "week52PositionPercent": 63.5,
@@ -1553,7 +1554,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:43+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:13+00:00"
     },
     "ENB.TO": {
       "symbol": "ENB.TO",
@@ -1617,9 +1618,9 @@
       "price": 69.02999877929688,
       "change": -0.23000335693359375,
       "changePercent": -0.33,
-      "volume": 7395942,
+      "volume": 7405100,
       "marketCap": 154005927276.61133,
-      "quoteUpdatedAt": "2026-12-08T04:45:45+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:16+00:00",
       "revenue": 89928998912.0,
       "revenueGrowth": 44.0,
       "roe": 9.849,
@@ -1627,13 +1628,13 @@
       "dividendYield": 5.6207,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:45+00:00",
-      "pe": 23.968748,
-      "forwardPe": 22.145798,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:16+00:00",
+      "pe": 23.885813,
+      "forwardPe": 22.217073,
       "peg": 85.81,
       "profitMargin": 7.49,
       "operatingMargin": 12.82,
-      "eps": 2.88,
+      "eps": 2.89,
       "week52High": 80.65,
       "week52Low": 62.42,
       "week52PositionPercent": 36.3,
@@ -1644,7 +1645,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:45+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:16+00:00"
     },
     "XIC.TO": {
       "symbol": "XIC.TO",
@@ -1672,11 +1673,11 @@
       "price": 56.5099983215332,
       "change": -0.26000213623046875,
       "changePercent": -0.46,
-      "volume": 525035,
+      "volume": 525000,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:45:48+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:18+00:00",
       "dividendYield": 1.9979,
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:48+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:18+00:00",
       "pe": 18.682434,
       "week52High": 59.29,
       "week52Low": 49.87,
@@ -1688,7 +1689,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:48+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:18+00:00"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -1698,11 +1699,11 @@
       "theme": "消费科技 / AI设备",
       "news": [
         {
-          "title": "Apple is considering an App Store for AI agents: Report",
-          "summary": "Apple is weighing another way to profit from AI without having to lead the field with an App Store for AI agents.",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-07T14:46:29Z",
-          "url": "https://finance.yahoo.com/technology/article/apple-is-considering-an-app-store-for-ai-agents-report-144629154.html"
+          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+          "summary": "Bitcoin fell harder than Ethereum on quantum fears, and Tom Lee suggests Ethereum's early post-quantum work may be why.",
+          "source": "BeInCrypto",
+          "publishedAt": "2026-12-08T05:01:12Z",
+          "url": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/"
         },
         {
           "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
@@ -1735,17 +1736,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "苹果股价小幅上涨，当前市盈后溢价仍较高，营收增速尚可，长期股东回报与AI相关业务潜在获利点引关注。短期受宏观情绪与AI相关新闻影响波动概率较高，需关注估值与潜在成本结构变化。",
+        "summary": "苹果当前股价小幅上涨，市盈率与成长性指标偏高，市场看法分化：部分机构对其价格与盈利前景持谨慎态度，同时新兴利好与潜在风险并存。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "App Store对AI代理的潜在盈利模式探索",
-          "Siri相关诉讼与和解对用户端影响",
-          "投资者对高估值的容忍度变化与税务因素对账面的影响",
-          "AI领域持续创新对苹果生态的潜在边际贡献"
+          "近期盈利与成长性数据（营收增长、ROE）支撑估值对比，但ForwardPE仍高于行业平均",
+          "市场对加密货币相关事件与科技股的情绪波动可能带来情绪性波动",
+          "苹果处于高估值阶段，外部宏观风险与监管/诉讼进展可能影响情绪",
+          "Siri 相关和潜在诉讼/和解进展对短期股东回报的市场预期可能产生波动"
         ],
-        "note": "信息来源聚焦于估值与新闻事件，缺乏明确买卖信号，存在市场情绪与潜在成本/诉讼风险的不确定性。",
-        "generatedAt": "2026-12-08T04:49:18+00:00",
+        "note": "信息源包含对苹果估值与市场情绪的多方观点，实际走向仍受宏观与公司层面消息影响。",
+        "generatedAt": "2026-12-08T08:07:07+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -1754,7 +1755,7 @@
       "changePercent": 1.16,
       "volume": 29988900,
       "marketCap": 5078416197543.641,
-      "quoteUpdatedAt": "2026-12-08T04:45:53+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:23+00:00",
       "revenue": 478833999872.0,
       "revenueGrowth": 11.7,
       "roe": 142.257,
@@ -1762,7 +1763,7 @@
       "dividendYield": 0.3062,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:53+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:23+00:00",
       "pe": 38.915367,
       "forwardPe": 33.044018,
       "peg": 3.92,
@@ -1779,7 +1780,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:53+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:23+00:00"
     },
     "V": {
       "symbol": "V",
@@ -1845,7 +1846,7 @@
       "changePercent": 0.75,
       "volume": 4024400,
       "marketCap": 808936265989.9441,
-      "quoteUpdatedAt": "2026-12-08T04:45:55+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:26+00:00",
       "revenue": 45902999552.0,
       "revenueGrowth": 13.2,
       "roe": 63.507,
@@ -1853,7 +1854,7 @@
       "dividendYield": 0.6435,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:55+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:26+00:00",
       "pe": 35.19156,
       "forwardPe": 25.294626,
       "peg": 2.06,
@@ -1870,7 +1871,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:55+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:26+00:00"
     },
     "MA": {
       "symbol": "MA",
@@ -1936,7 +1937,7 @@
       "changePercent": -0.21,
       "volume": 2615000,
       "marketCap": 587651837064.226,
-      "quoteUpdatedAt": "2026-12-08T04:45:58+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:29+00:00",
       "revenue": 36288000000.0,
       "revenueGrowth": 14.0,
       "roe": 231.366,
@@ -1944,7 +1945,7 @@
       "dividendYield": 0.5159,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:45:58+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:29+00:00",
       "pe": 35.29827,
       "forwardPe": 29.124453,
       "peg": 1.87,
@@ -1961,7 +1962,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:45:58+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:29+00:00"
     },
     "LLY": {
       "symbol": "LLY",
@@ -2027,7 +2028,7 @@
       "changePercent": 0.4,
       "volume": 2948800,
       "marketCap": 1272464941379.4678,
-      "quoteUpdatedAt": "2026-12-08T04:46:00+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:32+00:00",
       "revenue": 86461997056.0,
       "revenueGrowth": 38.6,
       "roe": 86.024,
@@ -2035,13 +2036,13 @@
       "dividendYield": 0.4844,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:00+00:00",
-      "pe": 46.216114,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:32+00:00",
+      "pe": 46.366116,
       "forwardPe": 28.118233,
       "peg": 1.24,
       "profitMargin": 31.9,
       "operatingMargin": 51.25,
-      "eps": 30.91,
+      "eps": 30.81,
       "week52High": 1475.25,
       "week52Low": 850.51,
       "week52PositionPercent": 92.5,
@@ -2052,7 +2053,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:00+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:32+00:00"
     },
     "JPM": {
       "symbol": "JPM",
@@ -2067,13 +2068,6 @@
           "source": "Yahoo Finance",
           "publishedAt": "2026-12-07T20:25:16Z",
           "url": "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html"
-        },
-        {
-          "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-          "summary": "JPMorgan Chase CEO Jamie Dimon warned Saturday that corporate America's rush to shore up its technology infrastructure against mounting artificial intelligence threats is likely to lead to more operational disruptions.",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-07T14:46:35Z",
-          "url": "https://finance.yahoo.com/markets/article/jamie-dimon-warns-of-10-times-more-errors-as-companies-race-to-counter-ai-threats-144635699.html"
         },
         {
           "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
@@ -2095,21 +2089,28 @@
           "source": "The Wall Street Journal",
           "publishedAt": "2026-12-07T22:58:19Z",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/former-house-speaker-paul-ryan-to-join-jpmorgan-s-board-wLyfzOsmmiq3KL4a2YQr?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders",
+          "summary": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak.",
+          "source": "GuruFocus.com",
+          "publishedAt": "2026-12-07T19:05:30Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "美股巨头摩根大通当前股价低于历史估值，但市盈率处于适中水平，近一年股价波动受行业事件与网络安全事件影响，盈利增长与ROE尚可，需关注外部风险与市场情绪变化。",
+        "summary": "摩根大通（JPM）当前股价短期回落，市盈率与增长水平依然稳健，ROE较高，但AI板块热度波动及代币化进展慢于预期可能对相关资本支出与投资情绪产生影响，需关注行业周期与公司治理动态。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "美国大型金融股在道琼斯指数中的持续表现与机构资金偏好",
-          "营收与ROE保持稳健，ForwardPE位于合理区间，或带来基本面支撑",
-          "潜在的网络安全事件对银行服务影响的市场情绪波动",
-          "宏观与监管环境对金融科技与AI相关投资叙事的影响"
+          "AI行业周期观点保持乐观但板块短期调整、基金/机构资金风格可能切换",
+          "Kinexys等代币化平台相对落后，若行业竞争格局改变或新標杆出现或影响资本分配",
+          "公司董事会人事变动（保罗·瑞安加入）对治理与战略方向的潜在影响",
+          "对GE Vernova等相关行业公司评级变化可能反映宏观投资者对能源/资本开支的谨慎情绪"
         ],
-        "note": "信息需结合后续业绩与事件进一步确认，单从公开信息难以判断短期趋势。",
-        "generatedAt": "2026-12-03T22:04:51+00:00",
+        "note": "信息来源多为新闻报道，关于AI投入与代币化的前景存在分歧，需谨慎解读相关驱动的持续性与影响范围。",
+        "generatedAt": "2026-12-08T08:06:49+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2118,7 +2119,7 @@
       "changePercent": -0.78,
       "volume": 5382100,
       "marketCap": 835932758001.3092,
-      "quoteUpdatedAt": "2026-12-08T04:46:03+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:34+00:00",
       "revenue": 190732992512.0,
       "revenueGrowth": 10.2,
       "roe": 18.013,
@@ -2126,13 +2127,13 @@
       "dividendYield": 1.9537,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:03+00:00",
-      "pe": 13.332486,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:34+00:00",
+      "pe": 13.203859,
       "forwardPe": 12.263882,
       "peg": 1.57,
       "profitMargin": 34.59,
       "operatingMargin": 44.79,
-      "eps": 23.61,
+      "eps": 23.84,
       "week52High": 366.5,
       "week52Low": 279.1,
       "week52PositionPercent": 40.8,
@@ -2143,7 +2144,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:03+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:34+00:00"
     },
     "AMD": {
       "symbol": "AMD",
@@ -2160,6 +2161,20 @@
           "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html"
         },
         {
+          "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+          "summary": "AMD stock faces China questions, but analysts say its export control risk looks far narrower than Nvidia's.",
+          "source": "BeInCrypto",
+          "publishedAt": "2026-12-08T05:04:00Z",
+          "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/"
+        },
+        {
+          "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+          "summary": "ARK Invest bought 18,358 AMD shares worth over $7.8 million.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-08T04:35:51Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1"
+        },
+        {
           "title": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
           "summary": "Key TakeawaysJensen Huang’s Nvidia shares were worth $81. 46 billion less at the Nov.",
           "source": "TIKR",
@@ -2172,35 +2187,21 @@
           "source": "Simply Wall St.",
           "publishedAt": "2026-12-08T00:17:48Z",
           "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-unveils-001748568.html"
-        },
-        {
-          "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
-          "summary": "Key TakeawaysAt a Senate hearing on Dec. 3, a senator read CEO Jensen Huang a CNBC report that 16 NVIDIA A800 chips trained the AI on a Chinese satellite that Iran later bought.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-07T23:40:55Z",
-          "url": "https://www.tikr.com/blog/warning-for-nvidia-if-we-believe-a800-is-a-national-security-risk-so-are-its-rtx-5090-gaming-cards?ref=yahoofinance&tlnk=yf-261207-7xvg8jpm"
-        },
-        {
-          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-          "summary": "Today, Dec. 7, 2026, Nvidia shares slid as investors weighed the filing delay and the regulatory scrutiny ahead.",
-          "source": "Motley Fool",
-          "publishedAt": "2026-12-07T22:53:28Z",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "超威半导体当前股价下探，日内跌幅显著；PE较高且ForwardPE显著低于PE，营收增速良好但受行业竞争与AI生态伙伴关系影响较大；新闻中关于AMD/NVIDIA等伙伴关系及AI基础设施扩展的信息可能对行业格局产生间接影响，但具体对超威的直接影响尚不明确。",
+        "summary": "超威半导体（AMD）当前股价回落，日跌超3%，估值较高但前景组合包括营收增长与AI相关需求，外部合作与区域性风险需关注。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "与NVIDIA及AMD等的AI基础设施及云端解决方案合作动态",
-          "行业对AI芯片与代工生态的需求回升或放缓",
-          "AI相关硬件供应链及地缘政治风险的变化",
-          "股价对公司盈利、ROE及ForwardPE变化的市场预期调整"
+          "Cerebras 与 Nvidia/AMD 的合作可能推动AI芯片应用场景扩展",
+          "Analysts 对 AMD 的出口管理风险评估相对 Nvidia 低，或缓解部分区域性风险",
+          "ARK Invest 增持表明机构偏好，但需观察持续性资金介入与市场情绪",
+          "HPE 与 AMD 的企业级AI基础设施合作可能带来长期需求线"
         ],
-        "note": "信息来源为公开新闻与财务指标，缺乏直接业绩催化与确切交易信号，存在不确定性。",
-        "generatedAt": "2026-12-08T04:48:33+00:00",
+        "note": "信息来源多为公开报道与机构动态，若市场情绪或政策环境发生变化，风险可能放大。",
+        "generatedAt": "2026-12-08T08:06:59+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2209,7 +2210,7 @@
       "changePercent": -3.23,
       "volume": 21992700,
       "marketCap": 709510064530.0574,
-      "quoteUpdatedAt": "2026-12-08T04:46:06+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:37+00:00",
       "revenue": 45435998208.0,
       "revenueGrowth": 44.7,
       "roe": 11.96,
@@ -2217,7 +2218,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:06+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:37+00:00",
       "pe": 91.60043,
       "forwardPe": 24.348879,
       "peg": 13.85,
@@ -2234,7 +2235,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:06+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:37+00:00"
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -2281,17 +2282,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "博通最近股价下挫，日内跌幅显著且市盈率较高（ForwardPE ~16.4、Pe ~40.5），营收高速增长但受AI相关需求波动与行业情绪影响。近期新闻显示对AI相关销售目标及行业对比存在不确定性，需关注全球半导体需求及竞争格局对其盈利展望的影响。",
+        "summary": "博通当前股价下跌，市盈率与未来估值存在分歧。营收增速显著，ROE高，股息率低。行业新闻聚焦AI相关芯片与市场波动，投资者情绪可能对估值产生影响，但公司基本面仍显示高成长潜力与强劲盈利能力，需关注外部市场波动对科技股的影响。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "AI相关需求与OpenAI等大客户销售目标实现情况",
-          "行业对比与同行如NVIDIA的市场表现及情绪波动",
-          "Broadcom在AI芯片市场的扩展计划及对未来年度指导",
-          "全球半导体供需、地缘政治及监管风险对营收的潜在影响"
+          "Forward PE 显著低于当前 PE，市场对未来盈利与AI需求的重新评估可能带来估值修复",
+          "营收同比高增、ROE 高级别支撑盈利能力",
+          "全球科技股市场情绪波动，尤其AI相关板块的资金流向变化",
+          "宏观及行业新闻中对AI芯片及半导体供应链的不确定性可能影响整体情绪"
         ],
-        "note": "信息不足以明确买卖方向，请结合后续财报及行业动态进行综合评估。",
-        "generatedAt": "2026-12-05T04:11:25+00:00",
+        "note": "仅基于公开数据与近期新闻，信息可能随市场波动而变化，当前观察不构成买卖建议。",
+        "generatedAt": "2026-12-08T08:07:40+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2300,7 +2301,7 @@
       "changePercent": -0.89,
       "volume": 22462200,
       "marketCap": 1480875462547.4849,
-      "quoteUpdatedAt": "2026-12-08T04:46:09+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:39+00:00",
       "revenue": 89103998976.0,
       "revenueGrowth": 85.5,
       "roe": 44.245,
@@ -2308,7 +2309,7 @@
       "dividendYield": 0.8381,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:09+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:39+00:00",
       "pe": 37.602425,
       "forwardPe": 16.06848,
       "peg": 1.04,
@@ -2325,7 +2326,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:09+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:39+00:00"
     },
     "TSM": {
       "symbol": "TSM",
@@ -2334,13 +2335,6 @@
       "nameZh": "台积电",
       "theme": "AI / 算力 / 半导体",
       "news": [
-        {
-          "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-          "summary": "Wall Street's new overnight session got a real workout from Nvidia's late-filing news.",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-07T12:54:48Z",
-          "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html"
-        },
         {
           "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
           "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer’s $540 million addition was more than 3x all the selling combined.",
@@ -2368,21 +2362,28 @@
           "source": "The Wall Street Journal",
           "publishedAt": "2026-12-07T21:42:27Z",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
+          "summary": "Amid broader ups and downs in technology, semiconductor stocks could be reaching a crucial level. Beware these signs.",
+          "source": "Barrons.com",
+          "publishedAt": "2026-12-07T21:10:00Z",
+          "url": "https://www.barrons.com/articles/semiconductor-stocks-vaneck-etf-770ba7cc?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "台积电当前股价下挫，日线显示短期承压。公司高ROE与稳健营收增长为基本面优势，但市盈与前瞻估值偏高，需关注全球半导体供需与AI芯片需求的不确定性对估值的影响。",
-        "trend": "偏空",
+        "summary": "台积电近期股价下挫，PE与ForwardPE显示估值相对有吸引力；公司在营收增长与ROE方面表现亮眼，但短期受宏观情绪与半导体行情波动影响，市场对AI芯片需求及行业整合存在不确定性。",
+        "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "行业对AI芯片产能与需求的持续变化",
-          "全球半导体供给链波动及地缘政治风险",
-          "前瞻估值下降带来的股价波动",
-          "利率与资金情绪对科技股的影响"
+          "AI芯片需求及台积电产能释放情况",
+          "行业资金流向及半导体相关ETF波动",
+          "行业对治理与估值的再评估与大基金动态",
+          "与同行如NVDA、英伟达等在市场关注度上的相对定位"
         ],
-        "note": "信息基于公开新闻与财务指标，市场情绪与个股价格可能快速变化，未来趋势不确定。",
-        "generatedAt": "2026-12-08T04:48:31+00:00",
+        "note": "仅基于公开信息，实际趋势需关注全球半导体周期及公司公开披露的业绩与产能信息。",
+        "generatedAt": "2026-12-08T08:06:57+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2391,7 +2392,7 @@
       "changePercent": -3.34,
       "volume": 20349300,
       "marketCap": 1767549933043.7622,
-      "quoteUpdatedAt": "2026-12-08T04:46:11+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:42+00:00",
       "revenue": 4944817553408.0,
       "revenueGrowth": 50.9,
       "roe": 41.86,
@@ -2399,13 +2400,13 @@
       "dividendYield": 1.1306,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:11+00:00",
-      "pe": 23.231083,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:42+00:00",
+      "pe": 22.086843,
       "forwardPe": 14.554591,
       "peg": 0.7,
       "profitMargin": 51.12,
       "operatingMargin": 57.96,
-      "eps": 14.67,
+      "eps": 15.43,
       "week52High": 487.47,
       "week52Low": 275.08,
       "week52PositionPercent": 30.9,
@@ -2416,7 +2417,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:11+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:42+00:00"
     },
     "META": {
       "symbol": "META",
@@ -2431,6 +2432,13 @@
           "source": "Yahoo Finance Video",
           "publishedAt": "2026-12-07T22:22:10Z",
           "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
+        },
+        {
+          "title": "Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check",
+          "summary": "Steve Huffman calls AI agents the next computing wave as the company builds a ‘paved road’ for authorized third-party agents to access its platform safely.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-08T06:57:52Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM"
         },
         {
           "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
@@ -2452,28 +2460,21 @@
           "source": "Motley Fool",
           "publishedAt": "2026-12-07T22:32:13Z",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/"
-        },
-        {
-          "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
-          "summary": "\"Under Section 230, Meta is not responsible for the fraudulent statements of others,\" Meta argues in papers filed late last week with the Ninth Circuit Court of Appeals.",
-          "source": "MediaPost",
-          "publishedAt": "2026-12-07T22:12:51Z",
-          "url": "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "META目前价位波动积极，日涨幅显著，估值水平中等偏高。近期外部情绪受AI热度与资本成本变化影响，市场对中长期云端及AI相关支出预期分化；Meta在广告诉讼与监管议题上保持抗辩态势。",
+        "summary": "Meta 当前价位近期波动显著，日涨幅较大，市场对AI相关支出与云端投资的再平衡正在影响科技股情绪。公司基本面指标如营收增速与ROE较高，估值处于中等水平，但前景受宏观资金环境及AI投资热度变化影响。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "AI相关云端支出前景及资本成本变化对大盘情绪的影响",
-          "Meta在广告诉讼与监管诉讼中的进展及潜在成本",
-          "营收增长和ROE水平支撑估值，但前景受宏观利率及科技股波动影响",
-          "Forward PE 与行业对比可能带来的估值再评估"
+          "AI相关云端投资与资本支出预期调整对科技股情绪的影响",
+          "美联储政策走向及利率环境变化",
+          "Meta在广告与AI整合方面的实际盈利能力与成本结构变化",
+          "行业对Neocloud及相关硬件需求的变化与供应链压力"
         ],
-        "note": "信息来自公开新闻，涉及市场情绪与个股法律风险，后续政策或市场环境变化可能改变趋势。",
-        "generatedAt": "2026-12-08T04:48:22+00:00",
+        "note": "信息来源均为公开新闻与数据，若宏观政策或资金紧张持续，趋势可能向不利方向放大。",
+        "generatedAt": "2026-12-08T08:06:53+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2482,7 +2483,7 @@
       "changePercent": 5.18,
       "volume": 15771500,
       "marketCap": 1663090496793.5664,
-      "quoteUpdatedAt": "2026-12-08T04:46:14+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:45+00:00",
       "revenue": 241605001216.0,
       "revenueGrowth": 26.1,
       "roe": 32.264,
@@ -2490,7 +2491,7 @@
       "dividendYield": 0.3228,
       "reportDate": "2026-09-30",
       "sector": "Communication Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:14+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:45+00:00",
       "pe": 21.464863,
       "forwardPe": 18.296877,
       "peg": 1.34,
@@ -2507,7 +2508,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:14+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:45+00:00"
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -2573,7 +2574,7 @@
       "changePercent": -1.77,
       "volume": 38879100,
       "marketCap": 295558732275.2899,
-      "quoteUpdatedAt": "2026-12-08T04:46:16+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:47+00:00",
       "revenue": 71776002048.0,
       "revenueGrowth": 29.6,
       "roe": 41.192,
@@ -2581,13 +2582,13 @@
       "dividendYield": 2.1097,
       "reportDate": "2026-08-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:16+00:00",
-      "pe": 15.290323,
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:47+00:00",
+      "pe": 14.858934,
       "forwardPe": 8.572351,
       "peg": 2.68,
       "profitMargin": 26.36,
       "operatingMargin": 34.27,
-      "eps": 6.2,
+      "eps": 6.38,
       "week52High": 250.25,
       "week52Low": 92.28,
       "week52PositionPercent": 1.6,
@@ -2598,7 +2599,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:16+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:47+00:00"
     },
     "CRM": {
       "symbol": "CRM",
@@ -2645,17 +2646,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "赛富时当前股价回落小幅，市盈合理区间显示估值尚可，前景受营收增长与ROE支撑，但ForwardPE较低，需关注行业成长与宏观波动对盈利的传导。",
+        "summary": "赛富时CRM当前价位略有上涨，近期估值与盈利指标仍具吸引力，AI相关收入潜力增大，但客户尚在评估AI部署成本，行业竞争与利润率扩展仍需观察。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "营收同比增长约10.8%与较高ROE为盈利质量提供支撑",
-          "ForwardPE约11.24，若市场对AI相关浪潮持续发力，估值波动可能放大",
-          "日涨跌%为-0.81%，短期波动尚未形成明确趋势",
-          "行业及大盘情绪变化、AI相关行情对估值的潜在冲击"
+          "AI相关订阅、代理使用及Slack等渠道的潜在增收",
+          "Forward P/E 11.24体现增长潜力与成本折旧的平衡",
+          "营收同比增长13.4%、ROE约19%支撑盈利能力",
+          "市场对AI工具成本预测的不确定性和部署复杂性"
         ],
-        "note": "信息不足以判断未来走势，请关注公司实际盈利增速与分红政策的持续性。",
-        "generatedAt": "2026-12-05T04:12:10+00:00",
+        "note": "信息来自公开新闻，AI落地效果与客户采购周期仍是关键不确定因素。",
+        "generatedAt": "2026-12-08T08:07:35+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2664,7 +2665,7 @@
       "changePercent": 0.96,
       "volume": 6816800,
       "marketCap": 143447165344.23828,
-      "quoteUpdatedAt": "2026-12-08T04:46:19+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:50+00:00",
       "revenue": 45309001728.0,
       "revenueGrowth": 13.4,
       "roe": 19.033,
@@ -2672,7 +2673,7 @@
       "dividendYield": 0.9633,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:19+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:50+00:00",
       "pe": 16.487648,
       "forwardPe": 11.240286,
       "peg": 0.37,
@@ -2689,7 +2690,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:19+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:50+00:00"
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -2698,6 +2699,13 @@
       "nameZh": "Palantir",
       "theme": "AI / 数据 / 软件",
       "news": [
+        {
+          "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
+          "summary": "Palantir Technologies (NasdaqGS:PLTR) is in talks to lead a planned US$1b funding round for Ukrainian defence startup Mission Defense Partners. The potential round would be the largest public fundraising by a Ukrainian startup, highlighting growing capital interest in the country's defence tech sector. By aiming to act as lead investor, Palantir would deepen its role in international defence technology and its links to Ukrainian defence efforts. The planned US$1b Mission Defense Partners...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-08T06:09:08Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html"
+        },
         {
           "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
           "summary": "Ukrainian defence technology startup Mission Defense Partners (MDP) is negotiating a $1bn funding round that could value the company at more than $5bn, with US technology group Palantir potentially leading the investment, reported Ukraine Business News, citing Forbes. Palantir could contribute more than $100mn, with MDP seeking the remaining capital from other investors, according to the report.",
@@ -2725,28 +2733,21 @@
           "source": "TipRanks",
           "publishedAt": "2026-12-07T21:00:00Z",
           "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-snow-could-prove-210000052.html"
-        },
-        {
-          "title": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
-          "summary": "Cloudflare hit a record close while ARK kept unloading shares into the rally, and one price level could decide whether that selling looks brilliant or premature. The Fed meeting next week may settle it.",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2026-12-07T18:42:22Z",
-          "url": "https://247wallst.com/investing/2026/12/07/cathie-wood-is-selling-cloudflare-amazon-and-shopify-and-buying-coinbase/"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "Palantir当前价格回落，日内跌幅约2%，市盈率高但未来营收增速强劲，ROE表现较好。机构动态出现买卖并存，CTO交易和ARK操作等消息对情绪有影响，但信息分歧较大，需关注资金流向与市场对高估值的再定价风险。",
+        "summary": "PLTR现价约177.56，日涨0.99%，P/E高位，Forward P/E约69.77，营收同比显著增长但股息为0，52周内位于66.8%分位。新闻显示其可能在乌克兰防务资金轮中担任领投，或扩展国际防务科技布局，同时行业对安全/防务相关软件需求上涨。整体估值与成长并存，市场情绪及国际风控事件将影响短期波动。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "ARK投资买卖活动带来波动线索",
-          "CTO大额减持可能引发短期情绪波动",
-          "高PE/ForwardPE水平与高增长预期之间的关系",
-          "机构多点买入点传闻可能带来短期支撑"
+          "潜在成为乌克兰防务基金轮的领投投资者，可能提升国际曝光度",
+          "营收高增速支撑成长叙事，但市盈率水平偏高，需关注盈利兑现风险",
+          "对防务与网络安全领域的政策与地缘政治风险可能带来波动",
+          "行业比较中对比对手的估值与增长路径"
         ],
-        "note": "信息源存在分歧，需警惕高估值下的回归风险与短期情绪波动",
-        "generatedAt": "2026-12-05T04:11:52+00:00",
+        "note": "",
+        "generatedAt": "2026-12-08T08:06:47+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -2755,7 +2756,7 @@
       "changePercent": 0.99,
       "volume": 14143100,
       "marketCap": 427830365600.8778,
-      "quoteUpdatedAt": "2026-12-08T04:46:21+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:52+00:00",
       "revenue": 7288260096.0,
       "revenueGrowth": 95.9,
       "roe": 40.907,
@@ -2763,7 +2764,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:21+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:52+00:00",
       "pe": 119.167786,
       "forwardPe": 69.77091,
       "peg": 1.23,
@@ -2780,7 +2781,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:21+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:52+00:00"
     },
     "ARM": {
       "symbol": "ARM",
@@ -2846,7 +2847,7 @@
       "changePercent": -2.78,
       "volume": 4900900,
       "marketCap": 164619506530.76172,
-      "quoteUpdatedAt": "2026-12-08T04:46:24+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:55+00:00",
       "revenue": 5464000000.0,
       "revenueGrowth": 27.1,
       "roe": 11.349,
@@ -2854,7 +2855,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:24+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:55+00:00",
       "pe": 176.83908,
       "forwardPe": 49.720615,
       "peg": 20.86,
@@ -2871,7 +2872,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:24+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:55+00:00"
     },
     "ASML": {
       "symbol": "ASML",
@@ -2937,7 +2938,7 @@
       "changePercent": 1.81,
       "volume": 2046400,
       "marketCap": 513981517497.79175,
-      "quoteUpdatedAt": "2026-12-08T04:46:26+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:04:57+00:00",
       "revenue": 39473500160.0,
       "revenueGrowth": 55.2,
       "roe": 65.636,
@@ -2945,7 +2946,7 @@
       "dividendYield": 0.6969,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:26+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:04:57+00:00",
       "pe": 32.81422,
       "forwardPe": 20.832386,
       "peg": 1.56,
@@ -2962,7 +2963,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:26+00:00"
+      "newsUpdatedAt": "2026-12-08T08:04:57+00:00"
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -3027,7 +3028,7 @@
       "changePercent": -3.16,
       "volume": 28563600,
       "marketCap": 15214967580.064943,
-      "quoteUpdatedAt": "2026-12-08T04:46:28+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:00+00:00",
       "revenue": 53991112704.0,
       "revenueGrowth": 297.5,
       "roe": 32.368,
@@ -3035,7 +3036,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:28+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:00+00:00",
       "pe": 4.8691983,
       "forwardPe": 3.3232255,
       "peg": 0.06,
@@ -3052,7 +3053,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:28+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:00+00:00"
     },
     "MU": {
       "symbol": "MU",
@@ -3069,6 +3070,13 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
         },
         {
+          "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+          "summary": "Higher prices drove most of the flash memory maker's growth, and Monday's drop was about where they go next.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-08T05:43:02Z",
+          "url": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/"
+        },
+        {
           "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
           "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
           "source": "Investor's Business Daily",
@@ -3076,40 +3084,33 @@
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo"
         },
         {
+          "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
+          "summary": "Micron Technology Inc. (NASDAQ:MU) can resume share repurchases as soon as Wednesday, and investor Ross Gerber said the chipmaker should use its cash flow to buy back the whole company. A Bigger Buyback Micron’s share buybacks are limited by its direct funding agreement with the Department of Commerce under the U.S. CHIPS Act, which was finalized in December 2024. In a post on X, Gerber said Micron “just needs to buy back the whole company with its cash flow,” as the repurchases could begin this",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-08T03:53:36Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html"
+        },
+        {
           "title": "Micron's big run hits a surprising speed bump",
           "summary": "A veteran Bernstein analyst expects memory chip prices to peak soon, with effects for investors and gadget buyers.",
           "source": "TheStreet",
           "publishedAt": "2026-12-08T03:33:00Z",
           "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump"
-        },
-        {
-          "title": "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
-          "summary": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Investors Are Rushing to Dump. SanDisk saw its share price drop by 11.35 percent on Monday to close at $90.83 apiece, as investors turned pessimistic about the industry amid views that memory and storage prices are expected to decline soon. This followed a market note from […]",
-          "source": "Insider Monkey",
-          "publishedAt": "2026-12-08T03:32:15Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html"
-        },
-        {
-          "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
-          "summary": "Tariff talks between the U.S. and Korea have turned the spotlight onto semiconductor leaders, where premium AI chips and high-end memory now sit at the crossroads of policy risk and potential opportunity. Investor capital often shifts quickly when trade rules change, and waiting too long can result in watching others capture the next phase of value. This piece explains how three Korean high-value semiconductor stocks are exposed to the latest news and why that may be relevant for your...",
-          "source": "Simply Wall St.",
-          "publishedAt": "2026-12-08T01:10:17Z",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "美光科技当前股价下跌，日内跌幅显著，行业消息对记忆体板块情绪偏负。尽管公司营收高增长、ROE高、PE低位，Forward PE进一步偏低，短期可能受行业周期与大盘情绪影响波动，需关注记忆体价格与芯片行业政策风险对估值的影响。",
+        "summary": "美光科技当前价位波动显著，日线下挫，市场对其估值与前景存在分歧。高于行业的ROE与营收增速未能抵消市场对芯片周期及政策因素的担忧，短期可能继续承压，需关注股价对负面新闻与行业风险的敏感性。",
         "trend": "偏空",
         "riskLevel": "中",
         "catalysts": [
-          "行业对记忆体价格的预期下行及价格回落风险",
-          "对美光及同行的降级与大盘芯片股下跌带来的情绪压力",
-          "美光及韩国AI芯片领导者的政策与关税相关不确定性",
-          "市场对高估值科技股及高波动板块的短期抛售压力"
+          "市场对芯片股的整体情绪转弱，纳斯达克等指数接近 bearish 信号",
+          "同行降级与行业周期性回落对记忆体龙头的影响传导",
+          "美光潜在回购窗口与政策因素可能带来不确定性",
+          "Analyst 对记忆体价格峰值及利润持续性的谨慎点评"
         ],
-        "note": "信息源于近期新闻与公开数据，市场情绪可能快速变化，请关注行业价格周期与宏观政策信号的最新进展。",
-        "generatedAt": "2026-12-08T04:48:27+00:00",
+        "note": "信息来源多为市场情绪与短期事件，长期趋势需结合宏观与政策因素进一步观察。",
+        "generatedAt": "2026-12-08T08:06:55+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -3118,7 +3119,7 @@
       "changePercent": -4.76,
       "volume": 30653400,
       "marketCap": 769621650789.8885,
-      "quoteUpdatedAt": "2026-12-08T04:46:31+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:02+00:00",
       "revenue": 133188001792.0,
       "revenueGrowth": 379.3,
       "roe": 88.26,
@@ -3126,13 +3127,13 @@
       "dividendYield": 0.0833,
       "reportDate": "2026-08-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:31+00:00",
-      "pe": 9.782458,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:02+00:00",
+      "pe": 9.123099,
       "forwardPe": 3.3123763,
       "peg": 0.14,
       "profitMargin": 63.8,
       "operatingMargin": 74.59,
-      "eps": 69.32,
+      "eps": 74.33,
       "week52High": 1255.0,
       "week52Low": 221.69,
       "week52PositionPercent": 44.2,
@@ -3143,7 +3144,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:31+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:02+00:00"
     },
     "ANET": {
       "symbol": "ANET",
@@ -3209,7 +3210,7 @@
       "changePercent": -0.68,
       "volume": 5699600,
       "marketCap": 241562522596.40204,
-      "quoteUpdatedAt": "2026-12-08T04:46:33+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:05+00:00",
       "revenue": 11890100224.0,
       "revenueGrowth": 58.5,
       "roe": 33.519,
@@ -3217,7 +3218,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:33+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:05+00:00",
       "pe": 51.26005,
       "forwardPe": 31.671358,
       "peg": 1.25,
@@ -3234,7 +3235,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:33+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:05+00:00"
     },
     "VRT": {
       "symbol": "VRT",
@@ -3281,17 +3282,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "Vertiv当前股价下挫，日跌幅显著，PE下降但前瞻性盈利能力仍被关注。公司在AI基础设施叠加数据中心能源与冷却需求的背景下具备增长潜力，但近期市场对AI相关企业的情绪波动和整体估值回落可能拖累短期表现；需关注现金流及未来利润可持续性。",
+        "summary": "Vertiv 当前股价处于近期波动区间，日内跌幅显著，市盈率与未来估值存在分歧，行业AI与数据中心需求提升可能带来长期现金流增长的市场关注，但短期宏观和市场情绪波动仍可能压制股价。谨慎关注其在AI基础设施中的定位及资本回报情况。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "AI基础设施投资热度及数据中心扩容对Vertiv的需求",
-          "公司在能源与冷却解决方案上的市场渗透率提升",
-          "宏观对AI股情绪及市场对相关估值的修正",
-          "未来现金流和自由现金流的可持续性与增长路径"
+          "AI基础设施需求及数据中心用电与冷却解决方案的长期增长前景",
+          "Vertiv 在AI堆栈中的技术角色和市场份额变化",
+          "短期市场情绪及 AI 股票相关的波动对股价的冲击",
+          "现金流与自由现金流趋势的持续性及实现速度"
         ],
-        "note": "信息不足以确认短期买卖观点，需结合后续财报与行业数据再判断。",
-        "generatedAt": "2026-12-08T04:48:18+00:00",
+        "note": "信息不足以判断短期买卖价值，需关注后续盈利披露与现金流数据。",
+        "generatedAt": "2026-12-08T08:07:17+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -3300,7 +3301,7 @@
       "changePercent": -7.8,
       "volume": 7863500,
       "marketCap": 67297011423.32561,
-      "quoteUpdatedAt": "2026-12-08T04:46:36+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:08+00:00",
       "revenue": 13116600320.0,
       "revenueGrowth": 61.2,
       "roe": 46.567,
@@ -3308,7 +3309,7 @@
       "dividendYield": 0.1654,
       "reportDate": "2026-09-30",
       "sector": "Industrials",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:36+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:08+00:00",
       "pe": 32.66729,
       "forwardPe": 17.700254,
       "peg": 0.59,
@@ -3325,7 +3326,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:36+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:08+00:00"
     },
     "DELL": {
       "symbol": "DELL",
@@ -3391,14 +3392,14 @@
       "changePercent": -3.15,
       "volume": 8160200,
       "marketCap": 212450481598.66333,
-      "quoteUpdatedAt": "2026-12-08T04:46:39+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:10+00:00",
       "revenue": 179129008128.0,
       "revenueGrowth": 103.4,
       "grossMargin": 20.121,
       "dividendYield": 0.7228,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:39+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:10+00:00",
       "pe": 14.086847,
       "forwardPe": 9.606832,
       "peg": 0.59,
@@ -3415,7 +3416,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:39+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:10+00:00"
     },
     "CNQ.TO": {
       "symbol": "CNQ.TO",
@@ -3479,9 +3480,9 @@
       "price": 67.0,
       "change": 0.0,
       "changePercent": 0.0,
-      "volume": 27604786,
+      "volume": 27605000,
       "marketCap": 136353710000.0,
-      "quoteUpdatedAt": "2026-12-08T04:46:41+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:13+00:00",
       "revenue": 47952998400.0,
       "revenueGrowth": 34.4,
       "roe": 32.385,
@@ -3489,7 +3490,7 @@
       "dividendYield": 3.6761,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:41+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:13+00:00",
       "pe": 9.882006,
       "forwardPe": 11.295491,
       "peg": 0.44,
@@ -3506,7 +3507,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:41+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:13+00:00"
     },
     "TRP.TO": {
       "symbol": "TRP.TO",
@@ -3570,9 +3571,9 @@
       "price": 94.91000366210938,
       "change": -0.6199951171875,
       "changePercent": -0.65,
-      "volume": 6509088,
+      "volume": 6516300,
       "marketCap": 98874099914.42432,
-      "quoteUpdatedAt": "2026-12-08T04:46:44+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:15+00:00",
       "revenue": 16016000000.0,
       "revenueGrowth": 8.8,
       "roe": 12.145,
@@ -3580,7 +3581,7 @@
       "dividendYield": 3.6708,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:44+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:15+00:00",
       "pe": 25.58221,
       "forwardPe": 23.970623,
       "peg": 1.81,
@@ -3597,7 +3598,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:44+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:15+00:00"
     },
     "PPL.TO": {
       "symbol": "PPL.TO",
@@ -3640,9 +3641,9 @@
       "price": 73.69000244140625,
       "change": -0.05999755859375,
       "changePercent": -0.08,
-      "volume": 1285050,
+      "volume": 1291900,
       "marketCap": 42857294829.89502,
-      "quoteUpdatedAt": "2026-12-08T04:46:47+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:18+00:00",
       "revenue": 8350000128.0,
       "revenueGrowth": 21.7,
       "roe": 12.102,
@@ -3650,7 +3651,7 @@
       "dividendYield": 3.9218,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:47+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:18+00:00",
       "pe": 21.801775,
       "forwardPe": 23.128155,
       "peg": 2.01,
@@ -3667,7 +3668,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:47+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:18+00:00"
     },
     "CEG": {
       "symbol": "CEG",
@@ -3733,7 +3734,7 @@
       "changePercent": -1.34,
       "volume": 2980900,
       "marketCap": 85521734925.6864,
-      "quoteUpdatedAt": "2026-12-08T04:46:49+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:21+00:00",
       "revenue": 34250000384.0,
       "revenueGrowth": 45.4,
       "roe": 18.344,
@@ -3741,7 +3742,7 @@
       "dividendYield": 0.7022,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:49+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:21+00:00",
       "pe": 19.552252,
       "forwardPe": 18.150232,
       "peg": 0.65,
@@ -3758,7 +3759,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:49+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:21+00:00"
     },
     "NEE": {
       "symbol": "NEE",
@@ -3824,7 +3825,7 @@
       "changePercent": -0.48,
       "volume": 9378300,
       "marketCap": 182528542884.28195,
-      "quoteUpdatedAt": "2026-12-08T04:46:52+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:23+00:00",
       "revenue": 28824999936.0,
       "revenueGrowth": 1.6,
       "roe": 14.064,
@@ -3832,7 +3833,7 @@
       "dividendYield": 2.8634,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:52+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:23+00:00",
       "pe": 15.68108,
       "forwardPe": 19.917065,
       "peg": 0.44,
@@ -3849,7 +3850,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:52+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:23+00:00"
     },
     "TECK.B.TO": {
       "symbol": "TECK.B.TO",
@@ -3896,26 +3897,26 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "泰克资源股价近期承压，日跌幅明显，虽营收同比增长且ROE尚可，但市盈估值偏中性至偏高，长期受产量波动与劳資纠纷等因素影响。当前趋势需结合铜价、生产稳定性与监管动态谨慎观察。",
-        "trend": "偏空",
+        "summary": "泰克资源当前股价下跌，基本面指标显示盈利能力尚可，营收增长显著，但受铜价波动与罢工等因素影响，短期趋势较为谨慎，需关注产量与监管进展对前景的影响。",
+        "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "Quebrada Blanca等多阶段产能投入有望提升长期产能稳定性与韧性",
-          "与Anglo American的并购进展及中国监管审批结果",
-          "Highland Valley铜矿罢工对短期产量与成本的影响",
-          "铜价与全球矿产需求波动对盈利的潜在影响"
+          "Quebrada Blanca等多阶段产能提升有望稳定产量并提升运营韧性",
+          "钢铁与铜矿井罢工情况及其对产量的短期冲击",
+          "全球铜价与市场需求波动，以及对Teck资源的盈利弹性影响",
+          "与Anglo American合并相关的监管审批进展"
         ],
-        "note": "信息来源多为市场观点与新闻摘要，实际走势受宏观环境与监管因素影响较大，需关注最新公开披露的产能、成本及产量数据。",
-        "generatedAt": "2026-12-05T04:12:06+00:00",
+        "note": "信息披露来源有限，需密切关注产量变化、罢工动向及监管审批进展带来的不确定性。",
+        "generatedAt": "2026-12-08T08:07:27+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
-      "price": 79.54000091552734,
-      "change": -1.1399993896484375,
+      "price": 79.54,
+      "change": -1.140000305175775,
       "changePercent": -1.41,
       "volume": 1244228,
-      "marketCap": 39054103224.8035,
-      "quoteUpdatedAt": "2026-12-08T04:46:58+00:00",
+      "marketCap": 39054102775.28001,
+      "quoteUpdatedAt": "2026-12-08T08:05:29+00:00",
       "revenue": 15123000320.0,
       "revenueGrowth": 33.4,
       "roe": 13.577,
@@ -3923,13 +3924,13 @@
       "dividendYield": 0.6286,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:58+00:00",
-      "pe": 10.263226,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:29+00:00",
+      "pe": 10.119593,
       "forwardPe": 14.235755,
       "peg": 0.29,
       "profitMargin": 25.19,
       "operatingMargin": 37.07,
-      "eps": 7.75,
+      "eps": 7.86,
       "week52High": 99.91,
       "week52Low": 58.62,
       "week52PositionPercent": 50.7,
@@ -3940,7 +3941,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:58+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:29+00:00"
     },
     "FCX": {
       "symbol": "FCX",
@@ -3949,6 +3950,13 @@
       "nameZh": "自由港麦克莫兰",
       "theme": "矿产 / 铜",
       "news": [
+        {
+          "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+          "summary": "Dec 8 () - The US government is in talks with Glencore and First ‌Quantum to build a copper smelter ‌in Alabama, the Financial Times reported on Tuesday. The mining ​companies have discussed helping to build the country's third copper smelting facility, which could receive funding from the US Commerce Department, the ‌FT report added, ⁠citing people close to the situation.",
+          "source": "Reuters",
+          "publishedAt": "2026-12-08T05:40:29Z",
+          "url": "https://finance.yahoo.com/news/us-talks-glencore-first-quantum-054029758.html"
+        },
         {
           "title": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
           "summary": "In the closing of the recent trading day, Freeport-McMoRan (FCX) stood at $52.51, denoting a -2.87% move from the preceding trading day.",
@@ -3976,28 +3984,20 @@
           "source": "Barchart",
           "publishedAt": "2026-12-03T15:07:17Z",
           "url": "https://www.barchart.com/story/news/9122171/is-freeport-mcmoran-stock-outperforming-the-s-p-500"
-        },
-        {
-          "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?",
-          "summary": "Freeport-McMoRan shares have plunged 27% in three months amid copper price weakness, rising costs and lower volumes.",
-          "source": "Zacks",
-          "publishedAt": "2026-12-03T13:59:00Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fcxs-shares-tumble-27-3-135900980.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "当前股价回落至52美元附近，日线呈下跌，受铜价及需求波动影响。公司基本面指标显示盈利能力与股息水平尚可，市场对其AI相关关注及行业景气度有分歧。长期趋势需关注铜价、产量成本及全球经济不确定性。",
-        "trend": "偏空",
+        "summary": "自由港麦克莫兰当前股价回落，日线下跌受市场情绪影响，基本面显示营收增长与稳健的ROE，但Forward PE较低、股息率 modest；长期看有潜在美国铝铜加工扩产与AI基金关注度提升的间接利好，但短线波动风险较高。",
+        "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "铜价走弱或波动加剧对FCX盈利的直接影响",
-          "全球经济与基建需求恢复程度对铜矿产量与价格的影响",
-          "AI基金热度及市场对FCX潜在AI相关议题的情绪波动",
-          "成本上升或产量下降导致短期盈利压力"
+          "美国与Glencore/ First Quantum谈判建立铜冶炼厂，或带来政策/财政支持的潜在利好",
+          "AI对铜需求及相关资金关注度提高，可能影响铜价及相关龙头股估值",
+          "短期价格对市场情绪与行业周期敏感，近期日跌幅显著"
         ],
-        "note": "信息来自公开报道，趋势判断受铜价与行业环境驱动，存在不确定性。",
-        "generatedAt": "2026-12-08T04:48:56+00:00",
+        "note": "信息不足以确定明确趋势，需关注宏观铜市、美元走向及美国冶炼产能项目的落地进展。",
+        "generatedAt": "2026-12-08T08:07:03+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -4006,7 +4006,7 @@
       "changePercent": -2.09,
       "volume": 11063500,
       "marketCap": 75391540540.08318,
-      "quoteUpdatedAt": "2026-12-08T04:47:00+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:32+00:00",
       "revenue": 26442000384.0,
       "revenueGrowth": 8.2,
       "roe": 15.719,
@@ -4014,13 +4014,13 @@
       "dividendYield": 1.142,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:00+00:00",
-      "pe": 22.744589,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:32+00:00",
+      "pe": 22.07563,
       "forwardPe": 12.542433,
       "peg": 18.44,
       "profitMargin": 13.03,
       "operatingMargin": 28.6,
-      "eps": 2.31,
+      "eps": 2.38,
       "week52High": 80.24,
       "week52Low": 43.93,
       "week52PositionPercent": 23.7,
@@ -4031,7 +4031,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:00+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:32+00:00"
     },
     "NEM": {
       "symbol": "NEM",
@@ -4097,7 +4097,7 @@
       "changePercent": -1.57,
       "volume": 5013000,
       "marketCap": 116930013687.69748,
-      "quoteUpdatedAt": "2026-12-08T04:47:03+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:35+00:00",
       "revenue": 26606000128.0,
       "revenueGrowth": 15.2,
       "roe": 27.259,
@@ -4105,7 +4105,7 @@
       "dividendYield": 0.9243,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:03+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:35+00:00",
       "pe": 13.053364,
       "forwardPe": 11.322391,
       "peg": 0.45,
@@ -4122,7 +4122,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:03+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:35+00:00"
     },
     "BNS.TO": {
       "symbol": "BNS.TO",
@@ -4169,26 +4169,26 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "丰业银行近期财报显示盈利能力改善，来自加拿大银行与全球财富管理部门的收入提升，股价短期波动略偏 down，PE与Forward PE处于合理区间，股息率稳健。长期走势需关注信贷损失准备变化及宏观环境。",
+        "summary": "丰业银行（BNS.TO）近期股价下跌，日跌0.83%，估值指标显示PE约14.4、ForwardPE约11.26，股息率约3.79%。公司营收同比增长6.3%、ROE约12.1%，52周内位置居中偏高。新闻关注点在于其发行新债以优化资金结构及长期回报能力，但短期股价波动较大，需关注资本市场表现及潜在估值变化。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "加拿大银行业务与全球财富管理收入提升对利润的正向驱动",
-          "信用损失准备下降可能释放利润但需观察持续性",
-          "Forward PE低于历史水平，潜在估值回升空间",
-          "分红水平维持或提升的可持续性对长期投资者的吸引力"
+          "新债发行及资金结构调整对长期资本回报的潜在影响",
+          "最近90天与30天的股价回撤与市场情绪变化",
+          "长期资本回报与ROE的相对水平对估值的支撑或压力",
+          "金融市场环境对加拿大银行股的波动性"
         ],
-        "note": "信息基于公开新闻与数据，若宏观经济恶化或监管环境变化，可能改变银行业盈利前景。",
-        "generatedAt": "2026-12-02T13:29:20+00:00",
+        "note": "信息来源为公开新闻摘要，需结合后续财报与市场信号更新判断趋势，不排除短期波动风险。",
+        "generatedAt": "2026-12-08T08:07:42+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 118.20999908447266,
       "change": -0.9899978637695312,
       "changePercent": -0.83,
-      "volume": 4026048,
+      "volume": 4056600,
       "marketCap": 143059159530.2278,
-      "quoteUpdatedAt": "2026-12-08T04:47:06+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:37+00:00",
       "revenue": 35716001792.0,
       "revenueGrowth": 6.3,
       "roe": 12.088,
@@ -4196,13 +4196,13 @@
       "dividendYield": 3.7899,
       "reportDate": "2026-07-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:06+00:00",
-      "pe": 14.522112,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:37+00:00",
+      "pe": 14.398294,
       "forwardPe": 11.262117,
       "peg": 13.1,
       "profitMargin": 29.52,
       "operatingMargin": 39.53,
-      "eps": 8.14,
+      "eps": 8.21,
       "week52High": 135.4,
       "week52Low": 92.85,
       "week52PositionPercent": 59.6,
@@ -4213,7 +4213,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:06+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:37+00:00"
     },
     "BMO.TO": {
       "symbol": "BMO.TO",
@@ -4277,9 +4277,9 @@
       "price": 227.14999389648438,
       "change": -1.3000030517578125,
       "changePercent": -0.57,
-      "volume": 1082944,
+      "volume": 1125000,
       "marketCap": 156769853189.4473,
-      "quoteUpdatedAt": "2026-12-08T04:47:09+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:40+00:00",
       "revenue": 36032000000.0,
       "revenueGrowth": 4.3,
       "roe": 10.757,
@@ -4287,7 +4287,7 @@
       "dividendYield": 2.976,
       "reportDate": "2026-07-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:09+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:40+00:00",
       "pe": 17.885826,
       "forwardPe": 12.358643,
       "peg": 9.66,
@@ -4304,7 +4304,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:09+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:40+00:00"
     },
     "CM.TO": {
       "symbol": "CM.TO",
@@ -4368,9 +4368,9 @@
       "price": 155.4199981689453,
       "change": -0.290008544921875,
       "changePercent": -0.19,
-      "volume": 2425254,
+      "volume": 2440900,
       "marketCap": 139595173587.48285,
-      "quoteUpdatedAt": "2026-12-08T04:47:12+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:43+00:00",
       "revenue": 30592999424.0,
       "revenueGrowth": 8.4,
       "roe": 15.57,
@@ -4378,7 +4378,7 @@
       "dividendYield": 2.7538,
       "reportDate": "2026-07-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:12+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:43+00:00",
       "pe": 14.915546,
       "forwardPe": 13.671806,
       "peg": 1.66,
@@ -4395,7 +4395,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:12+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:43+00:00"
     },
     "JNJ": {
       "symbol": "JNJ",
@@ -4404,6 +4404,13 @@
       "nameZh": "强生",
       "theme": "医药 / 防御",
       "news": [
+        {
+          "title": "Will Fast Track Status Change Nanobiotix Stock Narrative",
+          "summary": "On 3 December 2026, Nanobiotix reported that Johnson & Johnson received FDA Fast Track designation for JNJ-1900, the NBTXR3 nanoradioenhancer, in combination with chemoradiotherapy and durvalumab for locally advanced, unresectable stage 2B and 3 non small cell lung cancer in the Phase 2 CONVERGE study. The decision extends NBTXR3 or JNJ-1900 beyond head and neck cancer into lung cancer, reinforcing Nanobiotix’s physics based radioenhancer concept across another large radiotherapy treated...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-08T07:11:40Z",
+          "url": "https://finance.yahoo.com/healthcare/articles/fast-track-status-change-nanobiotix-071140685.html"
+        },
         {
           "title": "Billionaire Prem Watsa’s Fairfax Made Equinox Gold Its Largest Holding at 24.5%, While Orla Mining and Johnson & Johnson Dropped Out",
           "summary": "A major position vanished from Prem Watsa's latest 13F, yet Fairfax never actually sold it. One merger rewrote the portfolio, and what replaced it leaves investors betting heavily on gold prices and flawless project execution.",
@@ -4431,28 +4438,20 @@
           "source": "Zacks",
           "publishedAt": "2026-12-07T13:37:00Z",
           "url": "https://finance.yahoo.com/healthcare/articles/stocks-keep-radar-cancer-care-133700166.html"
-        },
-        {
-          "title": "Can J&J's Neuroscience Unit Become a Key Long-Term Growth Driver?",
-          "summary": "JNJ's neuroscience business gains momentum as rising Spravato and Caplyta sales and a promising pipeline strengthen its long-term growth prospects.",
-          "source": "Zacks",
-          "publishedAt": "2026-12-07T13:18:00Z",
-          "url": "https://finance.yahoo.com/healthcare/articles/j-js-neuroscience-unit-become-131800456.html"
         }
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "强生当前股价上涨，近日涨幅显著，市盈率略高、前景复合增长稳健，分红稳定。需关注宏观利率与股市情绪波动对大盘与防御性股的影响，以及行业竞争与创新投入对长期盈利的影响。",
+        "summary": "强生（JNJ）当前股价波动略负，PE较高但Forward PE相对可接受，营收增速与ROE体现基本面稳健。新闻关注点集中在医械与肿瘤治疗领域的应用拓展（OTTAVA机器人系统、放疗增强剂等），以及外部资金流向与市场对黄金相关资产的关注。总体需关注外部创新进展对股价的潜在影响及行业竞争格局变化。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "盈利与营收增速维持在正向区间，ROE保持高水平",
-          "股息率接近2%，对防御性投资的吸引力",
-          "市场波动与对冲基金减仓可能带来短期情绪波动",
-          "ForwardPE 相对较低于历史与行业水平的情形需关注未来成长兑现"
+          "JNJ-1900/NBTXR3在放疗联合治疗中的进展与FDA快速通道资格可能带来长期治疗潜力的市场预期",
+          "OTTAVA机器人系统在美国医院的落地部署及临床应用扩展可能提升公司医疗服务与外部合作机会",
+          "市场对生物医药与医疗器械领域创新的持续关注，以及对强生在创新投资中的资金配置影响"
         ],
-        "note": "信息来源限定于公开数据及新闻，存在宏观环境与行业竞争等不确定性，不能据此作出买卖建议。",
-        "generatedAt": "2026-12-05T04:12:03+00:00",
+        "note": "信息源涉及多项创新治疗与市场情绪，短期波动可能受监管进展与竞争格局影响，需持续跟踪关键里程碑。",
+        "generatedAt": "2026-12-08T08:06:51+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -4461,20 +4460,20 @@
       "changePercent": -0.34,
       "volume": 5757800,
       "marketCap": 644942502179.8936,
-      "quoteUpdatedAt": "2026-12-08T04:47:14+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:45+00:00",
       "revenue": 99334995968.0,
       "revenueGrowth": 5.9,
       "grossMargin": 67.775,
       "dividendYield": 1.9857,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:14+00:00",
-      "pe": 40.715805,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:45+00:00",
+      "pe": 40.654022,
       "forwardPe": 23.171677,
       "peg": 7.5,
       "profitMargin": 16.2,
       "operatingMargin": 26.59,
-      "eps": 6.58,
+      "eps": 6.59,
       "week52High": 290.25,
       "week52Low": 199.91,
       "week52PositionPercent": 75.3,
@@ -4485,7 +4484,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:14+00:00",
+      "newsUpdatedAt": "2026-12-08T08:05:45+00:00",
       "roe": 20.018
     },
     "UNH": {
@@ -4552,21 +4551,21 @@
       "changePercent": -0.78,
       "volume": 5025600,
       "marketCap": 321313713773.48804,
-      "quoteUpdatedAt": "2026-12-08T04:47:17+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:48+00:00",
       "revenue": 450059010048.0,
       "revenueGrowth": -0.4,
       "roe": 15.773,
       "grossMargin": 20.048,
-      "dividendYield": 3.1735,
+      "dividendYield": 2.5572,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:17+00:00",
-      "pe": 20.668589,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:48+00:00",
+      "pe": 20.468037,
       "forwardPe": 15.281124,
       "peg": 12.33,
       "profitMargin": 3.53,
       "operatingMargin": 5.85,
-      "eps": 17.35,
+      "eps": 17.52,
       "week52High": 461.62,
       "week52Low": 255.97,
       "week52PositionPercent": 49.9,
@@ -4577,7 +4576,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:17+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:48+00:00"
     },
     "MRK": {
       "symbol": "MRK",
@@ -4624,17 +4623,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "默克当前价格走高，日涨幅积极，分红收益率较稳但债务水平与现金状况需关注；长期增长受核心药物增速放缓和专利到期影响的不确定性存在。",
+        "summary": "默沙东当前股价回撤，市盈率较高且前瞻性增长与ROE相对有限；近期新闻聚焦对创新疫苗线及合规评估的潜在风险，可能拖累短期情绪与估值。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "Keytruda相关治疗线和新适应症的 FDA 决策进展可能带来潜在增长点",
-          "SBLAs 相关的 Endometrial Cancer 申请进展及未来定价与市场接纳度",
-          "负债水平上升与现金余额下降可能在资金链与再投资方面带来压力",
-          "同业对比与股息持续性的投资者关注点（分红风险）"
+          "前瞻性增长与分红稳定性的新消息及行业资金流向变化",
+          "FDA对mRNA及相关药物标准审查对-Moderna/Merck等的潜在影响",
+          "关于 melanoma 疫苗及新药线的监管进展与市场接受度",
+          "股价与自由现金流的分配压力（股息率与现金流比率相关讨论）"
         ],
-        "note": "信息披露未涉及未来财务数据与药品商业化结果，趋势判定存在不确定性。",
-        "generatedAt": "2026-12-05T04:12:08+00:00",
+        "note": "信息不足以判断买卖，需关注监管动态、分红现金流与前瞻性盈利指引的变动。",
+        "generatedAt": "2026-12-08T08:07:33+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -4643,7 +4642,7 @@
       "changePercent": -1.02,
       "volume": 13088700,
       "marketCap": 352653403191.7328,
-      "quoteUpdatedAt": "2026-12-08T04:47:20+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:51+00:00",
       "revenue": 67377999872.0,
       "revenueGrowth": 4.7,
       "roe": 5.057,
@@ -4651,7 +4650,7 @@
       "dividendYield": 2.3768,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:20+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:51+00:00",
       "pe": 144.49495,
       "forwardPe": 15.956552,
       "peg": 10.68,
@@ -4668,7 +4667,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:20+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:51+00:00"
     },
     "XQQ.TO": {
       "symbol": "XQQ.TO",
@@ -4679,28 +4678,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "iShares 纳斯达克100 ETF（XQQ.TO）当前价格63.39，日跌约1.8%，PE约26.19，股息率0.24%，52周内低位相对位置为36.7%。缺乏营收增长与ROE等关键公开数据，近期暂无新闻驱动。总体呈现谨慎观望态势，需关注市场情绪与科技股行情的波动传导。",
+        "summary": "iShares 纳斯达克100 ETF（XQQ.TO）当前价格跌幅较大，日内下跌1.67%，PE约26.45，股息率较低约0.24%。在缺乏近期新闻驱动的情况下，价格动能偏向谨慎，需关注科技股与纳斯达克100相关板块的市场情绪与估值变化对ETF的影响。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "科技股板块轮动与美股大盘情绪变化",
-          "全球利率与货币政策预期的调整对科技股估值影响",
-          "iShares 纳斯达克100 ETF成分股个股表现及相关行业新闻",
-          "市场对20日线与52周高低点的技术性支撑/阻力变化"
+          "纳斯达克100成分股的表现与科技股估值波动",
+          "宏观经济数据与利率变化对成长股估值的影响",
+          "全球通胀与货币政策路径对科技股资金面的影响",
+          "ETF成分股权重变化及相关行业政策信号"
         ],
-        "note": "信息不足以判断未来走向，请结合市场整体环境与后续披露的数据再评估风险。",
-        "generatedAt": "2026-11-25T05:22:30+00:00",
+        "note": "信息不足以判断未来方向，请关注后续新闻更新与市场情绪变化。",
+        "generatedAt": "2026-12-08T08:07:19+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 64.02999877929688,
       "change": -1.0900039672851562,
       "changePercent": -1.67,
-      "volume": 372514,
+      "volume": 372500,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:47:25+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:56+00:00",
       "dividendYield": 0.2421,
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:25+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:56+00:00",
       "pe": 26.449697,
       "week52High": 76.14,
       "week52Low": 56.0,
@@ -4712,7 +4711,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:25+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:56+00:00"
     },
     "SMH": {
       "symbol": "SMH",
@@ -4778,9 +4777,9 @@
       "changePercent": -2.42,
       "volume": 9032100,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:47:28+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:59+00:00",
       "dividendYield": 0.261,
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:28+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:59+00:00",
       "pe": 22.85574,
       "week52High": 671.83,
       "week52Low": 338.06,
@@ -4792,7 +4791,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:28+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:59+00:00"
     },
     "SPCX": {
       "symbol": "SPCX",
@@ -4899,17 +4898,17 @@
       ],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "迈威尔（MRVL）当前股价下跌，日跌约6.54%，估值较高（PE 94.94，Forward PE 17.56），但营收增长约36.5%且ROE 8.65%。近期数据中心相关业务被外部因素波及，市场情绪对AI/数据中心供应链消息敏感，需关注行业景气及指导对未来业绩的影响。",
+        "summary": "迈威尔当前股价小幅下跌，日内-0.9%，市盈率滚动高位且ForwardPE合理化程度较低。营收增速仍然较高，但ROE偏低，股息率微弱。市场对AI相关需求和行业景气的预期较强，短期情绪或有抬升压力，需关注估值与盈利可持续性之间的平衡。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "数据中心相关业务收入及增长趋势及其对下季指引的影响",
-          "AI硬件供应链与产业链合作（如与NVIDIA相关项目）推进情况",
-          "市场对高PE公司估值的再评估与整体科技股情绪变化",
-          "外部新闻对数据中心和AI芯片需求的短期波动"
+          "AI相关需求与行业景气对半导体/芯片股的潜在提振",
+          "Analyst对Marvell及同行业龙头的资本市场关注度上升",
+          "市场对并购传闻与企业治理动态的情绪波动可能影响短期股价",
+          "Forward PE回归与营收增长的持续性对估值的影响"
         ],
-        "note": "信息来自公开新闻与财务数据，存在行业周期性波动与估值不确定性，请以官方披露为准。",
-        "generatedAt": "2026-12-04T23:00:43+00:00",
+        "note": "信息基础来自公开新闻与财务数据，存在市场情绪与行业周期性波动的不确定性。",
+        "generatedAt": "2026-12-08T08:07:37+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "USD",
@@ -4918,7 +4917,7 @@
       "changePercent": -0.9,
       "volume": 24216000,
       "marketCap": 132035778422.33276,
-      "quoteUpdatedAt": "2026-12-08T04:47:33+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:04+00:00",
       "revenue": 10531000320.0,
       "revenueGrowth": 52.1,
       "roe": 8.645,
@@ -4926,7 +4925,7 @@
       "dividendYield": 0.1636,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:33+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:04+00:00",
       "pe": 91.693756,
       "forwardPe": 16.954147,
       "peg": 18.58,
@@ -4943,7 +4942,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:33+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:04+00:00"
     },
     "COHR": {
       "symbol": "COHR",
@@ -5009,7 +5008,7 @@
       "changePercent": 0.63,
       "volume": 7477300,
       "marketCap": 47063273356.47984,
-      "quoteUpdatedAt": "2026-12-08T04:47:35+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:07+00:00",
       "revenue": 7907126784.0,
       "revenueGrowth": 49.9,
       "roe": 9.271,
@@ -5017,13 +5016,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:35+00:00",
-      "pe": 50.625,
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:07+00:00",
+      "pe": 49.47205,
       "forwardPe": 15.170089,
       "peg": 3.92,
       "profitMargin": 12.18,
       "operatingMargin": 14.11,
-      "eps": 4.72,
+      "eps": 4.83,
       "week52High": 440.0,
       "week52Low": 160.23,
       "week52PositionPercent": 28.1,
@@ -5034,7 +5033,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:35+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:07+00:00"
     },
     "EQIX": {
       "symbol": "EQIX",
@@ -5099,7 +5098,7 @@
       "changePercent": -0.6,
       "volume": 629400,
       "marketCap": 99765373879.59302,
-      "quoteUpdatedAt": "2026-12-08T04:47:37+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:09+00:00",
       "revenue": 10147000320.0,
       "revenueGrowth": 10.4,
       "roe": 11.45,
@@ -5107,7 +5106,7 @@
       "dividendYield": 2.0479,
       "reportDate": "2026-09-30",
       "sector": "Real Estate",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:37+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:09+00:00",
       "pe": 60.531532,
       "forwardPe": 48.70017,
       "peg": 2.13,
@@ -5124,7 +5123,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:37+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:09+00:00"
     },
     "DLR": {
       "symbol": "DLR",
@@ -5189,7 +5188,7 @@
       "changePercent": -1.78,
       "volume": 1676600,
       "marketCap": 62953424788.482056,
-      "quoteUpdatedAt": "2026-12-08T04:47:40+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:12+00:00",
       "revenue": 7080731136.0,
       "revenueGrowth": 20.7,
       "roe": 3.339,
@@ -5197,7 +5196,7 @@
       "dividendYield": 2.9327,
       "reportDate": "2026-09-30",
       "sector": "Real Estate",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:40+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:12+00:00",
       "pe": 70.21097,
       "forwardPe": 57.5263,
       "peg": 854.11,
@@ -5214,7 +5213,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:40+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:12+00:00"
     },
     "NOW": {
       "symbol": "NOW",
@@ -5280,7 +5279,7 @@
       "changePercent": -0.1,
       "volume": 17571200,
       "marketCap": 86655688112.77008,
-      "quoteUpdatedAt": "2026-12-08T04:47:43+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:14+00:00",
       "revenue": 15431000064.0,
       "revenueGrowth": 20.5,
       "roe": 11.846,
@@ -5288,7 +5287,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:43+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:14+00:00",
       "pe": 60.064747,
       "forwardPe": 17.374962,
       "peg": 1.4,
@@ -5305,7 +5304,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:43+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:14+00:00"
     },
     "SNOW": {
       "symbol": "SNOW",
@@ -5371,7 +5370,7 @@
       "changePercent": -2.74,
       "volume": 5009600,
       "marketCap": 100637185565.18555,
-      "quoteUpdatedAt": "2026-12-08T04:47:45+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:17+00:00",
       "revenue": 5957112832.0,
       "revenueGrowth": 43.1,
       "roe": -58.231,
@@ -5379,12 +5378,12 @@
       "dividendYield": 0.0,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:45+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:17+00:00",
       "forwardPe": 90.03506,
       "peg": 4.4617,
       "profitMargin": -17.22,
       "operatingMargin": -19.0,
-      "eps": -2.85,
+      "eps": -2.96,
       "week52High": 384.56,
       "week52Low": 118.3,
       "week52PositionPercent": 61.7,
@@ -5395,7 +5394,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:45+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:17+00:00"
     },
     "DDOG": {
       "symbol": "DDOG",
@@ -5461,7 +5460,7 @@
       "changePercent": -5.22,
       "volume": 5285900,
       "marketCap": 63052469838.43712,
-      "quoteUpdatedAt": "2026-12-08T04:47:48+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:19+00:00",
       "revenue": 4278163968.0,
       "revenueGrowth": 35.2,
       "roe": 6.426,
@@ -5469,7 +5468,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:48+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:19+00:00",
       "pe": 242.55554,
       "forwardPe": 54.868202,
       "peg": 6.01,
@@ -5486,7 +5485,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:48+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:19+00:00"
     },
     "AMAT": {
       "symbol": "AMAT",
@@ -5552,7 +5551,7 @@
       "changePercent": -1.56,
       "volume": 6356500,
       "marketCap": 247650016125.08624,
-      "quoteUpdatedAt": "2026-12-08T04:47:50+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:22+00:00",
       "revenue": 34446000128.0,
       "revenueGrowth": 53.1,
       "roe": 43.37,
@@ -5560,7 +5559,7 @@
       "dividendYield": 0.6569,
       "reportDate": "2026-07-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:50+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:22+00:00",
       "pe": 24.727417,
       "forwardPe": 12.601021,
       "peg": 1.87,
@@ -5577,7 +5576,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:50+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:22+00:00"
     },
     "VST": {
       "symbol": "VST",
@@ -5643,7 +5642,7 @@
       "changePercent": 1.68,
       "volume": 4549600,
       "marketCap": 43853189269.080826,
-      "quoteUpdatedAt": "2026-12-08T04:47:53+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:24+00:00",
       "revenue": 20587999232.0,
       "revenueGrowth": 27.7,
       "roe": 46.329,
@@ -5651,13 +5650,13 @@
       "dividendYield": 0.7074,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:53+00:00",
-      "pe": 17.437248,
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:24+00:00",
+      "pe": 17.460812,
       "forwardPe": 13.159384,
       "peg": 1.66,
       "profitMargin": 13.15,
       "operatingMargin": 23.0,
-      "eps": 7.41,
+      "eps": 7.4,
       "week52High": 182.56,
       "week52Low": 110.89,
       "week52PositionPercent": 25.6,
@@ -5668,7 +5667,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:53+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:24+00:00"
     },
     "GEV": {
       "symbol": "GEV",
@@ -5734,7 +5733,7 @@
       "changePercent": -4.97,
       "volume": 4159100,
       "marketCap": 193590095090.4303,
-      "quoteUpdatedAt": "2026-12-08T04:47:58+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:27+00:00",
       "revenue": 44039999488.0,
       "revenueGrowth": 26.8,
       "roe": 93.035,
@@ -5742,7 +5741,7 @@
       "dividendYield": 0.2734,
       "reportDate": "2026-09-30",
       "sector": "Industrials",
-      "fundamentalsUpdatedAt": "2026-12-08T04:47:58+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:27+00:00",
       "pe": 19.202415,
       "forwardPe": 27.876936,
       "peg": 0.04,
@@ -5759,7 +5758,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:47:58+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:27+00:00"
     },
     "ZNQ.TO": {
       "symbol": "ZNQ.TO",
@@ -5770,28 +5769,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "BMO 纳斯达克100 ETF (ZNQ.TO) 当前价格约123.81，加日跌-2.83%，52周位置中位偏高区间（约50.8%）。公开信息有限，缺乏盈利与估值数据，难以判断明确方向。短期可能受股价波动与市场情绪影响。",
+        "summary": "BMO 纳斯达克100 ETF (ZNQ.TO) 现价约121.94，日内下跌约1.51%。当前缺乏公开披露的估值与业绩指标信息，需以价格走势和市场情绪为主观推断依据。52周位置处于中高位区间，股息率约0.23%。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "全球股市波动与科技股板块表现变化",
-          "与纳斯达克100相关的宏观因素（利率、经济数据、政策变动）",
-          "ETF成分股权重与行业轮动影响",
-          "股息率变动对投资者情绪的潜在影响"
+          "全球科技股与纳斯达克100相关指数波动",
+          "外部利率与市场风险偏好变化",
+          "公司分红政策及对基金资产配置的影响",
+          "宏观经济数据与美股市场情绪波动"
         ],
-        "note": "信息不足以确定趋势，需要关注后续公告、成分股变动和宏观环境。",
-        "generatedAt": "2026-12-05T04:12:28+00:00",
+        "note": "目前缺乏披露的基本面关键指标，趋势判断需结合后续行情与市场消息更新。",
+        "generatedAt": "2026-12-08T08:07:23+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 121.94000244140625,
       "change": -1.8699951171875,
       "changePercent": -1.51,
-      "volume": 74232,
+      "volume": 74200,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:48:03+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:32+00:00",
       "dividendYield": 0.2296,
-      "fundamentalsUpdatedAt": "2026-12-08T04:48:03+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:32+00:00",
       "week52High": 144.14,
       "week52Low": 102.84,
       "week52PositionPercent": 46.2,
@@ -5802,7 +5801,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:48:03+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:32+00:00"
     },
     "ZQQ.TO": {
       "symbol": "ZQQ.TO",
@@ -5813,28 +5812,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "ZQQ.TO 为BMO纳斯达克100加币对冲ETF，近期股价下跌约2%；未披露基本面关键指标，股息率约0.26%，52周处于中位偏后位置。缺乏近期新闻信息，趋势判断需结合市场环境与宏观因素。",
+        "summary": "ZQQ.TO（BMO 纳斯达克100加币对冲ETF）近期股价下跌，日涨跌-1.65%，周内位置处于历史52周高位前后区间。缺乏公开披露的基本面数据，当前PE、营收等指标 unavailable，股息率约0.26%。在公开信息有限的情况下，需关注美元走强/风险偏好及对冲ETF成分股的波动对趋势的影响。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "美股科技指数波动与纳斯达克100成分股表现",
-          "加元汇率波动对对冲ETF的币种风险影响",
-          "市场对全球科技股与成长股估值调整",
-          "未来可能的分红变动或交易成本变化"
+          "对冲ETF对纳斯达克100成分股波动的敏感度",
+          "美元汇率与加拿大市场资金流向变化",
+          "美股科技股整体走势及相关行业新闻",
+          "每日成交量变化与流动性情况"
         ],
-        "note": "信息披露有限，若后续公布分红、费用、成分股调整等信息，可能影响风险与趋势。",
-        "generatedAt": "2026-11-25T05:22:27+00:00",
+        "note": "信息披露不足，无法判断长期趋势，需结合后续公开数据与市场环境持续观察。",
+        "generatedAt": "2026-12-08T08:07:21+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 177.66000366210938,
       "change": -2.9799957275390625,
       "changePercent": -1.65,
-      "volume": 160798,
+      "volume": 160800,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:48:05+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:34+00:00",
       "dividendYield": 0.2589,
-      "fundamentalsUpdatedAt": "2026-12-08T04:48:05+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:34+00:00",
       "week52High": 211.42,
       "week52Low": 155.32,
       "week52PositionPercent": 39.8,
@@ -5845,7 +5844,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:48:05+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:34+00:00"
     },
     "TEC.TO": {
       "symbol": "TEC.TO",
@@ -5856,28 +5855,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "TD全球科技龙头ETF TEC.TO近期股价下跌，日线表现偏空，估值在市盈率约25左右，股息率约0.073%。无近期新闻披露，信息面相对有限，需关注市场整体风向与科技板块行情波动对ETF的影响。",
-        "trend": "偏空",
+        "summary": "TD 全球科技龙头ETF（TEC.TO）当前股价约55.72，日内下跌约1.12%。公开信息仅显示市盈率约24.62，股息率约0.0736%，52周内位置在中上区间（约46%）。缺乏营收、ROE等关键指标与最新新闻，趋势信号相对有限。",
+        "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "全球科技股行情波动可能扩大/收窄",
-          "相关科技行业政策与利率环境变化",
-          "投资者对高估值科技股风险偏好变化",
-          "指数成分股调整或再平衡可能影响TEC.TO表现"
+          "科技板块全球景气度变化可能影响相关ETF表现",
+          "货币政策与利率走向对股市估值的潜在影响",
+          "TEC成分股行业龙头表现及行业创新驱动",
+          "全球贸易与供应链波动对科技股的潜在影响"
         ],
-        "note": "信息来源有限，缺乏行业与公司层面的近期新闻，趋势判断需结合后续公开数据更新。",
-        "generatedAt": "2026-12-05T04:12:26+00:00",
+        "note": "信息不足以判断明确趋势，请关注后续披露的营收、利润等关键数据与新闻更新。",
+        "generatedAt": "2026-12-08T08:07:29+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 55.720001220703125,
       "change": -0.6299972534179688,
       "changePercent": -1.12,
-      "volume": 42173,
+      "volume": 42200,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:48:07+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:37+00:00",
       "dividendYield": 0.0736,
-      "fundamentalsUpdatedAt": "2026-12-08T04:48:07+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:37+00:00",
       "pe": 24.622614,
       "week52High": 66.99,
       "week52Low": 46.13,
@@ -5889,7 +5888,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:48:07+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:37+00:00"
     },
     "XIT.TO": {
       "symbol": "XIT.TO",
@@ -5900,28 +5899,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "iShares 加拿大科技ETF（XIT.TO）当前价格约72.99，加拿大科技板块代表性ETF，日内下跌约2.01%，市盈率约28.31，股息率约3.15%。近期无新增新闻信息，历史52周位于中等偏高区间（约51.2%）。",
+        "summary": "iShares 加拿大科技ETF XIT.TO 现价约75.12，日跌约1.11%，市盈率约29.14，股息率约0.0306%。近52周中位于分位约58.8%，短期波动需关注全球科技股情绪与加拿大市场动向，暂无最新新闻驱动信息。",
         "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "加拿大科技行业盈利与收入增速变化",
-          "全球科技股行情与美股科技板块走势对比",
-          "利率与通胀环境对科技估值的影响",
-          "加拿大经济数据与科技创新政策变动"
+          "全球科技股波动对加拿大科技板块的传导效应",
+          "加拿大科技行业企业盈利与创新动向",
+          "能源/利率环境对资本支出的影响",
+          "宏观经济数据及美国科技市场情绪"
         ],
-        "note": "信息不足以判断未来方向，需关注宏观利率、科技行业增速与汇率波动的综合影响。",
-        "generatedAt": "2026-11-25T05:22:25+00:00",
+        "note": "信息缺乏近期新闻驱动，趋势判断需结合后续披露的业绩与市场环境更新。",
+        "generatedAt": "2026-12-08T08:07:31+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 75.12000274658203,
       "change": -0.839996337890625,
       "changePercent": -1.11,
-      "volume": 25253,
+      "volume": 25300,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:48:10+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:39+00:00",
       "dividendYield": 0.0306,
-      "fundamentalsUpdatedAt": "2026-12-08T04:48:10+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:39+00:00",
       "pe": 29.136154,
       "week52High": 86.55,
       "week52Low": 58.78,
@@ -5933,7 +5932,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:48:10+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:39+00:00"
     },
     "XCHP.TO": {
       "symbol": "XCHP.TO",
@@ -5944,28 +5943,28 @@
       "news": [],
       "aiAnalysis": {
         "status": "ok",
-        "summary": "iShares 半导体ETF（XCHP.TO）现价102.0，日内下跌6.9%。当前市盈率约29.65，股息率约0.0676%。近年52周内位置为36.3%，缺乏近期新闻信息，趋势与驱动因素需结合市场环境判断。",
-        "trend": "偏空",
+        "summary": "iShares 半导体ETF（XCHP.TO）当前价格约97.91，日内下跌约4.01%，PE约28.46，股息率0.0705%。区间表现及尚未披露的ForwardPE、营收增长与ROE信息有限，近期新闻为空，市场情绪可能受半导体周期波动及行业资金流向影响而呈现不确定性。",
+        "trend": "中性",
         "riskLevel": "中",
         "catalysts": [
-          "全球半导体需求与产能变化对相关板块的影响",
-          "美元与利率环境波动对科技股估值的影响",
-          "全球供应链稳定性及芯片制造产能利用率变化",
-          "行业政策与贸易环境的持续不确定性"
+          "全球半导体需求波动与周期性变化",
+          "科技股及ETF资金流向的短期波动",
+          "行业政策与进口/出口管制可能影响半导体供应链",
+          "股息率相对较低，对收益驱动依赖有限"
         ],
-        "note": "信息不足以判断未来趋势，需要结合新的市场数据和新闻更新。",
-        "generatedAt": "2026-12-05T04:11:57+00:00",
+        "note": "信息不足以评估完整基本面，ForwardPE、营收增长和ROE等关键指标缺失，趋势判断需结合后续披露的数据更新。",
+        "generatedAt": "2026-12-08T08:07:13+00:00",
         "model": "gpt-5-nano"
       },
       "currency": "CAD",
       "price": 97.91000366210938,
       "change": -4.089996337890625,
       "changePercent": -4.01,
-      "volume": 39778,
+      "volume": 39800,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-08T04:48:12+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:06:41+00:00",
       "dividendYield": 0.0705,
-      "fundamentalsUpdatedAt": "2026-12-08T04:48:12+00:00",
+      "fundamentalsUpdatedAt": "2026-12-08T08:06:41+00:00",
       "pe": 28.462145,
       "week52High": 161.33,
       "week52Low": 68.26,
@@ -5977,7 +5976,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:48:12+00:00"
+      "newsUpdatedAt": "2026-12-08T08:06:41+00:00"
     },
     "CCO.TO": {
       "symbol": "CCO.TO",
@@ -6041,9 +6040,9 @@
       "price": 92.68000030517578,
       "change": -1.2300033569335938,
       "changePercent": -1.31,
-      "volume": 1443310,
+      "volume": 1449800,
       "marketCap": 40365196626.63412,
-      "quoteUpdatedAt": "2026-12-08T04:46:55+00:00",
+      "quoteUpdatedAt": "2026-12-08T08:05:26+00:00",
       "revenue": 3479130880.0,
       "revenueGrowth": 0.7,
       "roe": 5.676,
@@ -6051,13 +6050,13 @@
       "dividendYield": 0.259,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-08T04:46:55+00:00",
-      "pe": 101.84615,
+      "fundamentalsUpdatedAt": "2026-12-08T08:05:26+00:00",
+      "pe": 100.73913,
       "forwardPe": 39.43276,
       "peg": 1.74,
       "profitMargin": 11.43,
       "operatingMargin": 12.89,
-      "eps": 0.91,
+      "eps": 0.92,
       "week52High": 182.72,
       "week52Low": 80.83,
       "week52PositionPercent": 11.6,
@@ -6068,7 +6067,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-08T04:46:55+00:00"
+      "newsUpdatedAt": "2026-12-08T08:05:26+00:00"
     }
   }
 }
