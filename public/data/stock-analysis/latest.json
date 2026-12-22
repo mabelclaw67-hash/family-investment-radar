@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T22:51:37+00:00",
-  "marketDate": "2026-12-21",
+  "generatedAt": "2026-12-22T03:46:45+00:00",
+  "marketDate": "2026-12-22",
   "watchlistSource": "Google Sheet '11 Stock Analysis' via Apps Script (read-only)",
   "engine": "dsa-adapter (daily_stock_analysis vendored modules + yfinance)",
   "runScope": "full",
@@ -24,7 +24,7 @@
     "placeholder": 4
   },
   "rateLimitEvents": 0,
-  "runSeconds": 209.1,
+  "runSeconds": 203.7,
   "aiAnalyzed": 72,
   "newsCovered": 68,
   "thisRunAi": {
@@ -96,9 +96,9 @@
       "price": 141.44000244140625,
       "change": 0.1591,
       "changePercent": 0.11,
-      "volume": 234550756,
+      "volume": 235451500,
       "marketCap": 3394560058593.75,
-      "quoteUpdatedAt": "2026-12-21T22:48:08+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:21+00:00",
       "revenue": 115844000000.0,
       "revenueGrowth": 103.2137,
       "roe": 117.364,
@@ -106,7 +106,7 @@
       "dividendYield": 0.5373,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:08+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:21+00:00",
       "pe": 14.825996,
       "forwardPe": 8.508985,
       "peg": 0.15,
@@ -123,7 +123,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:08+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:21+00:00"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -187,11 +187,11 @@
       "price": 677.989990234375,
       "change": -0.61,
       "changePercent": -0.09,
-      "volume": 43133977,
+      "volume": 43504100,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:50:36+00:00",
-      "dividendYield": 0.4559,
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:36+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:45+00:00",
+      "dividendYield": 0.6301,
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:45+00:00",
       "pe": 25.464745,
       "week52High": 762.86,
       "week52Low": 555.6,
@@ -203,7 +203,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:36+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:45+00:00"
     },
     "VFV.TO": {
       "symbol": "VFV.TO",
@@ -241,9 +241,9 @@
       "changePercent": 0.18,
       "volume": 261104,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:50:29+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:38+00:00",
       "dividendYield": 0.8636,
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:29+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:38+00:00",
       "pe": 22.01147,
       "week52High": 197.83,
       "week52Low": 155.95,
@@ -255,7 +255,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:29+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:38+00:00"
     },
     "HXQ.TO": {
       "symbol": "HXQ.TO",
@@ -285,8 +285,8 @@
       "changePercent": -0.15,
       "volume": 30326,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:51:04+00:00",
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:04+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:13+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:13+00:00",
       "week52High": 128.37,
       "week52Low": 91.48,
       "week52PositionPercent": 64.9,
@@ -297,7 +297,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:04+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:13+00:00"
     },
     "XIU.TO": {
       "symbol": "XIU.TO",
@@ -335,9 +335,9 @@
       "changePercent": 0.46,
       "volume": 4544877,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:48:55+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:06+00:00",
       "dividendYield": 2.1746,
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:55+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:06+00:00",
       "pe": 18.618908,
       "week52High": 55.0,
       "week52Low": 46.02,
@@ -349,7 +349,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:55+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:06+00:00"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -359,39 +359,39 @@
       "theme": "AI / 电动车",
       "news": [
         {
+          "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+          "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-22T01:20:02Z",
+          "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
+        },
+        {
+          "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+          "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-22T00:05:01Z",
+          "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
+        },
+        {
+          "title": "See The Metropolitan, the redevelopment of Metrocenter",
+          "summary": "The Metropolitan, the redeveloped Metrocenter, will include up to 2,000 housing units on the 80-acre former mall.",
+          "source": "AZCentral | The Arizona Republic",
+          "publishedAt": "2026-12-21T23:59:12Z",
+          "url": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/"
+        },
+        {
+          "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+          "summary": "On Dec. 21, 2026, Rivian shares surged as investors bet on robotaxi plans and watch for R2 ramp confirmation.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-21T23:05:19Z",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/"
+        },
+        {
           "title": "SpaceX launches Starship 16 following fuel leak delay",
           "summary": "SpaceX (SPCX) launched its Starship Flight 16 on Monday as Elon Musk's space operator deploys a variety of Starlink satellites and hopes to achieve the first-ever catch of both its booster rocket and ship.",
           "source": "Yahoo Finance Video",
           "publishedAt": "2026-12-21T21:32:44Z",
           "url": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html"
-        },
-        {
-          "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
-          "summary": "Gradually investing in Tesla through dollar-cost averaging could help smooth volatility, but it’s unclear whether the EV maker’s growth pivot will yield strong, satisfactory, or weak returns.",
-          "source": "Motley Fool",
-          "publishedAt": "2026-12-21T21:05:01Z",
-          "url": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/"
-        },
-        {
-          "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
-          "summary": "Truist Securities cut its price target on the ride-hailing giant’s stock to $94 from $112.",
-          "source": "Stocktwits",
-          "publishedAt": "2026-12-21T21:03:57Z",
-          "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES"
-        },
-        {
-          "title": "Tesla lands $40M state grant for $8B chipmaking expansion at Austin Gigafactory",
-          "summary": "Elon Musk and 1 Tesla Road (Getty, Google Maps)Elon Musk’s Tesla locked in public incentives to assist with its massive semiconductor research and fabrication facility, dubbed Giga Texas, that’s set to rise as an expansion of the company’s Gigafactory at 1 Tesla Road in Austin. The addition of public cash is the latest in a long line of moves Tesla has made over 2026, which includes massive advancements in Central Texas and the Houston area. Outgoing Gov. Greg Abbott announced that Tesla has bee",
-          "source": "The Real Deal",
-          "publishedAt": "2026-12-21T21:00:00Z",
-          "url": "https://finance.yahoo.com/technology/articles/tesla-lands-40m-state-grant-210000783.html"
-        },
-        {
-          "title": "Musk Said Kids Would Get SpaceX Shares “a Few Days Before Christmas.” He Delivered. Holders Shouldn’t Expect It to Stop",
-          "summary": "Key TakeawaysSpaceX shares started arriving in children’s Trump Accounts on Dec. 21, two per child: one from SpaceX and one from Elon Musk.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T20:11:55Z",
-          "url": "https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&tlnk=yf-261221-cc3vpv33"
         }
       ],
       "aiAnalysis": {
@@ -413,9 +413,9 @@
       "price": 391.5400085449219,
       "change": -0.96,
       "changePercent": -0.24,
-      "volume": 26761708,
+      "volume": 27044200,
       "marketCap": 1547662879952.848,
-      "quoteUpdatedAt": "2026-12-21T22:48:12+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:24+00:00",
       "revenue": 28046000000.0,
       "revenueGrowth": -0.1744,
       "roe": 3.844,
@@ -423,7 +423,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:12+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:24+00:00",
       "pe": 412.14737,
       "forwardPe": 181.75151,
       "peg": 37.07,
@@ -440,7 +440,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:12+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:24+00:00"
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -449,6 +449,20 @@
       "nameZh": "谷歌母公司",
       "theme": "AI / 云 / 平台",
       "news": [
+        {
+          "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+          "summary": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-22T01:43:02Z",
+          "url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/"
+        },
+        {
+          "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+          "summary": "Primoris Services has seen sharp swings in recent years, and the current share price now raises a clear question for investors who care most about cash flows. After such a volatile run, the issue is whether the cash the business can generate over time lines up with where the stock trades today. Over the past 5 years the stock has gained 215.8%, which puts a lot of weight on whether the underlying cash generation can support that kind of value creation. Primoris Services has been linked to...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-22T00:13:03Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html"
+        },
         {
           "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
           "summary": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
@@ -469,20 +483,6 @@
           "source": "Yahoo Finance",
           "publishedAt": "2026-12-21T21:48:47Z",
           "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"
-        },
-        {
-          "title": "Why Berkshire is betting on Delta’s premium-airline model",
-          "summary": "Berkshire Hathaway (BRK-B, BRK-A) is doubling down on Delta Air Lines (DAL), with its second-biggest stock purchase this year bringing its stake in the airline above 10%.\n\nYahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down Berkshire's latest portfolio move and why it makes sense.",
-          "source": "Yahoo Finance Video",
-          "publishedAt": "2026-12-21T21:35:12Z",
-          "url": "https://finance.yahoo.com/video/why-berkshire-is-betting-on-deltas-premium-airline-model-213512624.html"
-        },
-        {
-          "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-          "summary": "Quick Read Deepwater Asset Management’s Gene Munster has shifted from cautious to \"cautiously optimistic\" on Alphabet, saying Google’s latest move to restrict rival AI agents could strengthen its competitive position. Starting Feb. 1, 2027, third-party AI agents such as Elon...",
-          "source": "Benzinga",
-          "publishedAt": "2026-12-21T21:30:04Z",
-          "url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-213004556.html"
         }
       ],
       "aiAnalysis": {
@@ -504,9 +504,9 @@
       "price": 290.1600036621094,
       "change": 6.06,
       "changePercent": 2.13,
-      "volume": 37620755,
+      "volume": 37730500,
       "marketCap": 3567227085021.9727,
-      "quoteUpdatedAt": "2026-12-21T22:48:14+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:27+00:00",
       "revenue": 127577000000.0,
       "revenueGrowth": 24.6526,
       "roe": 44.286,
@@ -514,7 +514,7 @@
       "dividendYield": 0.2998,
       "reportDate": "2026-09-30",
       "sector": "Communication Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:14+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:27+00:00",
       "pe": 15.010864,
       "forwardPe": 18.843529,
       "peg": 0.49,
@@ -531,7 +531,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:14+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:27+00:00"
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -548,32 +548,32 @@
           "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html"
         },
         {
-          "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-          "summary": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
+          "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+          "summary": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models alongside earlier access for defenders. These comments spotlight Microsoft’s effort to fuse its AI investments with its security portfolio, positioning the company as both a provider of cyber defense tools and a central voice in emerging AI safety rules. We will look at how...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-22T02:09:10Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html"
+        },
+        {
+          "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+          "summary": "Microsoft AI chief Mustafa Suleyman said Britain should \"massively increase inheritance tax\" so most people start \"broadly afresh.\" Under U.S. law today, a 68-year-old widow with $2 million owes no federal estate tax, and her two children's main tax is about $264,000 of income tax on her IRA, spread over 10 years.",
+          "source": "24/7 Wall St.",
+          "publishedAt": "2026-12-22T01:17:00Z",
+          "url": "https://247wallst.com/investing/2026/12/21/we-should-not-have-transition-of-value-from-one-generation-to-the-next-says-microsoft-ai-ceo-mustafa-suleyman-who-just-called-for-a-massive-inheritance-tax-increase-a-68-year-old-widow-with-2/"
+        },
+        {
+          "title": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+          "summary": "AI-driven cyber threats are moving faster than many defenses, and Microsoft’s public push for tougher rules and “verification by design” has turned cybersecurity and software verification from a niche interest into front-page risk. Investors are now watching which businesses could benefit from that surge in focus, and which might feel pressure on pricing power. This article walks through three stocks exposed to that story and why each deserves a closer look. The stocks highlighted below are...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-22T01:09:32Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-investors-watching-010932218.html"
+        },
+        {
+          "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+          "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
           "source": "Motley Fool",
-          "publishedAt": "2026-12-21T22:20:15Z",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/"
-        },
-        {
-          "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-          "summary": "Oracle stock jumped as the artificial intelligence trade rose.",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-21T14:37:18Z",
-          "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html"
-        },
-        {
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-21T21:55:48Z",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-blasts-ai-labs-215548637.html"
-        },
-        {
-          "title": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
-          "summary": "Key TakeawaysCloudflare shares rose 6% today after Microsoft CEO Satya Nadella warned that AI could make cyber defense a “permanent tax” on businesses. CrowdStrike, Zscaler and Fortinet rose on the same warning, but Cloudflare’s 39% revenue growth is faster than any of theirs.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T21:50:35Z",
-          "url": "https://www.tikr.com/blog/cloudflare-soars-6-as-microsoft-ceo-warns-ai-cyber-costs-could-be-a-permanent-tax?ref=yahoofinance&tlnk=yf-261221-4q2f7fh3"
+          "publishedAt": "2026-12-22T00:05:01Z",
+          "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
         }
       ],
       "aiAnalysis": {
@@ -595,9 +595,9 @@
       "price": 458.760009765625,
       "change": 5.26,
       "changePercent": 1.16,
-      "volume": 27406760,
+      "volume": 28457500,
       "marketCap": 3406841085196.951,
-      "quoteUpdatedAt": "2026-12-21T22:48:17+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:30+00:00",
       "revenue": 92279000000.0,
       "revenueGrowth": 18.8045,
       "roe": 34.221,
@@ -605,7 +605,7 @@
       "dividendYield": 0.8087,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:17+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:30+00:00",
       "pe": 23.943634,
       "forwardPe": 18.935265,
       "peg": 1.39,
@@ -622,7 +622,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:17+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:30+00:00"
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -639,11 +639,11 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
         },
         {
-          "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals",
+          "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals",
           "summary": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
           "source": "Yahoo Finance",
           "publishedAt": "2026-12-21T17:48:00Z",
-          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html"
+          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
         },
         {
           "title": "Why nuclear power is the next frontier of the AI boom",
@@ -653,18 +653,18 @@
           "url": "https://finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html"
         },
         {
-          "title": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
-          "summary": "Key TakeawaysJPMorgan Asset Management’s Oksana Aronov said the real limit on AI spending is how fast the payoff arrives, after the Fed raised rates for the second time this year on Dec. 9.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T21:36:14Z",
-          "url": "https://www.tikr.com/blog/opinion-rates-are-not-the-wall-time-is-the-wall-amazon-and-meta-need-their-ai-to-pay-off-sooner?ref=yahoofinance&tlnk=yf-261221-c4r6pvg9"
+          "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+          "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-22T01:20:02Z",
+          "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
         },
         {
-          "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
-          "summary": "We discuss the market outlook and the sectors poised to outperform in 2027.",
-          "source": "Zacks",
-          "publishedAt": "2026-12-21T21:23:00Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2027-market-outlook-why-stocks-212300107.html"
+          "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+          "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-22T00:17:46Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV"
         }
       ],
       "aiAnalysis": {
@@ -686,9 +686,9 @@
       "price": 269.6199951171875,
       "change": 3.6453,
       "changePercent": 1.37,
-      "volume": 41374700,
+      "volume": 41440100,
       "marketCap": 2915438297265.1934,
-      "quoteUpdatedAt": "2026-12-21T22:48:19+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:32+00:00",
       "revenue": 201944000000.0,
       "revenueGrowth": 12.0859,
       "roe": 27.416,
@@ -696,7 +696,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:19+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:32+00:00",
       "pe": 21.796282,
       "forwardPe": 24.66484,
       "peg": 0.57,
@@ -713,7 +713,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:19+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:32+00:00"
     },
     "HSAI": {
       "symbol": "HSAI",
@@ -770,9 +770,9 @@
       "price": 17.385000228881836,
       "change": 1.5168,
       "changePercent": 9.56,
-      "volume": 3092692,
+      "volume": 3093200,
       "marketCap": 2712877843.501333,
-      "quoteUpdatedAt": "2026-12-21T22:48:22+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:35+00:00",
       "revenue": 1068293000.0,
       "revenueGrowth": 34.3097,
       "roe": 3.615,
@@ -780,7 +780,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:22+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:35+00:00",
       "pe": 57.949997,
       "forwardPe": 23.293186,
       "peg": 0.16,
@@ -797,7 +797,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:22+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:35+00:00"
     },
     "BABA": {
       "symbol": "BABA",
@@ -861,9 +861,9 @@
       "price": 84.72000122070312,
       "change": 0.68,
       "changePercent": 0.81,
-      "volume": 9769436,
+      "volume": 10182900,
       "marketCap": 210912149215.045,
-      "quoteUpdatedAt": "2026-12-21T22:48:24+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:37+00:00",
       "revenue": 271519000000.0,
       "revenueGrowth": 9.574,
       "roe": 9.7,
@@ -871,7 +871,7 @@
       "dividendYield": 1.2394,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:24+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:37+00:00",
       "pe": 12.58841,
       "forwardPe": 9.337566,
       "peg": 25.34,
@@ -888,7 +888,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:24+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:37+00:00"
     },
     "CVE.TO": {
       "symbol": "CVE.TO",
@@ -954,7 +954,7 @@
       "changePercent": 0.27,
       "volume": 5248612,
       "marketCap": 68889769141.66492,
-      "quoteUpdatedAt": "2026-12-21T22:48:27+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:40+00:00",
       "revenue": 15984000000.0,
       "revenueGrowth": 21.1368,
       "roe": 27.44,
@@ -962,7 +962,7 @@
       "dividendYield": 2.2958,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:27+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:40+00:00",
       "pe": 7.970213,
       "forwardPe": 7.5351763,
       "peg": 0.11,
@@ -979,7 +979,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:27+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:40+00:00"
     },
     "SU.TO": {
       "symbol": "SU.TO",
@@ -988,6 +988,13 @@
       "nameZh": "森科尔能源",
       "theme": "能源",
       "news": [
+        {
+          "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
+          "summary": "Why Suncor Energy’s 2027 Guidance Matters Suncor Energy (TSX:SU) has put fresh 2027 production targets on the table, flagging expected record synthetic crude oil and diesel output alongside record refinery throughput and refined product sales. The guidance highlights upstream production of 840,000 to 870,000 barrels per day and outlines how an extended Syncrude coker turnaround cycle and tighter maintenance planning could shape volumes across Suncor Energy’s integrated system. For investors...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-22T00:12:40Z",
+          "url": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html"
+        },
         {
           "title": "Pembina Sets 2027 Guidance as Major Growth Projects Gain Momentum",
           "summary": "PBA targets C$4.4-C$4.7 billion in 2027 adjusted EBITDA as it advances more than C$20 billion in growth opportunities.",
@@ -1015,13 +1022,6 @@
           "source": "Zacks",
           "publishedAt": "2026-12-14T10:12:00Z",
           "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-101200557.html"
-        },
-        {
-          "title": "Teck Resources Stock And 2 Exporters Tied To Canada India Trade Growth",
-          "summary": "Canada and India are quietly redrawing their trade playbook right now, and that shift could reshape where investor capital earns its next big win or avoids an expensive mistake. Tariffs are set to fall, targets for two way trade are ambitious, and export focused businesses suddenly have a much bigger stage. This article breaks down 3 stocks exposed to this story and explains how their prospects could evolve as the new rules settle in. The three stocks in this article are only a starter pack,...",
-          "source": "Simply Wall St.",
-          "publishedAt": "2026-12-13T01:11:18Z",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/teck-resources-stock-2-exporters-011118234.html"
         }
       ],
       "aiAnalysis": {
@@ -1045,7 +1045,7 @@
       "changePercent": 0.44,
       "volume": 6430310,
       "marketCap": 110195184892.34302,
-      "quoteUpdatedAt": "2026-12-21T22:48:30+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:42+00:00",
       "revenue": 20817000000.0,
       "revenueGrowth": 53.4611,
       "roe": 23.455,
@@ -1053,7 +1053,7 @@
       "dividendYield": 2.57,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:30+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:42+00:00",
       "pe": 10.172157,
       "forwardPe": 8.917002,
       "peg": 0.24,
@@ -1070,7 +1070,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:30+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:42+00:00"
     },
     "XOM": {
       "symbol": "XOM",
@@ -1134,9 +1134,9 @@
       "price": 155.89999389648438,
       "change": 1.88,
       "changePercent": 1.22,
-      "volume": 13438305,
+      "volume": 13446700,
       "marketCap": 635950754122.0021,
-      "quoteUpdatedAt": "2026-12-21T22:48:32+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:45+00:00",
       "revenue": 110503000000.0,
       "revenueGrowth": 32.6073,
       "roe": 15.528,
@@ -1144,7 +1144,7 @@
       "dividendYield": 2.6684,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:32+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:45+00:00",
       "pe": 15.605605,
       "forwardPe": 12.797506,
       "peg": 0.28,
@@ -1161,7 +1161,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:32+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:45+00:00"
     },
     "CVX": {
       "symbol": "CVX",
@@ -1225,9 +1225,9 @@
       "price": 204.2899932861328,
       "change": 3.74,
       "changePercent": 1.86,
-      "volume": 6433752,
+      "volume": 6577500,
       "marketCap": 398621602412.48193,
-      "quoteUpdatedAt": "2026-12-21T22:48:35+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:47+00:00",
       "revenue": 65237000000.0,
       "revenueGrowth": 35.4336,
       "roe": 13.853,
@@ -1235,7 +1235,7 @@
       "dividendYield": 3.4852,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:35+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:47+00:00",
       "pe": 14.999266,
       "forwardPe": 12.383433,
       "peg": 0.68,
@@ -1252,7 +1252,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:35+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:47+00:00"
     },
     "REI": {
       "symbol": "REI",
@@ -1285,12 +1285,12 @@
         "model": "gpt-5-nano"
       },
       "currency": "USD",
-      "price": 0.9532999992370605,
-      "change": -0.0284,
-      "changePercent": -2.89,
-      "volume": 2571969,
-      "marketCap": 248372407.15432405,
-      "quoteUpdatedAt": "2026-12-21T22:48:38+00:00",
+      "price": 0.949999988079071,
+      "change": -0.0317,
+      "changePercent": -3.23,
+      "volume": 2572100,
+      "marketCap": 247512623.54412585,
+      "quoteUpdatedAt": "2026-12-22T03:43:50+00:00",
       "revenue": 102343662.0,
       "revenueGrowth": 30.206,
       "roe": -23.345,
@@ -1298,7 +1298,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:38+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:50+00:00",
       "forwardPe": 2.948381,
       "profitMargin": -55.94,
       "operatingMargin": 9.84,
@@ -1313,7 +1313,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:38+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:50+00:00"
     },
     "RY.TO": {
       "symbol": "RY.TO",
@@ -1379,7 +1379,7 @@
       "changePercent": 0.43,
       "volume": 3023791,
       "marketCap": 356382163357.47705,
-      "quoteUpdatedAt": "2026-12-21T22:48:41+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:53+00:00",
       "revenue": 18245000000.0,
       "revenueGrowth": 6.0201,
       "roe": 16.2,
@@ -1387,7 +1387,7 @@
       "dividendYield": 2.6253,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:41+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:53+00:00",
       "pe": 16.331652,
       "forwardPe": 13.239793,
       "peg": 2.02,
@@ -1404,7 +1404,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:41+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:53+00:00"
     },
     "TD.TO": {
       "symbol": "TD.TO",
@@ -1470,7 +1470,7 @@
       "changePercent": -0.05,
       "volume": 7693261,
       "marketCap": 251840152597.5966,
-      "quoteUpdatedAt": "2026-12-21T22:48:44+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:55+00:00",
       "revenue": 16743000000.0,
       "revenueGrowth": 8.0612,
       "roe": 13.527,
@@ -1478,7 +1478,7 @@
       "dividendYield": 2.836,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:44+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:55+00:00",
       "pe": 15.608652,
       "forwardPe": 12.539856,
       "peg": 3.01,
@@ -1495,7 +1495,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:44+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:55+00:00"
     },
     "SHOP.TO": {
       "symbol": "SHOP.TO",
@@ -1561,7 +1561,7 @@
       "changePercent": 4.28,
       "volume": 1348523,
       "marketCap": 321000100147.0435,
-      "quoteUpdatedAt": "2026-12-21T22:48:47+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:43:58+00:00",
       "revenue": 3742000000.0,
       "revenueGrowth": 31.5752,
       "roe": 16.833,
@@ -1569,7 +1569,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:47+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:43:58+00:00",
       "pe": 110.40266,
       "forwardPe": 72.10618,
       "peg": 3.59,
@@ -1586,7 +1586,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:47+00:00"
+      "newsUpdatedAt": "2026-12-22T03:43:58+00:00"
     },
     "ENB.TO": {
       "symbol": "ENB.TO",
@@ -1652,7 +1652,7 @@
       "changePercent": 1.26,
       "volume": 5897701,
       "marketCap": 154786773872.3755,
-      "quoteUpdatedAt": "2026-12-21T22:48:49+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:00+00:00",
       "revenue": 21077000000.0,
       "revenueGrowth": 43.9784,
       "roe": 9.849,
@@ -1660,7 +1660,7 @@
       "dividendYield": 5.5924,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:49+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:00+00:00",
       "pe": 24.090277,
       "forwardPe": 22.380573,
       "peg": 84.95,
@@ -1677,7 +1677,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:49+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:00+00:00"
     },
     "XIC.TO": {
       "symbol": "XIC.TO",
@@ -1715,9 +1715,9 @@
       "changePercent": 0.54,
       "volume": 462016,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:48:52+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:03+00:00",
       "dividendYield": 2.015,
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:52+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:03+00:00",
       "pe": 18.424664,
       "week52High": 59.29,
       "week52Low": 49.9,
@@ -1729,7 +1729,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:52+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:03+00:00"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -1738,6 +1738,20 @@
       "nameZh": "苹果",
       "theme": "消费科技 / AI设备",
       "news": [
+        {
+          "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+          "summary": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks.",
+          "source": "24/7 Wall St.",
+          "publishedAt": "2026-12-22T02:03:57Z",
+          "url": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/"
+        },
+        {
+          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+          "summary": "Apple may be moving in the right direction, but it could be too early.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-21T23:20:02Z",
+          "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/"
+        },
         {
           "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
           "summary": "Apple rewarded patient shareholders handsomely, but the same stock now trades at a premium with memory costs squeezing margins and a new CEO betting on foldables and Siri AI. Can the next decade possibly keep pace?",
@@ -1758,20 +1772,6 @@
           "source": "AFP",
           "publishedAt": "2026-12-21T21:13:54Z",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
-        },
-        {
-          "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
-          "summary": "Securing a critical component years in advance is smart, but it might not help shareholders anytime soon.",
-          "source": "Motley Fool",
-          "publishedAt": "2026-12-21T20:50:02Z",
-          "url": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/"
-        },
-        {
-          "title": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
-          "summary": "Apple (NasdaqGS:AAPL) will let rival smartwatches reply to iPhone notifications in Japan, loosening a long held Apple Watch advantage. The change follows similar functionality adjustments Apple made for users in the European Union under regional regulatory pressure. Third party wearable makers gain new access to iPhone messaging style features that were previously reserved for Apple hardware. Apple opening iPhone notification replies to competing watches in Japan fits into wider shifts our...",
-          "source": "Simply Wall St.",
-          "publishedAt": "2026-12-21T20:06:27Z",
-          "url": "https://finance.yahoo.com/technology/articles/could-apple-aapl-opening-iphone-200627610.html"
         }
       ],
       "aiAnalysis": {
@@ -1793,9 +1793,9 @@
       "price": 342.010009765625,
       "change": 3.91,
       "changePercent": 1.16,
-      "volume": 37752338,
+      "volume": 38697300,
       "marketCap": 4970151707735.84,
-      "quoteUpdatedAt": "2026-12-21T22:48:57+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:08+00:00",
       "revenue": 114477000000.0,
       "revenueGrowth": 11.7219,
       "roe": 142.257,
@@ -1803,7 +1803,7 @@
       "dividendYield": 0.3129,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:48:57+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:08+00:00",
       "pe": 37.054173,
       "forwardPe": 32.347675,
       "peg": 3.71,
@@ -1820,7 +1820,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:48:57+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:08+00:00"
     },
     "V": {
       "symbol": "V",
@@ -1884,9 +1884,9 @@
       "price": 432.70001220703125,
       "change": 3.69,
       "changePercent": 0.86,
-      "volume": 4793764,
+      "volume": 4795700,
       "marketCap": 806682283135.9585,
-      "quoteUpdatedAt": "2026-12-21T22:49:00+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:11+00:00",
       "revenue": 12139000000.0,
       "revenueGrowth": 13.1947,
       "roe": 63.507,
@@ -1894,7 +1894,7 @@
       "dividendYield": 0.6448,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:00+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:11+00:00",
       "pe": 34.75502,
       "forwardPe": 25.229364,
       "peg": 2.03,
@@ -1911,7 +1911,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:00+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:11+00:00"
     },
     "MA": {
       "symbol": "MA",
@@ -1975,9 +1975,9 @@
       "price": 658.989990234375,
       "change": 4.19,
       "changePercent": 0.64,
-      "volume": 3032357,
+      "volume": 3032400,
       "marketCap": 574096338857.2808,
-      "quoteUpdatedAt": "2026-12-21T22:49:03+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:13+00:00",
       "revenue": 9807000000.0,
       "revenueGrowth": 14.0084,
       "roe": 231.366,
@@ -1985,7 +1985,7 @@
       "dividendYield": 0.5281,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:03+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:13+00:00",
       "pe": 34.48404,
       "forwardPe": 28.419785,
       "peg": 1.81,
@@ -2002,7 +2002,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:03+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:13+00:00"
     },
     "LLY": {
       "symbol": "LLY",
@@ -2066,9 +2066,9 @@
       "price": 1314.469970703125,
       "change": -3.0866,
       "changePercent": -0.23,
-      "volume": 3273351,
+      "volume": 3278000,
       "marketCap": 1170857594802.5242,
-      "quoteUpdatedAt": "2026-12-21T22:49:05+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:16+00:00",
       "revenue": 24397000000.0,
       "revenueGrowth": 38.6114,
       "roe": 86.024,
@@ -2076,13 +2076,13 @@
       "dividendYield": 0.5264,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:05+00:00",
-      "pe": 42.98463,
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:16+00:00",
+      "pe": 42.99869,
       "forwardPe": 25.82982,
       "peg": 1.18,
       "profitMargin": 31.9,
       "operatingMargin": 51.25,
-      "eps": 30.58,
+      "eps": 30.57,
       "week52High": 1475.25,
       "week52Low": 850.51,
       "week52PositionPercent": 74.3,
@@ -2093,7 +2093,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:05+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:16+00:00"
     },
     "JPM": {
       "symbol": "JPM",
@@ -2102,6 +2102,20 @@
       "nameZh": "摩根大通",
       "theme": "银行 / 金融",
       "news": [
+        {
+          "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+          "summary": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo",
+          "source": "MT Newswires",
+          "publishedAt": "2026-12-21T23:51:37Z",
+          "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html"
+        },
+        {
+          "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+          "summary": "Investing.com -- The Federal Reserve announced Monday that it will cap 2027 capital surcharges for JPMorgan Chase & Co (NYSE:JPM) and Bank of America Corp (NYSE:BAC) at 2026 levels, sparing both lenders from scheduled increases next year. The temporary freeze keeps the additional buffer flat through Dec. 31, 2027, preventing what regulators described as \"unnecessary volatility in capital requirements\" during a transitional period before broader rule changes take effect.",
+          "source": "Investing.com",
+          "publishedAt": "2026-12-21T23:30:22Z",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html"
+        },
         {
           "title": "Elon Musk’s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here’s the One Shift Behind the Call",
           "summary": "SpaceX now earns more from AI compute than from rockets or Starlink, and one JPMorgan analyst thinks that pivot justifies a price far beyond what Wall Street expects. The math behind it hinges on a single bet Musk keeps repeating.",
@@ -2122,20 +2136,6 @@
           "source": "24/7 Wall St.",
           "publishedAt": "2026-12-21T14:37:02Z",
           "url": "https://247wallst.com/investing/2026/12/21/spacex-stock-fell-22-in-its-first-month-in-the-nasdaq-100-now-its-anthropics-turn/"
-        },
-        {
-          "title": "What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean?",
-          "summary": "JPMorgan Chase (NYSE:JPM) has set July 2027 as its deadline to shift key infrastructure to post-quantum encryption. The bank is pairing the encryption overhaul with coordinated financing work in the semiconductor sector to support required hardware changes. Rival financial institutions are beginning to outline their own quantum security timelines in response to JPMorgan Chase's move. JPMorgan's July 2027 push into post-quantum encryption sits within wider technology risk trends that our...",
-          "source": "Simply Wall St.",
-          "publishedAt": "2026-12-21T14:08:18Z",
-          "url": "https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html"
-        },
-        {
-          "title": "JPMorgan Launches AI Agents: Can Wealth Management Growth Accelerate?",
-          "summary": "JPM's AI platform brings more than 25 specialized agents into one interface to help wealth advisors prepare for meetings and personalize client plans.",
-          "source": "Zacks",
-          "publishedAt": "2026-12-21T13:49:00Z",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-launches-ai-agents-wealth-134900408.html"
         }
       ],
       "aiAnalysis": {
@@ -2157,9 +2157,9 @@
       "price": 305.92999267578125,
       "change": 1.31,
       "changePercent": 0.43,
-      "volume": 8570949,
+      "volume": 9125500,
       "marketCap": 812430597638.105,
-      "quoteUpdatedAt": "2026-12-21T22:49:08+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:18+00:00",
       "revenue": 50172000000.0,
       "revenueGrowth": 8.0664,
       "roe": 18.013,
@@ -2167,13 +2167,13 @@
       "dividendYield": 2.0103,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:08+00:00",
-      "pe": 12.69419,
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:18+00:00",
+      "pe": 12.620874,
       "forwardPe": 11.949737,
       "peg": 1.47,
       "profitMargin": 34.59,
       "operatingMargin": 44.79,
-      "eps": 24.1,
+      "eps": 24.24,
       "week52High": 366.5,
       "week52Low": 279.1,
       "week52PositionPercent": 30.7,
@@ -2184,7 +2184,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:08+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:18+00:00"
     },
     "AMD": {
       "symbol": "AMD",
@@ -2248,9 +2248,9 @@
       "price": 504.94000244140625,
       "change": -8.55,
       "changePercent": -1.67,
-      "volume": 19817846,
+      "volume": 19914900,
       "marketCap": 835708814471.3074,
-      "quoteUpdatedAt": "2026-12-21T22:49:11+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:21+00:00",
       "revenue": 13377000000.0,
       "revenueGrowth": 44.6788,
       "roe": 11.96,
@@ -2258,7 +2258,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:11+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:21+00:00",
       "pe": 107.893166,
       "forwardPe": 28.679752,
       "peg": 14.32,
@@ -2275,7 +2275,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:11+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:21+00:00"
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -2299,6 +2299,13 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html"
         },
         {
+          "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+          "summary": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-22T02:15:43Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo"
+        },
+        {
           "title": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
           "summary": "KLA (KLAC) has a fresh governance catalyst. The semiconductor equipment specialist added former Broadcom finance chief Kirsten M. Spears to its Board and Audit Committee, a move that refocuses attention on the stock. Recent trading shows momentum rebuilding in KLA. The 7 day share price return of 12.95% and 30 day return of 20.45% follow a 90 day period where the stock fell 18.85%, while the 1 year total shareholder return of 21.37% and 3 year total shareholder return of 168.27% underline how...",
           "source": "Simply Wall St.",
@@ -2311,13 +2318,6 @@
           "source": "Zacks",
           "publishedAt": "2026-12-21T21:23:00Z",
           "url": "https://finance.yahoo.com/markets/stocks/articles/2027-market-outlook-why-stocks-212300107.html"
-        },
-        {
-          "title": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
-          "summary": "Coherent has surged on AI optics demand, yet a rival in the same industry is sliding and the stock's own run is losing steam. Before chasing the rally, weigh what sets Coherent apart and the risks that could stall it.",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2026-12-21T19:58:10Z",
-          "url": "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/"
         }
       ],
       "aiAnalysis": {
@@ -2339,17 +2339,17 @@
       "price": 399.7900085449219,
       "change": 9.44,
       "changePercent": 2.42,
-      "volume": 27677956,
+      "volume": 28925500,
       "marketCap": 1912585927055.0737,
-      "quoteUpdatedAt": "2026-12-21T22:49:14+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:23+00:00",
       "revenue": 35442000000.0,
       "revenueGrowth": 96.7361,
       "roe": 46.925,
       "grossMargin": 74.146,
-      "dividendYield": 0.6503,
+      "dividendYield": 0.8304,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:14+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:23+00:00",
       "pe": 42.71261,
       "forwardPe": 13.027967,
       "peg": 0.95,
@@ -2366,7 +2366,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:14+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:23+00:00"
     },
     "TSM": {
       "symbol": "TSM",
@@ -2375,6 +2375,20 @@
       "nameZh": "台积电",
       "theme": "AI / 算力 / 半导体",
       "news": [
+        {
+          "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027",
+          "summary": "These companies could lead the industry higher once again in 2027.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-22T03:20:02Z",
+          "url": "https://www.fool.com/investing/2026/12/21/3-unstoppable-semiconductor-stocks-to-buy-hand-over-fist-for-2027/"
+        },
+        {
+          "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+          "summary": "Chip production is still catching up to demand.",
+          "source": "Motley Fool",
+          "publishedAt": "2026-12-22T00:20:02Z",
+          "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/"
+        },
         {
           "title": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
           "summary": "Key TakeawaysGlobalFoundries stock is up 13% in 2026, but it’s still more than half below its May high after AI worries hit chip stocks and analysts cut their targets following its third-quarter guidance. In December, a U.",
@@ -2395,20 +2409,6 @@
           "source": "Trefis",
           "publishedAt": "2026-12-21T19:30:11Z",
           "url": "https://www.trefis.com/stock/amat/articles/636944/applied-materials-stock-at-328-china-buys-more-than-the-u-s-europe-and-japan-together/2026-12-21"
-        },
-        {
-          "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
-          "summary": "Key TakeawaysKLA shares fell 6% after the Senate unanimously passed a bill to tighten chip exports to China. Lam Research, Applied Materials, Nova and ASML fell too, since the bill also covers chipmaking equipment.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T16:50:44Z",
-          "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g"
-        },
-        {
-          "title": "BAI ETF Is Bouncing Back. Should You Add Now?",
-          "summary": "The iShares A.I. Innovation and Tech Active ETF (BAI), a fund of artificial-intelligence and tech companies, has climbed about 26% since its November low, though it is still well below its June record. For owners wondering whether to put more in now, its short record holds one earlier big fall, and a bounce this size held that time. The bigger question is how much of your whole plan already rides on chip makers.",
-          "source": "Trefis",
-          "publishedAt": "2026-12-21T16:40:03Z",
-          "url": "https://www.trefis.com/stock/bai/articles/636711/bai-etf-is-bouncing-back-should-you-add-now/2026-12-21"
         }
       ],
       "aiAnalysis": {
@@ -2430,9 +2430,9 @@
       "price": 358.0400085449219,
       "change": 1.84,
       "changePercent": 0.52,
-      "volume": 10318806,
+      "volume": 10450800,
       "marketCap": 1856964835089.7666,
-      "quoteUpdatedAt": "2026-12-21T22:49:16+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:26+00:00",
       "revenue": 1494243284000.0,
       "revenueGrowth": 50.9461,
       "roe": 41.86,
@@ -2440,7 +2440,7 @@
       "dividendYield": 1.139,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:16+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:26+00:00",
       "pe": 23.340286,
       "forwardPe": 15.284832,
       "peg": 0.66,
@@ -2457,7 +2457,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:16+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:26+00:00"
     },
     "META": {
       "symbol": "META",
@@ -2467,18 +2467,11 @@
       "theme": "AI / 平台 / 广告",
       "news": [
         {
-          "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals",
+          "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals",
           "summary": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
           "source": "Yahoo Finance",
           "publishedAt": "2026-12-21T17:48:00Z",
-          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html"
-        },
-        {
-          "title": "Stop buying crap: Stacy London's new rules of smart shopping",
-          "summary": "Stacy London made her name telling America what not to wear, now she's telling you what not to buy. The stylist and entrepreneur sits down with Yahoo Finance Executive Editor Brian Sozzi to unload on why luxury quality is slipping while prices climb, why she'd rather put a down payment on a house than carry a $40,000 Birkin, and why the secondhand market is the smartest play in fashion right now.",
-          "source": "Yahoo Finance Video",
-          "publishedAt": "2026-12-21T11:00:00Z",
-          "url": "https://finance.yahoo.com/video/stop-buying-crap-stacy-londons-110000419.html"
+          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
         },
         {
           "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
@@ -2500,6 +2493,13 @@
           "source": "TIKR",
           "publishedAt": "2026-12-21T21:36:14Z",
           "url": "https://www.tikr.com/blog/opinion-rates-are-not-the-wall-time-is-the-wall-amazon-and-meta-need-their-ai-to-pay-off-sooner?ref=yahoofinance&tlnk=yf-261221-c4r6pvg9"
+        },
+        {
+          "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
+          "summary": "Scott Galloway thinks the backlash against new data centers could give Microsoft (NASDAQ:MSFT) and Meta (NASDAQ:META) an edge in the AI race. \"I think Big Tech is the place in 2027,\" the NYU professor said on Monday’s episode of Prof...",
+          "source": "Benzinga Prediction Markets",
+          "publishedAt": "2026-12-21T21:30:08Z",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64361938/data-center-curbs-microsoft-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
         }
       ],
       "aiAnalysis": {
@@ -2521,9 +2521,9 @@
       "price": 722.489990234375,
       "change": 9.18,
       "changePercent": 1.29,
-      "volume": 14037096,
+      "volume": 14068500,
       "marketCap": 1846858717916.6765,
-      "quoteUpdatedAt": "2026-12-21T22:49:19+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:28+00:00",
       "revenue": 64601000000.0,
       "revenueGrowth": 26.0704,
       "roe": 32.264,
@@ -2531,7 +2531,7 @@
       "dividendYield": 0.2907,
       "reportDate": "2026-09-30",
       "sector": "Communication Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:19+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:28+00:00",
       "pe": 24.649948,
       "forwardPe": 20.318645,
       "peg": 1.5,
@@ -2548,7 +2548,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:19+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:28+00:00"
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -2612,9 +2612,9 @@
       "price": 120.9800033569336,
       "change": 0.3023,
       "changePercent": 0.25,
-      "volume": 26990783,
+      "volume": 27067300,
       "marketCap": 379810308598.9151,
-      "quoteUpdatedAt": "2026-12-21T22:49:21+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:31+00:00",
       "revenue": 22089000000.0,
       "revenueGrowth": 37.5576,
       "roe": 31.636,
@@ -2622,13 +2622,13 @@
       "dividendYield": 1.6532,
       "reportDate": "2026-11-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:21+00:00",
-      "pe": 20.574831,
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:31+00:00",
+      "pe": 20.47039,
       "forwardPe": 11.131333,
       "peg": 1.85,
       "profitMargin": 22.8,
       "operatingMargin": 35.27,
-      "eps": 5.88,
+      "eps": 5.91,
       "week52High": 250.25,
       "week52Low": 92.27,
       "week52PositionPercent": 18.2,
@@ -2639,7 +2639,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:21+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:31+00:00"
     },
     "CRM": {
       "symbol": "CRM",
@@ -2656,11 +2656,11 @@
           "url": "https://www.fool.com/coverage/charts/2026/12/21/arista-networks-vs-salesforce-which-tech-stock-is-enjoying-the-better-revenue-trend/"
         },
         {
-          "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals",
+          "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals",
           "summary": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
           "source": "Yahoo Finance",
           "publishedAt": "2026-12-21T17:48:00Z",
-          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html"
+          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
         },
         {
           "title": "Musk: “Training on Your Data” Just Means Fixing Grok Bot’s Mistakes. Corporate Buyers Will Want That in Writing",
@@ -2703,9 +2703,9 @@
       "price": 155.35000610351562,
       "change": -2.71,
       "changePercent": -1.71,
-      "volume": 9151588,
+      "volume": 9162200,
       "marketCap": 123658604858.39844,
-      "quoteUpdatedAt": "2026-12-21T22:49:24+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:33+00:00",
       "revenue": 11630000000.0,
       "revenueGrowth": 13.3639,
       "roe": 19.033,
@@ -2713,7 +2713,7 @@
       "dividendYield": 1.1329,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:24+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:33+00:00",
       "pe": 13.845811,
       "forwardPe": 9.649248,
       "peg": 0.32,
@@ -2730,7 +2730,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:24+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:33+00:00"
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -2739,6 +2739,13 @@
       "nameZh": "Palantir",
       "theme": "AI / 数据 / 软件",
       "news": [
+        {
+          "title": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
+          "summary": "The investor also said that he has added to his shorts in cybersecurity firms CrowdStrike and Palo Alto Networks, which he termed a “well-dressed solitary point of failure.”",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-21T23:26:49Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl"
+        },
         {
           "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
           "summary": "Palantir has been posting stellar sales and earnings growth, but Cathie Wood's Ark Invest has been selling the stock recently.",
@@ -2754,25 +2761,18 @@
           "url": "https://www.fool.com/investing/2026/12/21/anthropic-vs-palantir-which-valuation-is-harder-to-justify/"
         },
         {
+          "title": "Palantir Stock Is Roaring. Here’s How High It Can Go in 2027.",
+          "summary": "Wall Street remains optimistic about Palantir's prospects, supported by accelerating revenue growth and an expanding customer base.",
+          "source": "Barchart",
+          "publishedAt": "2026-12-21T19:45:32Z",
+          "url": "https://www.barchart.com/story/news/9384145/palantir-stock-is-roaring-heres-how-high-it-can-go-in-2027"
+        },
+        {
           "title": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
           "summary": "The two enterprises have seen sales soar in the last eight quarters, but one has experienced outsize revenue growth in 2026.",
           "source": "Motley Fool",
           "publishedAt": "2026-12-21T19:40:30Z",
           "url": "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/"
-        },
-        {
-          "title": "Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion",
-          "summary": "Palantir shares rose 2.11% as its CEO argued that customers will come back on their own once they see results.",
-          "source": "GuruFocus.com",
-          "publishedAt": "2026-12-21T19:26:02Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alex-karp-bets-shorter-contracts-192602583.html"
-        },
-        {
-          "title": "Was There Any Sign Palantir Stock Would Run?",
-          "summary": "Palantir Technologies stock rose about 59% between June 18 and December 18, 2026, while the S&P 500 slipped 2.3%. The run came as Palantir's sales kept growing faster each quarter, led by U.S. companies buying its AI software. That speedup was readable in the company's filings months before June, though the stock fell first. The same growth figures are still the ones to follow now.",
-          "source": "Trefis",
-          "publishedAt": "2026-12-21T18:40:04Z",
-          "url": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21"
         }
       ],
       "aiAnalysis": {
@@ -2794,9 +2794,9 @@
       "price": 207.0399932861328,
       "change": 2.0505,
       "changePercent": 1.0,
-      "volume": 21091318,
+      "volume": 21190900,
       "marketCap": 498862340839.91394,
-      "quoteUpdatedAt": "2026-12-21T22:49:27+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:36+00:00",
       "revenue": 2313411000.0,
       "revenueGrowth": 95.8705,
       "roe": 40.907,
@@ -2804,7 +2804,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:27+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:36+00:00",
       "pe": 138.95302,
       "forwardPe": 81.354866,
       "peg": 1.32,
@@ -2821,7 +2821,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:27+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:36+00:00"
     },
     "ARM": {
       "symbol": "ARM",
@@ -2830,6 +2830,13 @@
       "nameZh": "安谋",
       "theme": "AI / 算力 / 半导体",
       "news": [
+        {
+          "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+          "summary": "Key TakeawaysMicron’s Mobile and Client unit grew 3% from the prior quarter to $13. 49 billion and missed estimates by 5%, in a record revenue quarter.",
+          "source": "TIKR",
+          "publishedAt": "2026-12-22T00:50:23Z",
+          "url": "https://www.tikr.com/blog/microns-phone-and-pc-unit-grew-just-3-and-missed-estimates-by-5-consumers-are-pushing-back-on-memory-prices?ref=yahoofinance&tlnk=yf-261221-wchm6wrm"
+        },
         {
           "title": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach",
           "summary": "Arm built the blueprints inside nearly every major cloud chip, yet profit misses and an AI spending scare gutted its stock. Now a bold Barclays call hinges on one risky pivot, and the first shipments will decide who is right.",
@@ -2857,13 +2864,6 @@
           "source": "Motley Fool",
           "publishedAt": "2026-12-20T10:20:02Z",
           "url": "https://www.fool.com/investing/2026/12/20/1-reason-to-buy-arm-holdings-stock-in-december/"
-        },
-        {
-          "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
-          "summary": "Kindig believes investors may be overlooking a major shift in AI infrastructure as the industry moves beyond traditional chatbot workloads toward autonomous AI agents.",
-          "source": "Stocktwits",
-          "publishedAt": "2026-12-20T08:16:03Z",
-          "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-amd-arm-betting-big-200-billion-ai-chip-opportunity-beth-kindig/cNdBHEnRadW"
         }
       ],
       "aiAnalysis": {
@@ -2885,9 +2885,9 @@
       "price": 197.1999969482422,
       "change": 1.0,
       "changePercent": 0.51,
-      "volume": 4415335,
+      "volume": 4446500,
       "marketCap": 211003996734.61914,
-      "quoteUpdatedAt": "2026-12-21T22:49:29+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:38+00:00",
       "revenue": 1443000000.0,
       "revenueGrowth": 27.1366,
       "roe": 11.349,
@@ -2895,7 +2895,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:29+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:38+00:00",
       "pe": 226.66666,
       "forwardPe": 63.73029,
       "peg": 22.36,
@@ -2912,7 +2912,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:29+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:38+00:00"
     },
     "ASML": {
       "symbol": "ASML",
@@ -2922,39 +2922,39 @@
       "theme": "AI / 半导体设备",
       "news": [
         {
+          "title": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+          "summary": "The Match Act, part of the new legislation passed by Congress, restricts sales of semiconductor-manufacturing equipment to adversary markets.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-22T02:49:37Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq"
+        },
+        {
+          "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+          "summary": "On Monday, lawmakers approved sweeping legislation to tighten controls on advanced semiconductor exports to China, drawing support from Sen. Tom Cotton (R-Ark.) while triggering some objections. US Congress Passes Sweeping Chip Export Control Bill The U.S. House of Representatives voted 331-0 to pass the legislation after the Senate unanimously approved it earlier, sending the bill to President Donald Trump for consideration, Reuters reported. The measure combines provisions from the AI Overwatc",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-22T02:07:42Z",
+          "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html"
+        },
+        {
+          "title": "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+          "summary": "Investing.com -- The U.S. House of Representatives passed sweeping new export restrictions Monday on artificial intelligence chips and advanced semiconductor manufacturing equipment bound for China, sending the measure to President Donald Trump after a unanimous 331-0 vote. The Export Controls Modernization Act of 2026, which cleared the Senate unanimously on Sunday, marks a significant escalation in Washington’s effort to curb Beijing’s technological reach while introducing fresh headwinds for",
+          "source": "Investing.com",
+          "publishedAt": "2026-12-21T22:43:11Z",
+          "url": "https://finance.yahoo.com/technology/ai/articles/congress-passes-sweeping-ai-chip-224311451.html"
+        },
+        {
+          "title": "Congress Passes Bills to Curb China's Access to AI Chips",
+          "summary": "Congress passed legislation to restrict China's access to artificial intelligence chips and advanced chipmaking equipment, which will be sent to President Donald Trump to be signed into law.  The measure is made up of three bills. Bloomberg's Mike Shepard reports.",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-21T22:21:08Z",
+          "url": "https://finance.yahoo.com/video/congress-passes-bills-curb-chinas-222108053.html"
+        },
+        {
           "title": "ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales",
           "summary": "The MATCH Act in the Senate's export package covers the DUV immersion tools ASML sells into China, which made up 23% of its system sales last quarter.",
           "source": "GuruFocus.com",
           "publishedAt": "2026-12-21T19:26:11Z",
           "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stock-falls-2-7-192611802.html"
-        },
-        {
-          "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs",
-          "summary": "Key TakeawaysApplied Materials fell 5% as the House prepared to vote on a Senate bill tightening chip-equipment exports to China, and ASML and Sandisk fell with it. The bill could require a license to service some machines already in China, putting service revenue at risk too.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T17:58:50Z",
-          "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx"
-        },
-        {
-          "title": "Barclays’ $2,000 Target Says Micron’s Selloff Went Too Far",
-          "summary": "Key TakeawaysMicron fell 6% on Dec. 18 after a record quarter and an outlook that only narrowly beat estimates.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T17:49:50Z",
-          "url": "https://www.tikr.com/blog/barclays-2000-target-says-microns-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261221-c548ffmv"
-        },
-        {
-          "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
-          "summary": "Key TakeawaysKLA shares fell 6% after the Senate unanimously passed a bill to tighten chip exports to China. Lam Research, Applied Materials, Nova and ASML fell too, since the bill also covers chipmaking equipment.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T16:50:44Z",
-          "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g"
-        },
-        {
-          "title": "Wall Street Just Cut ASML’s Target But I’m Buying at $1,400 Because They’re Missing the 58% Upside Call Still Buried Inside",
-          "summary": "Three major banks just lowered their ASML targets, yet every one kept a Buy rating. One investor sees a monopoly that can't build machines fast enough, plus a China threat that might not matter as much as everyone fears.",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2026-12-21T15:47:55Z",
-          "url": "https://247wallst.com/investing/2026/12/21/wall-street-just-cut-asmls-target-but-im-buying-at-1400-because-theyre-missing-the-58-upside-call-still-buried-inside/"
         }
       ],
       "aiAnalysis": {
@@ -2976,9 +2976,9 @@
       "price": 1408.56005859375,
       "change": -24.5174,
       "changePercent": -1.71,
-      "volume": 1276754,
+      "volume": 1324300,
       "marketCap": 542884037254.5908,
-      "quoteUpdatedAt": "2026-12-21T22:49:32+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:40+00:00",
       "revenue": 11662000000.0,
       "revenueGrowth": 55.1623,
       "roe": 65.636,
@@ -2986,7 +2986,7 @@
       "dividendYield": 0.6598,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:32+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:40+00:00",
       "pe": 34.762093,
       "forwardPe": 22.003845,
       "peg": 1.6,
@@ -3003,7 +3003,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:32+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:40+00:00"
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -3067,9 +3067,9 @@
       "price": 26.450000762939453,
       "change": 0.28,
       "changePercent": 1.07,
-      "volume": 24457940,
+      "volume": 24500500,
       "marketCap": 17436564360.100567,
-      "quoteUpdatedAt": "2026-12-21T22:49:34+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:43+00:00",
       "revenue": 19945832000.0,
       "revenueGrowth": 297.5023,
       "roe": 32.368,
@@ -3077,7 +3077,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:34+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:43+00:00",
       "pe": 5.580169,
       "forwardPe": 3.8084626,
       "peg": 0.06,
@@ -3094,7 +3094,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:34+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:43+00:00"
     },
     "MU": {
       "symbol": "MU",
@@ -3111,32 +3111,32 @@
           "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html"
         },
         {
-          "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
-          "summary": "Micron is moving beyond selling memory chips and developing customized HBM solutions with major AI customers. Could this make its products harder to replace and transform its long-term business economics?",
-          "source": "Motley Fool",
-          "publishedAt": "2026-12-21T22:09:02Z",
-          "url": "https://www.fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters/"
-        },
-        {
-          "title": "Data Centers Are “Not Building Fast Enough” for Micron, and an 87% Margin Can’t Fix It",
-          "summary": "Key TakeawaysMicron guided fiscal second-quarter revenue to $68 billion after a record $63. 61 billion quarter, and its adjusted gross margin stayed flat at 87%.",
+          "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+          "summary": "Key TakeawaysMicron’s Mobile and Client unit grew 3% from the prior quarter to $13. 49 billion and missed estimates by 5%, in a record revenue quarter.",
           "source": "TIKR",
-          "publishedAt": "2026-12-21T22:06:29Z",
-          "url": "https://www.tikr.com/blog/data-centers-are-not-building-fast-enough-for-micron-and-an-87-margin-cant-fix-it?ref=yahoofinance&tlnk=yf-261221-x3hrfgg8"
+          "publishedAt": "2026-12-22T00:50:23Z",
+          "url": "https://www.tikr.com/blog/microns-phone-and-pc-unit-grew-just-3-and-missed-estimates-by-5-consumers-are-pushing-back-on-memory-prices?ref=yahoofinance&tlnk=yf-261221-wchm6wrm"
         },
         {
-          "title": "Why Sandisk Stock Is Still Going Down",
-          "summary": "Sandisk stock keeps sinking -- even on no new bad news.",
-          "source": "Motley Fool",
-          "publishedAt": "2026-12-21T21:44:23Z",
-          "url": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down/"
+          "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
+          "summary": "Key TakeawaysMicron Technology reported record fiscal first-quarter revenue of $63. 61 billion, and its stock still fell 6.",
+          "source": "TIKR",
+          "publishedAt": "2026-12-22T00:36:31Z",
+          "url": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937"
         },
         {
-          "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
-          "summary": "We discuss the market outlook and the sectors poised to outperform in 2027.",
-          "source": "Zacks",
-          "publishedAt": "2026-12-21T21:23:00Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2027-market-outlook-why-stocks-212300107.html"
+          "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
+          "summary": "Key TakeawaysThe Philadelphia Semiconductor Index gained 15% on Dec. 16 and 17, its best two days since 2002.",
+          "source": "TIKR",
+          "publishedAt": "2026-12-22T00:36:27Z",
+          "url": "https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold?ref=yahoofinance&tlnk=yf-261221-327r9gpw"
+        },
+        {
+          "title": "AI Is “Absolutely Fundamentally Changing Our Business,” Says Micron’s CEO. Wall Street Still Calls It a Cycle. Who’s Right?",
+          "summary": "Key TakeawaysMicron reported record fiscal first-quarter revenue of $63. 61 billion, and its CEO said AI is fundamentally changing its business.",
+          "source": "TIKR",
+          "publishedAt": "2026-12-22T00:36:21Z",
+          "url": "https://www.tikr.com/blog/ai-is-absolutely-fundamentally-changing-our-business-says-microns-ceo-wall-street-still-calls-it-a-cycle-whos-right?ref=yahoofinance&tlnk=yf-261221-2rm85p2c"
         }
       ],
       "aiAnalysis": {
@@ -3158,9 +3158,9 @@
       "price": 800.0,
       "change": -2.9835,
       "changePercent": -0.37,
-      "volume": 28363057,
+      "volume": 28538800,
       "marketCap": 904524060800.0,
-      "quoteUpdatedAt": "2026-12-21T22:49:37+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:46+00:00",
       "revenue": 63613000000.0,
       "revenueGrowth": 366.2684,
       "roe": 104.476,
@@ -3168,7 +3168,7 @@
       "dividendYield": 0.0706,
       "reportDate": "2026-11-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:37+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:46+00:00",
       "pe": 7.694527,
       "forwardPe": 3.877599,
       "peg": 0.1,
@@ -3185,7 +3185,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:37+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:46+00:00"
     },
     "ANET": {
       "symbol": "ANET",
@@ -3249,9 +3249,9 @@
       "price": 230.6699981689453,
       "change": 3.37,
       "changePercent": 1.48,
-      "volume": 7503654,
+      "volume": 8016300,
       "marketCap": 291429014301.09125,
-      "quoteUpdatedAt": "2026-12-21T22:49:39+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:48+00:00",
       "revenue": 3657600000.0,
       "revenueGrowth": 58.4543,
       "roe": 33.519,
@@ -3259,7 +3259,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:39+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:48+00:00",
       "pe": 61.841824,
       "forwardPe": 38.028397,
       "peg": 1.36,
@@ -3276,7 +3276,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:39+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:48+00:00"
     },
     "VRT": {
       "symbol": "VRT",
@@ -3340,9 +3340,9 @@
       "price": 195.0800018310547,
       "change": 1.08,
       "changePercent": 0.56,
-      "volume": 3777462,
+      "volume": 3780700,
       "marketCap": 75117587633.74669,
-      "quoteUpdatedAt": "2026-12-21T22:49:42+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:51+00:00",
       "revenue": 4312800000.0,
       "revenueGrowth": 61.178,
       "roe": 46.567,
@@ -3350,7 +3350,7 @@
       "dividendYield": 0.1481,
       "reportDate": "2026-09-30",
       "sector": "Industrials",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:42+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:51+00:00",
       "pe": 36.46355,
       "forwardPe": 19.757198,
       "peg": 0.54,
@@ -3367,7 +3367,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:42+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:51+00:00"
     },
     "DELL": {
       "symbol": "DELL",
@@ -3431,16 +3431,16 @@
       "price": 355.67999267578125,
       "change": -0.1657,
       "changePercent": -0.05,
-      "volume": 4455312,
+      "volume": 4459200,
       "marketCap": 221777911256.47412,
-      "quoteUpdatedAt": "2026-12-21T22:49:44+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:53+00:00",
       "revenue": 54937000000.0,
       "revenueGrowth": 103.4327,
       "grossMargin": 20.131,
       "dividendYield": 0.679,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:44+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:53+00:00",
       "pe": 14.80766,
       "forwardPe": 10.182631,
       "peg": 0.55,
@@ -3457,7 +3457,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:44+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:53+00:00"
     },
     "CNQ.TO": {
       "symbol": "CNQ.TO",
@@ -3523,7 +3523,7 @@
       "changePercent": 0.56,
       "volume": 32557299,
       "marketCap": 131184477936.78284,
-      "quoteUpdatedAt": "2026-12-21T22:49:47+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:56+00:00",
       "revenue": 15643000000.0,
       "revenueGrowth": 41.3098,
       "roe": 32.385,
@@ -3531,7 +3531,7 @@
       "dividendYield": 3.8784,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:47+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:56+00:00",
       "pe": 9.507374,
       "forwardPe": 10.755092,
       "peg": 0.42,
@@ -3548,7 +3548,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:47+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:56+00:00"
     },
     "TRP.TO": {
       "symbol": "TRP.TO",
@@ -3614,7 +3614,7 @@
       "changePercent": 0.91,
       "volume": 4261540,
       "marketCap": 100978465547.20203,
-      "quoteUpdatedAt": "2026-12-21T22:49:49+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:44:58+00:00",
       "revenue": 4030000000.0,
       "revenueGrowth": 8.8013,
       "roe": 12.145,
@@ -3622,7 +3622,7 @@
       "dividendYield": 3.5943,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:49+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:44:58+00:00",
       "pe": 26.126684,
       "forwardPe": 24.527256,
       "peg": 1.82,
@@ -3639,7 +3639,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:49+00:00"
+      "newsUpdatedAt": "2026-12-22T03:44:58+00:00"
     },
     "PPL.TO": {
       "symbol": "PPL.TO",
@@ -3691,7 +3691,7 @@
       "changePercent": 0.89,
       "volume": 6109326,
       "marketCap": 43002692079.89502,
-      "quoteUpdatedAt": "2026-12-21T22:49:52+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:01+00:00",
       "revenue": 2179000000.0,
       "revenueGrowth": 21.6639,
       "roe": 12.102,
@@ -3699,7 +3699,7 @@
       "dividendYield": 3.9424,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:52+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:01+00:00",
       "pe": 22.204205,
       "forwardPe": 22.999088,
       "peg": 1.99,
@@ -3716,7 +3716,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:52+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:01+00:00"
     },
     "CEG": {
       "symbol": "CEG",
@@ -3780,9 +3780,9 @@
       "price": 280.7300109863281,
       "change": 7.9799,
       "changePercent": 2.93,
-      "volume": 3173207,
+      "volume": 3174000,
       "marketCap": 98707059190.8064,
-      "quoteUpdatedAt": "2026-12-21T22:49:55+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:04+00:00",
       "revenue": 9550000000.0,
       "revenueGrowth": 45.3577,
       "roe": 18.344,
@@ -3790,7 +3790,7 @@
       "dividendYield": 0.6084,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:55+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:04+00:00",
       "pe": 22.566721,
       "forwardPe": 20.980705,
       "peg": 0.66,
@@ -3807,7 +3807,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:55+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:04+00:00"
     },
     "NEE": {
       "symbol": "NEE",
@@ -3816,6 +3816,13 @@
       "nameZh": "新纪元能源",
       "theme": "电力 / 公用事业",
       "news": [
+        {
+          "title": "Is Dominion Energy (D) Stock Priced Right After The Surcharge Deal?",
+          "summary": "Dominion Energy has delivered a 60.4% return over the past three years, which puts fresh focus on whether the current share price around US$65 reflects what its earnings can reasonably support. For anyone looking at utilities as an income anchor rather than a trading idea, the question is how much of that move is actually backed by the profit engine underneath. Over a 3 year window Dominion Energy has returned 60.4% which raises a straightforward question about how much earnings power is...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-22T01:08:33Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dominion-energy-d-stock-priced-010833417.html"
+        },
         {
           "title": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
           "summary": "Vistra just surged on a deal with Amazon, yet a popular utilities fund barely budged. If you own an index fund, you may hold this AI power play twice without knowing it, and the overlap could matter more than the rally.",
@@ -3843,13 +3850,6 @@
           "source": "Simply Wall St.",
           "publishedAt": "2026-12-21T14:08:37Z",
           "url": "https://finance.yahoo.com/energy/articles/3-us-utility-stocks-retail-140837805.html"
-        },
-        {
-          "title": "Utility stocks NEE, SO and DUK: valuation risks and income appeal",
-          "summary": "Investing.com -- Assumption: you mean large-cap, U.S.-listed utilities for a diversified, income-oriented watchlist—not short-term trading.",
-          "source": "Investing.com",
-          "publishedAt": "2026-12-21T13:09:57Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/utility-stocks-nee-duk-valuation-130957054.html"
         }
       ],
       "aiAnalysis": {
@@ -3871,9 +3871,9 @@
       "price": 82.2300033569336,
       "change": 0.42,
       "changePercent": 0.51,
-      "volume": 8449899,
+      "volume": 8451700,
       "marketCap": 172461483449.78714,
-      "quoteUpdatedAt": "2026-12-21T22:49:57+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:07+00:00",
       "revenue": 8090000000.0,
       "revenueGrowth": 1.5566,
       "roe": 14.064,
@@ -3881,7 +3881,7 @@
       "dividendYield": 3.0305,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2026-12-21T22:49:57+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:07+00:00",
       "pe": 14.816216,
       "forwardPe": 18.818571,
       "peg": 0.41,
@@ -3898,7 +3898,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:49:57+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:07+00:00"
     },
     "TECK.B.TO": {
       "symbol": "TECK.B.TO",
@@ -3957,7 +3957,7 @@
       "changePercent": -5.27,
       "volume": 1341985,
       "marketCap": 35412946921.163315,
-      "quoteUpdatedAt": "2026-12-21T22:50:03+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:12+00:00",
       "revenue": 4517000000.0,
       "revenueGrowth": 33.4417,
       "roe": 13.577,
@@ -3965,7 +3965,7 @@
       "dividendYield": 0.6931,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:03+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:12+00:00",
       "pe": 9.308387,
       "forwardPe": 13.349791,
       "peg": 0.28,
@@ -3982,7 +3982,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:03+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:12+00:00"
     },
     "FCX": {
       "symbol": "FCX",
@@ -4046,9 +4046,9 @@
       "price": 51.529998779296875,
       "change": 0.6,
       "changePercent": 1.18,
-      "volume": 10383063,
+      "volume": 10419500,
       "marketCap": 73942252080.3891,
-      "quoteUpdatedAt": "2026-12-21T22:50:06+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:15+00:00",
       "revenue": 7546000000.0,
       "revenueGrowth": 8.2329,
       "roe": 15.719,
@@ -4056,7 +4056,7 @@
       "dividendYield": 1.1644,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:06+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:15+00:00",
       "pe": 21.470833,
       "forwardPe": 12.67579,
       "peg": 17.3,
@@ -4073,7 +4073,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:06+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:15+00:00"
     },
     "NEM": {
       "symbol": "NEM",
@@ -4137,9 +4137,9 @@
       "price": 106.69000244140625,
       "change": 0.24,
       "changePercent": 0.23,
-      "volume": 4787158,
+      "volume": 5047300,
       "marketCap": 110871523444.74274,
-      "quoteUpdatedAt": "2026-12-21T22:50:09+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:18+00:00",
       "revenue": 6363000000.0,
       "revenueGrowth": 15.1883,
       "roe": 27.259,
@@ -4147,7 +4147,7 @@
       "dividendYield": 0.9748,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:09+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:18+00:00",
       "pe": 12.37703,
       "forwardPe": 10.735744,
       "peg": 0.43,
@@ -4164,7 +4164,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:09+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:18+00:00"
     },
     "BNS.TO": {
       "symbol": "BNS.TO",
@@ -4230,7 +4230,7 @@
       "changePercent": -0.02,
       "volume": 5333896,
       "marketCap": 137540595760.28696,
-      "quoteUpdatedAt": "2026-12-21T22:50:11+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:20+00:00",
       "revenue": 10172000000.0,
       "revenueGrowth": 3.7642,
       "roe": 12.088,
@@ -4238,7 +4238,7 @@
       "dividendYield": 3.9419,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:11+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:20+00:00",
       "pe": 13.961916,
       "forwardPe": 10.914326,
       "peg": 12.49,
@@ -4255,7 +4255,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:11+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:20+00:00"
     },
     "BMO.TO": {
       "symbol": "BMO.TO",
@@ -4321,7 +4321,7 @@
       "changePercent": -0.44,
       "volume": 1735315,
       "marketCap": 144912908430.71054,
-      "quoteUpdatedAt": "2026-12-21T22:50:14+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:23+00:00",
       "revenue": 9670000000.0,
       "revenueGrowth": 3.5221,
       "roe": 10.757,
@@ -4329,7 +4329,7 @@
       "dividendYield": 3.2195,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:14+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:23+00:00",
       "pe": 16.533072,
       "forwardPe": 11.439776,
       "peg": 8.91,
@@ -4346,7 +4346,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:14+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:23+00:00"
     },
     "CM.TO": {
       "symbol": "CM.TO",
@@ -4412,7 +4412,7 @@
       "changePercent": 0.22,
       "volume": 5199824,
       "marketCap": 133918681502.55722,
-      "quoteUpdatedAt": "2026-12-21T22:50:17+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:27+00:00",
       "revenue": 8183000000.0,
       "revenueGrowth": 8.0121,
       "roe": 15.57,
@@ -4420,7 +4420,7 @@
       "dividendYield": 2.8706,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:17+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:27+00:00",
       "pe": 14.026341,
       "forwardPe": 11.8764,
       "peg": 1.58,
@@ -4437,7 +4437,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:17+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:27+00:00"
     },
     "JNJ": {
       "symbol": "JNJ",
@@ -4500,22 +4500,22 @@
       "price": 254.42999267578125,
       "change": 0.0209,
       "changePercent": 0.01,
-      "volume": 5768485,
+      "volume": 5774200,
       "marketCap": 612491933346.713,
-      "quoteUpdatedAt": "2026-12-21T22:50:20+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:29+00:00",
       "revenue": 25399000000.0,
       "revenueGrowth": 5.86,
       "grossMargin": 67.775,
       "dividendYield": 2.0909,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:20+00:00",
-      "pe": 38.433533,
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:29+00:00",
+      "pe": 38.375565,
       "forwardPe": 22.614492,
       "peg": 7.17,
       "profitMargin": 16.2,
       "operatingMargin": 26.59,
-      "eps": 6.62,
+      "eps": 6.63,
       "week52High": 290.25,
       "week52Low": 200.91,
       "week52PositionPercent": 59.9,
@@ -4526,7 +4526,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:20+00:00",
+      "newsUpdatedAt": "2026-12-22T03:45:29+00:00",
       "roe": 20.018
     },
     "UNH": {
@@ -4536,6 +4536,13 @@
       "nameZh": "联合健康",
       "theme": "医药 / 防御",
       "news": [
+        {
+          "title": "Social Security Cuts Could Lift UnitedHealth Stock And Other Senior Care Plays",
+          "summary": "Social Security’s earlier projected insolvency date has turned a long running policy debate into a live money question for retirees and anyone planning to fund retirement through the market. Changes to benefits, taxes, and senior spending could reshape where older Americans direct every extra dollar. This article breaks down how that story links to three large U.S. consumer and healthcare stocks that appear positioned to benefit from the current discussion. The three stocks discussed below...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-21T23:15:25Z",
+          "url": "https://finance.yahoo.com/healthcare/articles/social-security-cuts-could-lift-231525248.html"
+        },
         {
           "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
           "summary": "Wall Street's top-rated blue-chip dividend stocks are well positioned to generate income and deliver outperformance.",
@@ -4563,13 +4570,6 @@
           "source": "Trefis",
           "publishedAt": "2026-12-21T14:50:12Z",
           "url": "https://www.trefis.com/stock/xlv/articles/637000/unitedhealth-fell-most-in-4-of-xlv-s-8-falls-its-record-is-33-400-away/2026-12-21"
-        },
-        {
-          "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
-          "summary": "The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered much of the day’s decline, but the questions behind the selling carried into December. Investors were trying to determine how much the rush to build data […]",
-          "source": "Insider Monkey",
-          "publishedAt": "2026-12-20T16:43:53Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-changed-164353832.html"
         }
       ],
       "aiAnalysis": {
@@ -4591,9 +4591,9 @@
       "price": 348.7300109863281,
       "change": 1.33,
       "changePercent": 0.38,
-      "volume": 5719313,
+      "volume": 5722800,
       "marketCap": 312469974978.02844,
-      "quoteUpdatedAt": "2026-12-21T22:50:23+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:32+00:00",
       "revenue": 112694000000.0,
       "revenueGrowth": -0.4127,
       "roe": 15.773,
@@ -4601,13 +4601,13 @@
       "dividendYield": 2.6295,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:23+00:00",
-      "pe": 20.007458,
-      "forwardPe": 14.747838,
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:32+00:00",
+      "pe": 19.92743,
+      "forwardPe": 14.755325,
       "peg": 11.87,
       "profitMargin": 3.53,
       "operatingMargin": 5.85,
-      "eps": 17.43,
+      "eps": 17.5,
       "week52High": 461.62,
       "week52Low": 255.97,
       "week52PositionPercent": 45.1,
@@ -4618,7 +4618,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:23+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:32+00:00"
     },
     "MRK": {
       "symbol": "MRK",
@@ -4682,9 +4682,9 @@
       "price": 136.0800018310547,
       "change": -0.2943,
       "changePercent": -0.22,
-      "volume": 6469699,
+      "volume": 6479700,
       "marketCap": 335470637737.0397,
-      "quoteUpdatedAt": "2026-12-21T22:50:26+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:35+00:00",
       "revenue": 18085000000.0,
       "revenueGrowth": 4.6828,
       "roe": 5.057,
@@ -4692,7 +4692,7 @@
       "dividendYield": 2.5206,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:26+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:35+00:00",
       "pe": 136.08,
       "forwardPe": 15.179081,
       "peg": 10.32,
@@ -4709,7 +4709,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:26+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:35+00:00"
     },
     "XQQ.TO": {
       "symbol": "XQQ.TO",
@@ -4747,9 +4747,9 @@
       "changePercent": 0.33,
       "volume": 280475,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:50:31+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:40+00:00",
       "dividendYield": 0.2295,
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:31+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:40+00:00",
       "pe": 25.537392,
       "week52High": 76.14,
       "week52Low": 56.0,
@@ -4761,7 +4761,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:31+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:40+00:00"
     },
     "SMH": {
       "symbol": "SMH",
@@ -4825,11 +4825,11 @@
       "price": 465.92999267578125,
       "change": -4.36,
       "changePercent": -0.93,
-      "volume": 8054562,
+      "volume": 8162500,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:50:34+00:00",
-      "dividendYield": 0.2372,
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:34+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:43+00:00",
+      "dividendYield": 0.5037,
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:43+00:00",
       "pe": 25.156322,
       "week52High": 671.83,
       "week52Low": 357.77,
@@ -4841,7 +4841,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:34+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:43+00:00"
     },
     "SPCX": {
       "symbol": "SPCX",
@@ -4911,6 +4911,13 @@
       "theme": "AI / 光互连 / 定制芯片",
       "news": [
         {
+          "title": "Don’t Overlook Marvell Stock: Why Now Could Be an Attractive Entry Point",
+          "summary": "Strong demand and accelerating growth are strengthening Marvell stock’s investment appeal.",
+          "source": "Barchart",
+          "publishedAt": "2026-12-21T20:26:26Z",
+          "url": "https://www.barchart.com/story/news/9384552/dont-overlook-marvell-stock-why-now-could-be-an-attractive-entry-point"
+        },
+        {
           "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
           "summary": "Marvell Technology stock costs about 110 times its earnings over the past four quarters, the second-highest price in a group of five chip makers. Yet Marvell ranks fourth of the five on sales growth and is tied with Advanced Micro Devices for the lowest operating margin, the share of sales left over as profit. Buyers appear to be paying for the faster growth Marvell expects. Is the stock priced right against its peers.",
           "source": "Trefis",
@@ -4937,13 +4944,6 @@
           "source": "CanadianMarkets.news",
           "publishedAt": "2026-12-21T12:00:10Z",
           "url": "https://canadianmarkets.news/marvel-biosciences-corp-tsxvmrvl-establishes-australian-subsidiary-to-advance-mb-204-into-phase-i-clinical-testing/"
-        },
-        {
-          "title": "Street Calls of the Week",
-          "summary": "Investing.com -- This is the headline analyst action for each session, with no price moves attached. Friday’s session is still open as of 3:10 PM EST, so more calls may land before the close.",
-          "source": "Investing.com",
-          "publishedAt": "2026-12-20T10:30:10Z",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103010212.html"
         }
       ],
       "aiAnalysis": {
@@ -4965,9 +4965,9 @@
       "price": 174.89999389648438,
       "change": -0.1,
       "changePercent": -0.06,
-      "volume": 16039269,
+      "volume": 16113600,
       "marketCap": 157285602133.17688,
-      "quoteUpdatedAt": "2026-12-21T22:50:39+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:48+00:00",
       "revenue": 3155200000.0,
       "revenueGrowth": 52.0945,
       "roe": 8.645,
@@ -4975,7 +4975,7 @@
       "dividendYield": 0.1372,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:39+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:48+00:00",
       "pe": 109.31249,
       "forwardPe": 20.211847,
       "peg": 20.33,
@@ -4992,7 +4992,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:39+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:48+00:00"
     },
     "COHR": {
       "symbol": "COHR",
@@ -5056,9 +5056,9 @@
       "price": 284.5400085449219,
       "change": -9.46,
       "changePercent": -3.22,
-      "volume": 5277106,
+      "volume": 5286600,
       "marketCap": 56042621360.25644,
-      "quoteUpdatedAt": "2026-12-21T22:50:41+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:50+00:00",
       "revenue": 2370324000.0,
       "revenueGrowth": 49.8898,
       "roe": 9.271,
@@ -5066,13 +5066,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:41+00:00",
-      "pe": 57.716026,
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:50+00:00",
+      "pe": 59.527195,
       "forwardPe": 18.022402,
       "peg": 4.17,
       "profitMargin": 12.18,
       "operatingMargin": 14.11,
-      "eps": 4.93,
+      "eps": 4.78,
       "week52High": 440.0,
       "week52Low": 160.23,
       "week52PositionPercent": 44.4,
@@ -5083,7 +5083,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:41+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:50+00:00"
     },
     "EQIX": {
       "symbol": "EQIX",
@@ -5147,9 +5147,9 @@
       "price": 1055.02001953125,
       "change": 0.706,
       "changePercent": 0.07,
-      "volume": 470379,
+      "volume": 470400,
       "marketCap": 104434657189.72559,
-      "quoteUpdatedAt": "2026-12-21T22:50:44+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:53+00:00",
       "revenue": 2571000000.0,
       "revenueGrowth": 11.0104,
       "roe": 11.45,
@@ -5157,7 +5157,7 @@
       "dividendYield": 1.9564,
       "reportDate": "2026-09-30",
       "sector": "Real Estate",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:44+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:53+00:00",
       "pe": 64.29129,
       "forwardPe": 51.79708,
       "peg": 2.2,
@@ -5174,7 +5174,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:44+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:53+00:00"
     },
     "DLR": {
       "symbol": "DLR",
@@ -5238,9 +5238,9 @@
       "price": 172.4199981689453,
       "change": -0.43,
       "changePercent": -0.25,
-      "volume": 1448976,
+      "volume": 1479600,
       "marketCap": 65230948226.54462,
-      "quoteUpdatedAt": "2026-12-21T22:50:46+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:55+00:00",
       "revenue": 1902418000.0,
       "revenueGrowth": 20.6174,
       "roe": 3.339,
@@ -5248,7 +5248,7 @@
       "dividendYield": 2.8303,
       "reportDate": "2026-09-30",
       "sector": "Real Estate",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:46+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:55+00:00",
       "pe": 70.95473,
       "forwardPe": 57.692757,
       "peg": 858.55,
@@ -5265,7 +5265,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:46+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:55+00:00"
     },
     "NOW": {
       "symbol": "NOW",
@@ -5329,9 +5329,9 @@
       "price": 78.58999633789062,
       "change": -1.3248,
       "changePercent": -1.66,
-      "volume": 20283450,
+      "volume": 20298300,
       "marketCap": 81569893229.03442,
-      "quoteUpdatedAt": "2026-12-21T22:50:49+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:58+00:00",
       "revenue": 4106000000.0,
       "revenueGrowth": 20.5166,
       "roe": 11.846,
@@ -5339,7 +5339,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:49+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:58+00:00",
       "pe": 56.539566,
       "forwardPe": 16.41978,
       "peg": 1.26,
@@ -5356,7 +5356,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:49+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:58+00:00"
     },
     "SNOW": {
       "symbol": "SNOW",
@@ -5420,9 +5420,9 @@
       "price": 296.9200134277344,
       "change": 1.42,
       "changePercent": 0.48,
-      "volume": 4175194,
+      "volume": 4175600,
       "marketCap": 105762908782.95898,
-      "quoteUpdatedAt": "2026-12-21T22:50:51+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:00+00:00",
       "revenue": 1735375000.0,
       "revenueGrowth": 43.0754,
       "roe": -58.231,
@@ -5430,12 +5430,12 @@
       "dividendYield": 0.0,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:51+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:00+00:00",
       "forwardPe": 94.18945,
       "peg": 4.4617,
       "profitMargin": -17.22,
       "operatingMargin": -19.0,
-      "eps": -3.06,
+      "eps": -3.08,
       "week52High": 384.56,
       "week52Low": 118.3,
       "week52PositionPercent": 67.1,
@@ -5446,7 +5446,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:51+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:00+00:00"
     },
     "DDOG": {
       "symbol": "DDOG",
@@ -5510,9 +5510,9 @@
       "price": 204.13999938964844,
       "change": 0.23,
       "changePercent": 0.11,
-      "volume": 3134260,
+      "volume": 3134600,
       "marketCap": 73703224915.93712,
-      "quoteUpdatedAt": "2026-12-21T22:50:54+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:02+00:00",
       "revenue": 1197090000.0,
       "revenueGrowth": 35.165,
       "roe": 6.426,
@@ -5520,7 +5520,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:54+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:02+00:00",
       "pe": 279.64383,
       "forwardPe": 63.833447,
       "peg": 6.35,
@@ -5537,7 +5537,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:54+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:02+00:00"
     },
     "AMAT": {
       "symbol": "AMAT",
@@ -5546,6 +5546,13 @@
       "nameZh": "应用材料",
       "theme": "AI / 半导体设备",
       "news": [
+        {
+          "title": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+          "summary": "The Match Act, part of the new legislation passed by Congress, restricts sales of semiconductor-manufacturing equipment to adversary markets.",
+          "source": "Stocktwits",
+          "publishedAt": "2026-12-22T02:49:37Z",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq"
+        },
         {
           "title": "Why Applied Materials Stock Dropped Today",
           "summary": "The U.S. Congress may make it harder to sell semiconductor manufacturing equipment to China.",
@@ -5573,13 +5580,6 @@
           "source": "TIKR",
           "publishedAt": "2026-12-21T17:58:50Z",
           "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx"
-        },
-        {
-          "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
-          "summary": "Key TakeawaysKLA shares fell 6% after the Senate unanimously passed a bill to tighten chip exports to China. Lam Research, Applied Materials, Nova and ASML fell too, since the bill also covers chipmaking equipment.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-21T16:50:44Z",
-          "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g"
         }
       ],
       "aiAnalysis": {
@@ -5601,9 +5601,9 @@
       "price": 317.75,
       "change": -10.36,
       "changePercent": -3.16,
-      "volume": 6891144,
+      "volume": 6939000,
       "marketCap": 250109785685.25,
-      "quoteUpdatedAt": "2026-12-21T22:50:56+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:05+00:00",
       "revenue": 10409000000.0,
       "revenueGrowth": 53.0735,
       "roe": 43.37,
@@ -5611,7 +5611,7 @@
       "dividendYield": 0.6452,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:56+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:05+00:00",
       "pe": 25.039402,
       "forwardPe": 12.814903,
       "peg": 1.78,
@@ -5628,7 +5628,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:56+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:05+00:00"
     },
     "VST": {
       "symbol": "VST",
@@ -5652,6 +5652,13 @@
           "url": "https://finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html"
         },
         {
+          "title": "3 Nuclear Energy Stocks for AI Data Center Power",
+          "summary": "Amazon’s plan to back small modular reactors for data center power has pushed nuclear energy from niche to front-page finance story. That move hints at long-lived cash flows, big capital projects, and shifting expectations around clean, firm electricity. If you care about where the next wave of spending might cluster, keep reading. This article walks through 3 U.S. stocks exposed to this news and what that could mean for investors. The three stocks below are just a sample, since the wider...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-22T00:14:40Z",
+          "url": "https://finance.yahoo.com/energy/articles/3-nuclear-energy-stocks-ai-001440348.html"
+        },
+        {
           "title": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
           "summary": "(Updates with market moves at the end of the day, and other changes, if any.) Wall Street's main",
           "source": "MT Newswires",
@@ -5664,13 +5671,6 @@
           "source": "MT Newswires",
           "publishedAt": "2026-12-21T21:03:35Z",
           "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html"
-        },
-        {
-          "title": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
-          "summary": "Vistra shares rose 5.24% after the Beaver Valley agreement, which fills more than half of the nuclear capacity Vistra said it could still sell.",
-          "source": "GuruFocus.com",
-          "publishedAt": "2026-12-21T19:26:34Z",
-          "url": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html"
         }
       ],
       "aiAnalysis": {
@@ -5692,9 +5692,9 @@
       "price": 148.89999389648438,
       "change": 9.2,
       "changePercent": 6.59,
-      "volume": 8872846,
+      "volume": 8877600,
       "marketCap": 50535866227.19925,
-      "quoteUpdatedAt": "2026-12-21T22:50:59+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:08+00:00",
       "revenue": 6347000000.0,
       "revenueGrowth": 27.6805,
       "roe": 46.329,
@@ -5702,7 +5702,7 @@
       "dividendYield": 0.6138,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:59+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:08+00:00",
       "pe": 19.489529,
       "forwardPe": 15.14073,
       "peg": 1.68,
@@ -5719,7 +5719,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:59+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:08+00:00"
     },
     "GEV": {
       "symbol": "GEV",
@@ -5783,9 +5783,9 @@
       "price": 822.1699829101562,
       "change": 4.51,
       "changePercent": 0.55,
-      "volume": 2168703,
+      "volume": 2185300,
       "marketCap": 217609538829.9303,
-      "quoteUpdatedAt": "2026-12-21T22:51:01+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:10+00:00",
       "revenue": 12642000000.0,
       "revenueGrowth": 26.8131,
       "roe": 93.035,
@@ -5793,7 +5793,7 @@
       "dividendYield": 0.2433,
       "reportDate": "2026-09-30",
       "sector": "Industrials",
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:01+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:10+00:00",
       "pe": 21.58493,
       "forwardPe": 31.113022,
       "peg": 0.04,
@@ -5810,7 +5810,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:01+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:10+00:00"
     },
     "ZNQ.TO": {
       "symbol": "ZNQ.TO",
@@ -5840,9 +5840,9 @@
       "changePercent": -0.15,
       "volume": 33177,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:51:06+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:15+00:00",
       "dividendYield": 0.216,
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:06+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:15+00:00",
       "week52High": 144.14,
       "week52Low": 102.84,
       "week52PositionPercent": 64.9,
@@ -5853,7 +5853,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:06+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:15+00:00"
     },
     "ZQQ.TO": {
       "symbol": "ZQQ.TO",
@@ -5883,9 +5883,9 @@
       "changePercent": 0.16,
       "volume": 32083,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:51:09+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:17+00:00",
       "dividendYield": 0.2457,
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:09+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:17+00:00",
       "week52High": 211.42,
       "week52Low": 155.32,
       "week52PositionPercent": 56.8,
@@ -5896,7 +5896,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:09+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:17+00:00"
     },
     "TEC.TO": {
       "symbol": "TEC.TO",
@@ -5926,9 +5926,9 @@
       "changePercent": 0.53,
       "volume": 66475,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:51:11+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:20+00:00",
       "dividendYield": 0.0692,
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:11+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:20+00:00",
       "pe": 24.948036,
       "week52High": 66.99,
       "week52Low": 46.13,
@@ -5940,7 +5940,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:11+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:20+00:00"
     },
     "XIT.TO": {
       "symbol": "XIT.TO",
@@ -5978,9 +5978,9 @@
       "changePercent": 0.67,
       "volume": 35223,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:51:14+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:22+00:00",
       "dividendYield": 0.0279,
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:14+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:22+00:00",
       "pe": 31.529955,
       "week52High": 86.55,
       "week52Low": 58.78,
@@ -5992,7 +5992,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:14+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:22+00:00"
     },
     "XCHP.TO": {
       "symbol": "XCHP.TO",
@@ -6030,9 +6030,9 @@
       "changePercent": -1.08,
       "volume": 60898,
       "marketCap": null,
-      "quoteUpdatedAt": "2026-12-21T22:51:16+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:46:25+00:00",
       "dividendYield": 0.0624,
-      "fundamentalsUpdatedAt": "2026-12-21T22:51:16+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:46:25+00:00",
       "pe": 25.708128,
       "week52High": 161.33,
       "week52Low": 71.82,
@@ -6044,7 +6044,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:51:16+00:00"
+      "newsUpdatedAt": "2026-12-22T03:46:25+00:00"
     },
     "CCO.TO": {
       "symbol": "CCO.TO",
@@ -6110,7 +6110,7 @@
       "changePercent": -1.03,
       "volume": 1892222,
       "marketCap": 42159593696.34117,
-      "quoteUpdatedAt": "2026-12-21T22:50:00+00:00",
+      "quoteUpdatedAt": "2026-12-22T03:45:10+00:00",
       "revenue": 619064000.0,
       "revenueGrowth": 0.7337,
       "roe": 5.676,
@@ -6118,7 +6118,7 @@
       "dividendYield": 0.2479,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2026-12-21T22:50:00+00:00",
+      "fundamentalsUpdatedAt": "2026-12-22T03:45:10+00:00",
       "pe": 106.37363,
       "forwardPe": 41.117657,
       "peg": 1.81,
@@ -6135,7 +6135,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2026-12-21T22:50:00+00:00"
+      "newsUpdatedAt": "2026-12-22T03:45:10+00:00"
     }
   }
 }
