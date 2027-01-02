@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T21:58:08+00:00",
-  "marketDate": "2027-01-01",
+  "generatedAt": "2027-01-02T03:14:36+00:00",
+  "marketDate": "2027-01-02",
   "watchlistSource": "Google Sheet '11 Stock Analysis' via Apps Script (read-only)",
   "engine": "dsa-adapter (daily_stock_analysis vendored modules + yfinance)",
   "runScope": "full",
@@ -24,7 +24,7 @@
     "placeholder": 4
   },
   "rateLimitEvents": 0,
-  "runSeconds": 210.6,
+  "runSeconds": 211.6,
   "aiAnalyzed": 72,
   "newsCovered": 67,
   "thisRunAi": {
@@ -49,32 +49,32 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
         },
         {
-          "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
-          "summary": "The top quantum computing stock still has room to run.",
-          "source": "Motley Fool",
-          "publishedAt": "2027-01-01T21:35:01Z",
-          "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/"
+          "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+          "summary": "She walked away from Wall Street’s biggest winner.",
+          "source": "TheStreet",
+          "publishedAt": "2027-01-02T02:17:00Z",
+          "url": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026"
         },
         {
-          "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
-          "summary": "Understanding moats and using a circle of competency can go a long way.",
+          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+          "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
           "source": "Motley Fool",
-          "publishedAt": "2027-01-01T21:35:01Z",
-          "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/"
+          "publishedAt": "2027-01-02T01:41:01Z",
+          "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
         },
         {
-          "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
-          "summary": "IonQ and Quantinuum are chasing the same quantum prize from two different directions, and owning both could be a smart way to spread the risk.",
+          "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+          "summary": "Give your retirement portfolio some breathing room.",
           "source": "Motley Fool",
-          "publishedAt": "2027-01-01T19:50:02Z",
-          "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/"
+          "publishedAt": "2027-01-02T00:28:02Z",
+          "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/"
         },
         {
-          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-          "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
-          "source": "Motley Fool",
-          "publishedAt": "2027-01-01T19:15:01Z",
-          "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
+          "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+          "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2027-01-02T00:12:31Z",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html"
         }
       ],
       "aiAnalysis": {
@@ -98,7 +98,7 @@
       "changePercent": -0.83,
       "volume": 140789800,
       "marketCap": 3236400146484.375,
-      "quoteUpdatedAt": "2027-01-01T21:54:38+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:05+00:00",
       "revenue": 115844000000.0,
       "revenueGrowth": 103.2137,
       "roe": 117.364,
@@ -106,7 +106,7 @@
       "dividendYield": 0.5636,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:38+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:05+00:00",
       "pe": 14.484426,
       "forwardPe": 8.10366,
       "peg": 0.15,
@@ -123,7 +123,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:38+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:05+00:00"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -132,6 +132,13 @@
       "nameZh": "纳斯达克100 ETF",
       "theme": "ETF / 科技成长",
       "news": [
+        {
+          "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+          "summary": "A steady climb would have left an investor buying shares every month with far less money.",
+          "source": "Motley Fool",
+          "publishedAt": "2027-01-01T23:40:02Z",
+          "url": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/"
+        },
         {
           "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
           "summary": "Anthropic's stock keeps climbing, yet the same rally may be building a roadblock to the S&P 500. An accounting quirk tied to Amazon's convertible notes turns every gain into a loss on paper, and index buyers are waiting.",
@@ -159,13 +166,6 @@
           "source": "TipRanks",
           "publishedAt": "2026-12-31T16:37:42Z",
           "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html"
-        },
-        {
-          "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
-          "summary": "Many retirees hold the Nasdaq-100 fund (QQQ), which owns the largest companies on the Nasdaq stock market, in a traditional IRA. Every dollar taken out of that kind of account is taxed as income. A common view is that a dip is the time to move it into a Roth IRA, where withdrawals later come out tax-free. But the tax climbs steeply with the amount moved. So the room left in your tax bracket matters more than the price in deciding how much to move by December 31.",
-          "source": "Trefis",
-          "publishedAt": "2026-12-31T16:15:05Z",
-          "url": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31"
         }
       ],
       "aiAnalysis": {
@@ -189,9 +189,9 @@
       "changePercent": -1.06,
       "volume": 34248100,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:06+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:33+00:00",
       "dividendYield": 0.525,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:06+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:33+00:00",
       "pe": 24.883705,
       "week52High": 762.86,
       "week52Low": 555.6,
@@ -203,7 +203,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:06+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:33+00:00"
     },
     "VFV.TO": {
       "symbol": "VFV.TO",
@@ -248,10 +248,10 @@
       "changePercent": -0.73,
       "volume": 223100,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:56:58+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:25+00:00",
       "dividendYield": 0.913,
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:58+00:00",
-      "pe": 21.861279,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:25+00:00",
+      "pe": 23.048687,
       "week52High": 197.83,
       "week52Low": 155.95,
       "week52PositionPercent": 72.5,
@@ -262,7 +262,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:58+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:25+00:00"
     },
     "HXQ.TO": {
       "symbol": "HXQ.TO",
@@ -292,8 +292,8 @@
       "changePercent": -0.82,
       "volume": 63600,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:35+00:00",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:35+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:14:01+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:14:01+00:00",
       "week52High": 128.37,
       "week52Low": 91.48,
       "week52PositionPercent": 59.9,
@@ -304,7 +304,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:35+00:00"
+      "newsUpdatedAt": "2027-01-02T03:14:01+00:00"
     },
     "XIU.TO": {
       "symbol": "XIU.TO",
@@ -349,9 +349,9 @@
       "changePercent": -0.55,
       "volume": 2135700,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:55:24+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:51+00:00",
       "dividendYield": 2.1515,
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:24+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:51+00:00",
       "pe": 18.818497,
       "week52High": 55.0,
       "week52Low": 46.02,
@@ -363,7 +363,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:24+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:51+00:00"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -429,7 +429,7 @@
       "changePercent": 0.82,
       "volume": 24193400,
       "marketCap": 1541536032759.3882,
-      "quoteUpdatedAt": "2027-01-01T21:54:42+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:09+00:00",
       "revenue": 28046000000.0,
       "revenueGrowth": -0.1744,
       "roe": 3.844,
@@ -437,13 +437,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:42+00:00",
-      "pe": 428.56042,
-      "forwardPe": 180.52501,
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:09+00:00",
+      "pe": 433.32224,
+      "forwardPe": 180.13478,
       "peg": 38.44,
       "profitMargin": 3.11,
       "operatingMargin": 3.4,
-      "eps": 0.91,
+      "eps": 0.9,
       "week52High": 458.34,
       "week52Low": 297.38,
       "week52PositionPercent": 57.5,
@@ -454,7 +454,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:42+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:09+00:00"
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -463,6 +463,20 @@
       "nameZh": "谷歌母公司",
       "theme": "AI / 云 / 平台",
       "news": [
+        {
+          "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+          "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+          "source": "Fortune",
+          "publishedAt": "2027-01-01T22:37:00Z",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+        },
+        {
+          "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+          "summary": "One preferred stock ETF holds a fraction of the assets of the category giant, yet it undercuts it on fees and pays more each month. Before you switch, learn what the price history and trading volume reveal about the tradeoff.",
+          "source": "24/7 Wall St.",
+          "publishedAt": "2027-01-01T22:33:29Z",
+          "url": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/"
+        },
         {
           "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
           "summary": "Alphabet looked like the obvious winner the day it took Verizon's Dow seat, but six months later the scoreboard flipped. Price weighting hides why, and the real test is whether Verizon's turnaround can last.",
@@ -483,20 +497,6 @@
           "source": "Motley Fool",
           "publishedAt": "2027-01-01T19:20:03Z",
           "url": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/"
-        },
-        {
-          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-          "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
-          "source": "Motley Fool",
-          "publishedAt": "2027-01-01T19:15:01Z",
-          "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
-        },
-        {
-          "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
-          "summary": "AppLovin's revenue grew nearly 47% in the trailing 12 months, while Reddit's rose over 62% during the same period.",
-          "source": "Motley Fool",
-          "publishedAt": "2027-01-01T18:40:33Z",
-          "url": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/"
         }
       ],
       "aiAnalysis": {
@@ -520,7 +520,7 @@
       "changePercent": -0.27,
       "volume": 20826300,
       "marketCap": 3457687500000.0,
-      "quoteUpdatedAt": "2027-01-01T21:54:44+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:11+00:00",
       "revenue": 127577000000.0,
       "revenueGrowth": 24.6526,
       "roe": 44.286,
@@ -528,13 +528,13 @@
       "dividendYield": 0.3093,
       "reportDate": "2026-09-30",
       "sector": "Communication Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:44+00:00",
-      "pe": 14.686685,
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:11+00:00",
+      "pe": 14.70204,
       "forwardPe": 18.184593,
       "peg": 0.49,
       "profitMargin": 50.03,
       "operatingMargin": 33.32,
-      "eps": 19.15,
+      "eps": 19.13,
       "week52High": 408.61,
       "week52Low": 259.0,
       "week52PositionPercent": 14.9,
@@ -545,7 +545,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:44+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:11+00:00"
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -554,6 +554,27 @@
       "nameZh": "微软",
       "theme": "AI / 云 / 软件",
       "news": [
+        {
+          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+          "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+          "source": "Motley Fool",
+          "publishedAt": "2027-01-02T01:41:01Z",
+          "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
+        },
+        {
+          "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+          "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+          "source": "Fortune",
+          "publishedAt": "2027-01-01T22:37:00Z",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+        },
+        {
+          "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+          "summary": "Steve Ballmer was 24 when he left Stanford's business school for a $50,000 job at Microsoft, then about 30 people. His parents did not know what software was. Here is the deal he took, the dinner that kept him there, what the stake is worth now, and a retiree's version of the same choice.",
+          "source": "24/7 Wall St.",
+          "publishedAt": "2027-01-01T22:23:00Z",
+          "url": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/"
+        },
         {
           "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
           "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
@@ -567,27 +588,6 @@
           "source": "Kiplinger",
           "publishedAt": "2027-01-01T18:00:00Z",
           "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing"
-        },
-        {
-          "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
-          "summary": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2027-01-01T17:45:43Z",
-          "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/"
-        },
-        {
-          "title": "$6K/month teaching Microsoft Excel",
-          "summary": "how does this simple excel practice page make over $6K/month?",
-          "source": "Starter Story",
-          "publishedAt": "2027-01-01T15:34:06Z",
-          "url": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3"
-        },
-        {
-          "title": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
-          "summary": "Two companies rent out the same NVIDIA GPUs, yet one leans on debt while the other asks customers to pay first. With a famous short seller and a star investor split on CoreWeave, which funding model holds up when 2027 arrives?",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2027-01-01T15:28:25Z",
-          "url": "https://247wallst.com/investing/2027/01/01/big-short-steve-eisman-warned-coreweave-could-go-bankrupt-brad-gerstner-just-called-it-too-cheap-to-ignore/"
         }
       ],
       "aiAnalysis": {
@@ -611,7 +611,7 @@
       "changePercent": -0.92,
       "volume": 14573500,
       "marketCap": 3396073012444.762,
-      "quoteUpdatedAt": "2027-01-01T21:54:46+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:14+00:00",
       "revenue": 92279000000.0,
       "revenueGrowth": 18.8045,
       "roe": 34.221,
@@ -619,9 +619,9 @@
       "dividendYield": 0.8113,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:46+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:14+00:00",
       "pe": 23.867954,
-      "forwardPe": 18.875416,
+      "forwardPe": 18.838133,
       "peg": 1.45,
       "profitMargin": 41.17,
       "operatingMargin": 47.1,
@@ -636,7 +636,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:46+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:14+00:00"
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -702,7 +702,7 @@
       "changePercent": -0.69,
       "volume": 24761700,
       "marketCap": 2919763486589.4346,
-      "quoteUpdatedAt": "2027-01-01T21:54:49+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:16+00:00",
       "revenue": 201944000000.0,
       "revenueGrowth": 12.0859,
       "roe": 27.416,
@@ -710,13 +710,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:49+00:00",
-      "pe": 21.828617,
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:16+00:00",
+      "pe": 21.810984,
       "forwardPe": 24.701431,
       "peg": 0.59,
       "profitMargin": 16.9,
       "operatingMargin": 13.09,
-      "eps": 12.37,
+      "eps": 12.38,
       "week52High": 287.2,
       "week52Low": 196.0,
       "week52PositionPercent": 81.2,
@@ -727,7 +727,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:49+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:16+00:00"
     },
     "HSAI": {
       "symbol": "HSAI",
@@ -736,6 +736,13 @@
       "nameZh": "禾赛科技",
       "theme": "AI / 自动驾驶",
       "news": [
+        {
+          "title": "Soft Q4 Outlook Puts Hesai Group Stock Focus On China Auto Demand",
+          "summary": "Hesai Group recently reported Q3 revenue of ¥860.8 million and non GAAP EPS of ¥0.08, alongside cautious Q4 revenue guidance that reflects softer automotive demand and pricing pressure. The lidar supplier also secured an exclusive Li Auto platform award and authorized up to US$100 million in share buybacks, yet market focus has shifted toward margin pressure risks from intense price competition. Now the investment narrative for Hesai Group needs to be weighed against this more cautious...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2026-12-25T20:08:32Z",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/soft-q4-outlook-puts-hesai-200832743.html"
+        },
         {
           "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading",
           "summary": "Asian equities traded in the US as American depositary receipts were slightly lower on Thursday morn",
@@ -763,13 +770,6 @@
           "source": "Zacks",
           "publishedAt": "2026-12-23T12:58:00Z",
           "url": "https://finance.yahoo.com/markets/stocks/articles/hesai-stock-worth-buying-growth-125800809.html"
-        },
-        {
-          "title": "Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading",
-          "summary": "Asian equities traded in the US as American depositary receipts were slightly higher on Monday morni",
-          "source": "MT Newswires",
-          "publishedAt": "2026-12-21T15:46:19Z",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154619725.html"
         }
       ],
       "aiAnalysis": {
@@ -793,7 +793,7 @@
       "changePercent": 2.22,
       "volume": 1784200,
       "marketCap": 2662162436.121889,
-      "quoteUpdatedAt": "2027-01-01T21:54:52+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:19+00:00",
       "revenue": 1068293000.0,
       "revenueGrowth": 34.3097,
       "roe": 3.615,
@@ -801,7 +801,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:52+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:19+00:00",
       "pe": 58.827587,
       "forwardPe": 22.857737,
       "peg": 0.18,
@@ -818,7 +818,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:52+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:19+00:00"
     },
     "BABA": {
       "symbol": "BABA",
@@ -884,7 +884,7 @@
       "changePercent": 0.59,
       "volume": 8081500,
       "marketCap": 204613666302.34003,
-      "quoteUpdatedAt": "2027-01-01T21:54:54+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:22+00:00",
       "revenue": 271519000000.0,
       "revenueGrowth": 9.574,
       "roe": 9.7,
@@ -892,9 +892,9 @@
       "dividendYield": 1.2775,
       "reportDate": "2026-09-30",
       "sector": "Consumer Cyclical",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:54+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:22+00:00",
       "pe": 12.2124815,
-      "forwardPe": 9.058719,
+      "forwardPe": 9.055161,
       "peg": 24.92,
       "profitMargin": 10.96,
       "operatingMargin": 6.68,
@@ -909,7 +909,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:54+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:22+00:00"
     },
     "CVE.TO": {
       "symbol": "CVE.TO",
@@ -918,6 +918,13 @@
       "nameZh": "森科能源",
       "theme": "能源",
       "news": [
+        {
+          "title": "How Investors Are Reacting To Cenovus Energy Stock (TSX:CVE) Record Production Outlook",
+          "summary": "Cenovus Energy recently reported record upstream production, strong free funds flow in Q3 2026, and progressed the Athabasca oil sands acquisition while managing refining margin and crude price volatility. The news highlights how Cenovus Energy is leaning on its integrated upstream and downstream model and new thermal assets to absorb commodity swings while it focuses on deleveraging, cost control, and future shareholder distributions. We will examine how Cenovus Energy's investment...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2027-01-02T00:11:14Z",
+          "url": "https://finance.yahoo.com/energy/articles/investors-reacting-cenovus-energy-stock-001114771.html"
+        },
         {
           "title": "Cenovus Energy (CVE) Gains As Market Dips: What You Should Know",
           "summary": "Cenovus Energy (CVE) concluded the recent trading session at $26.67, signifying a +1.18% move from its prior day's close.",
@@ -945,13 +952,6 @@
           "source": "Simply Wall St.",
           "publishedAt": "2026-12-25T01:09:23Z",
           "url": "https://finance.yahoo.com/energy/articles/cenovus-energy-tsx-cve-stock-010923221.html"
-        },
-        {
-          "title": "Cenovus: 3 Key Takeaways for Long-Term Investors",
-          "summary": "Turnaround work at Christina Lake saved 180,000 barrels of production, showing how schedule discipline protects cash flow during heavy maintenance.",
-          "source": "Motley Fool",
-          "publishedAt": "2026-12-24T02:20:53Z",
-          "url": "https://www.fool.com/earnings/takeaways/2026/12/23/cenovus-3-key-takeaways-for-long-term-investors/"
         }
       ],
       "aiAnalysis": {
@@ -975,7 +975,7 @@
       "changePercent": 1.45,
       "volume": 3405900,
       "marketCap": 70986253303.27484,
-      "quoteUpdatedAt": "2027-01-01T21:54:57+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:24+00:00",
       "revenue": 15984000000.0,
       "revenueGrowth": 21.1368,
       "roe": 27.44,
@@ -983,7 +983,7 @@
       "dividendYield": 2.228,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:54:57+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:24+00:00",
       "pe": 8.212766,
       "forwardPe": 7.413382,
       "peg": 0.12,
@@ -1000,7 +1000,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:54:57+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:24+00:00"
     },
     "SU.TO": {
       "symbol": "SU.TO",
@@ -1066,7 +1066,7 @@
       "changePercent": 0.77,
       "volume": 1470200,
       "marketCap": 114684961153.77179,
-      "quoteUpdatedAt": "2027-01-01T21:55:00+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:27+00:00",
       "revenue": 20817000000.0,
       "revenueGrowth": 53.4611,
       "roe": 23.455,
@@ -1074,7 +1074,7 @@
       "dividendYield": 2.4694,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:00+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:27+00:00",
       "pe": 10.586611,
       "forwardPe": 9.280314,
       "peg": 0.25,
@@ -1091,7 +1091,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:00+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:27+00:00"
     },
     "XOM": {
       "symbol": "XOM",
@@ -1157,7 +1157,7 @@
       "changePercent": 1.12,
       "volume": 22163400,
       "marketCap": 667891073327.8015,
-      "quoteUpdatedAt": "2027-01-01T21:55:02+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:30+00:00",
       "revenue": 110503000000.0,
       "revenueGrowth": 32.6073,
       "roe": 15.528,
@@ -1165,7 +1165,7 @@
       "dividendYield": 2.5408,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:02+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:30+00:00",
       "pe": 16.844648,
       "forwardPe": 13.446436,
       "peg": 0.31,
@@ -1182,7 +1182,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:02+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:30+00:00"
     },
     "CVX": {
       "symbol": "CVX",
@@ -1191,6 +1191,13 @@
       "nameZh": "雪佛龙",
       "theme": "能源",
       "news": [
+        {
+          "title": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
+          "summary": "Coca-Cola, PMI, and Chevron are easy stocks to hold through your golden years.",
+          "source": "Motley Fool",
+          "publishedAt": "2027-01-01T22:53:02Z",
+          "url": "https://www.fool.com/investing/2027/01/01/if-i-were-entering-2027-in-my-60s-id-anchor-it-with-these-3-rock-solid-dividend-stocks/"
+        },
         {
           "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
           "summary": "One brutal Nike collapse nearly sank an old-school Wall Street strategy, yet the boring stocks still humbled the market's most celebrated giants. The real surprise is which megacap dragged the leaders down and what the Dogs' next list looks like.",
@@ -1218,13 +1225,6 @@
           "source": "Trefis",
           "publishedAt": "2027-01-01T12:40:31Z",
           "url": "https://www.trefis.com/stock/xom/articles/640737/an-oil-spike-isn-t-a-raise-for-exxonmobil-owners/2026-12-31"
-        },
-        {
-          "title": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
-          "summary": "Walgreens held the Dow's top yield, then slashed its dividend days into the new year. Nike now wears that crown after a brutal stock slide, and its earnings no longer cover the payout. What is propping it up?",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2027-01-01T12:37:23Z",
-          "url": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/"
         }
       ],
       "aiAnalysis": {
@@ -1248,7 +1248,7 @@
       "changePercent": 1.2,
       "volume": 12624200,
       "marketCap": 421217123669.2141,
-      "quoteUpdatedAt": "2027-01-01T21:55:05+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:33+00:00",
       "revenue": 65237000000.0,
       "revenueGrowth": 35.4336,
       "roe": 13.853,
@@ -1256,13 +1256,13 @@
       "dividendYield": 3.2983,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:05+00:00",
-      "pe": 15.541396,
-      "forwardPe": 13.281945,
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:33+00:00",
+      "pe": 15.849485,
+      "forwardPe": 13.281938,
       "peg": 0.74,
       "profitMargin": 11.87,
       "operatingMargin": 15.04,
-      "eps": 13.89,
+      "eps": 13.62,
       "week52High": 236.48,
       "week52Low": 151.25,
       "week52PositionPercent": 75.8,
@@ -1273,7 +1273,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:05+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:33+00:00"
     },
     "REI": {
       "symbol": "REI",
@@ -1311,7 +1311,7 @@
       "changePercent": 0.53,
       "volume": 8167500,
       "marketCap": 244907229.95882517,
-      "quoteUpdatedAt": "2027-01-01T21:55:08+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:35+00:00",
       "revenue": 102343662.0,
       "revenueGrowth": 30.206,
       "roe": -23.345,
@@ -1319,7 +1319,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:08+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:35+00:00",
       "forwardPe": 2.8917825,
       "profitMargin": -55.94,
       "operatingMargin": 9.84,
@@ -1334,7 +1334,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:08+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:35+00:00"
     },
     "RY.TO": {
       "symbol": "RY.TO",
@@ -1386,7 +1386,7 @@
       "changePercent": -1.15,
       "volume": 2317800,
       "marketCap": 357317798239.1922,
-      "quoteUpdatedAt": "2027-01-01T21:55:11+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:38+00:00",
       "revenue": 18245000000.0,
       "revenueGrowth": 6.0201,
       "roe": 16.2,
@@ -1394,9 +1394,9 @@
       "dividendYield": 2.6184,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:11+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:38+00:00",
       "pe": 16.374529,
-      "forwardPe": 13.274552,
+      "forwardPe": 14.545354,
       "peg": 2.03,
       "profitMargin": 33.83,
       "operatingMargin": 45.65,
@@ -1411,7 +1411,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:11+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:38+00:00"
     },
     "TD.TO": {
       "symbol": "TD.TO",
@@ -1470,7 +1470,7 @@
       "changePercent": -0.73,
       "volume": 3710300,
       "marketCap": 254502206821.23126,
-      "quoteUpdatedAt": "2027-01-01T21:55:14+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:41+00:00",
       "revenue": 16743000000.0,
       "revenueGrowth": 8.0612,
       "roe": 13.527,
@@ -1478,7 +1478,7 @@
       "dividendYield": 2.8063,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:14+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:41+00:00",
       "pe": 15.773642,
       "forwardPe": 12.672407,
       "peg": 3.04,
@@ -1495,7 +1495,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:14+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:41+00:00"
     },
     "SHOP.TO": {
       "symbol": "SHOP.TO",
@@ -1561,7 +1561,7 @@
       "changePercent": -1.93,
       "volume": 843500,
       "marketCap": 320498357347.59424,
-      "quoteUpdatedAt": "2027-01-01T21:55:16+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:43+00:00",
       "revenue": 3742000000.0,
       "revenueGrowth": 31.5752,
       "roe": 16.833,
@@ -1569,7 +1569,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:16+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:43+00:00",
       "pe": 110.23009,
       "forwardPe": 72.045815,
       "peg": 3.74,
@@ -1586,7 +1586,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:16+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:43+00:00"
     },
     "ENB.TO": {
       "symbol": "ENB.TO",
@@ -1652,7 +1652,7 @@
       "changePercent": -1.18,
       "volume": 2977900,
       "marketCap": 156839306808.47168,
-      "quoteUpdatedAt": "2027-01-01T21:55:19+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:46+00:00",
       "revenue": 21077000000.0,
       "revenueGrowth": 43.9784,
       "roe": 9.849,
@@ -1660,7 +1660,7 @@
       "dividendYield": 5.5192,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:19+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:46+00:00",
       "pe": 24.409721,
       "forwardPe": 22.677347,
       "peg": 87.15,
@@ -1677,7 +1677,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:19+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:46+00:00"
     },
     "XIC.TO": {
       "symbol": "XIC.TO",
@@ -1722,9 +1722,9 @@
       "changePercent": -0.39,
       "volume": 543200,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:55:22+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:49+00:00",
       "dividendYield": 2.0274,
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:22+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:49+00:00",
       "pe": 18.457546,
       "week52High": 59.29,
       "week52Low": 49.9,
@@ -1736,7 +1736,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:22+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:49+00:00"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -1745,6 +1745,13 @@
       "nameZh": "苹果",
       "theme": "消费科技 / AI设备",
       "news": [
+        {
+          "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+          "summary": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+          "source": "TIKR",
+          "publishedAt": "2027-01-02T00:19:24Z",
+          "url": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh"
+        },
         {
           "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
           "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. Apple has returned 100.9% over the past 5 years, which puts a lot of long term optimism about its future cash flows into focus. Recent headlines around AI spending, memory costs and geopolitics all feed directly into expectations for Apple’s margins and...",
@@ -1772,13 +1779,6 @@
           "source": "24/7 Wall St.",
           "publishedAt": "2027-01-01T17:45:43Z",
           "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/"
-        },
-        {
-          "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-          "summary": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2027-01-01T16:07:44Z",
-          "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/"
         }
       ],
       "aiAnalysis": {
@@ -1802,7 +1802,7 @@
       "changePercent": -0.76,
       "volume": 26279100,
       "marketCap": 4902140758925.721,
-      "quoteUpdatedAt": "2027-01-01T21:55:27+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:54+00:00",
       "revenue": 114477000000.0,
       "revenueGrowth": 11.7219,
       "roe": 142.257,
@@ -1810,7 +1810,7 @@
       "dividendYield": 0.3172,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:27+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:54+00:00",
       "pe": 37.564587,
       "forwardPe": 31.905031,
       "peg": 3.81,
@@ -1827,7 +1827,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:27+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:54+00:00"
     },
     "V": {
       "symbol": "V",
@@ -1893,7 +1893,7 @@
       "changePercent": -2.38,
       "volume": 7155000,
       "marketCap": 809553262928.0332,
-      "quoteUpdatedAt": "2027-01-01T21:55:30+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:57+00:00",
       "revenue": 12139000000.0,
       "revenueGrowth": 13.1947,
       "roe": 63.507,
@@ -1901,13 +1901,13 @@
       "dividendYield": 0.6425,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:30+00:00",
-      "pe": 34.878716,
-      "forwardPe": 25.319157,
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:57+00:00",
+      "pe": 35.246754,
+      "forwardPe": 25.345861,
       "peg": 2.08,
       "profitMargin": 51.2,
       "operatingMargin": 66.31,
-      "eps": 12.45,
+      "eps": 12.32,
       "week52High": 448.63,
       "week52Low": 293.89,
       "week52PositionPercent": 90.7,
@@ -1918,7 +1918,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:30+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:57+00:00"
     },
     "MA": {
       "symbol": "MA",
@@ -1984,7 +1984,7 @@
       "changePercent": -1.91,
       "volume": 3811400,
       "marketCap": 578112447981.4519,
-      "quoteUpdatedAt": "2027-01-01T21:55:32+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:11:59+00:00",
       "revenue": 9807000000.0,
       "revenueGrowth": 14.0084,
       "roe": 231.366,
@@ -1992,9 +1992,9 @@
       "dividendYield": 0.5244,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:32+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:11:59+00:00",
       "pe": 34.725273,
-      "forwardPe": 28.618597,
+      "forwardPe": 28.624174,
       "peg": 1.86,
       "profitMargin": 46.73,
       "operatingMargin": 60.07,
@@ -2009,7 +2009,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:32+00:00"
+      "newsUpdatedAt": "2027-01-02T03:11:59+00:00"
     },
     "LLY": {
       "symbol": "LLY",
@@ -2075,7 +2075,7 @@
       "changePercent": -1.08,
       "volume": 1827600,
       "marketCap": 1181778137581.266,
-      "quoteUpdatedAt": "2027-01-01T21:55:35+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:02+00:00",
       "revenue": 24397000000.0,
       "revenueGrowth": 38.6114,
       "roe": 86.024,
@@ -2083,7 +2083,7 @@
       "dividendYield": 0.5216,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:35+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:02+00:00",
       "pe": 43.06167,
       "forwardPe": 26.070734,
       "peg": 1.19,
@@ -2100,7 +2100,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:35+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:02+00:00"
     },
     "JPM": {
       "symbol": "JPM",
@@ -2166,7 +2166,7 @@
       "changePercent": -0.99,
       "volume": 5365600,
       "marketCap": 810731049694.5858,
-      "quoteUpdatedAt": "2027-01-01T21:55:38+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:05+00:00",
       "revenue": 50172000000.0,
       "revenueGrowth": 8.0664,
       "roe": 18.013,
@@ -2174,7 +2174,7 @@
       "dividendYield": 2.0145,
       "reportDate": "2026-09-30",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:38+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:05+00:00",
       "pe": 12.805789,
       "forwardPe": 11.924739,
       "peg": 1.5,
@@ -2191,7 +2191,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:38+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:05+00:00"
     },
     "AMD": {
       "symbol": "AMD",
@@ -2200,6 +2200,13 @@
       "nameZh": "超威半导体",
       "theme": "AI / 算力 / 半导体",
       "news": [
+        {
+          "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+          "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+          "source": "24/7 Wall St.",
+          "publishedAt": "2027-01-01T23:07:49Z",
+          "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/"
+        },
         {
           "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
           "summary": "Quick Read Some AI cloud customers are beginning to explore alternatives to Nvidia GPUs, according to Axe Compute CEO Chris Miglino, who said the company started hearing requests for other chips in the second half of 2026. AMD is gaining...",
@@ -2227,13 +2234,6 @@
           "source": "24/7 Wall St.",
           "publishedAt": "2027-01-01T16:27:38Z",
           "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/"
-        },
-        {
-          "title": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
-          "summary": "Two investors owned the same chipmaker, earned the same profits, and ended 2026 with wildly different results. The culprit was not earnings but a quiet price gap that once looked permanent and has nearly vanished. What does that mean for buyers now?",
-          "source": "24/7 Wall St.",
-          "publishedAt": "2027-01-01T15:38:47Z",
-          "url": "https://247wallst.com/investing/2027/01/01/tsmcs-taiwan-shares-beat-its-u-s-shares-39-to-12-in-2026/"
         }
       ],
       "aiAnalysis": {
@@ -2257,7 +2257,7 @@
       "changePercent": -0.99,
       "volume": 15765300,
       "marketCap": 771872923198.6351,
-      "quoteUpdatedAt": "2027-01-01T21:55:41+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:08+00:00",
       "revenue": 13377000000.0,
       "revenueGrowth": 44.6788,
       "roe": 11.96,
@@ -2265,9 +2265,9 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:41+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:08+00:00",
       "pe": 99.65171,
-      "forwardPe": 26.418919,
+      "forwardPe": 26.437248,
       "peg": 13.17,
       "profitMargin": 16.77,
       "operatingMargin": 17.82,
@@ -2282,7 +2282,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:41+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:08+00:00"
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -2348,7 +2348,7 @@
       "changePercent": -1.61,
       "volume": 14154300,
       "marketCap": 1850681262014.624,
-      "quoteUpdatedAt": "2027-01-01T21:55:43+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:10+00:00",
       "revenue": 35442000000.0,
       "revenueGrowth": 96.7361,
       "roe": 46.925,
@@ -2356,9 +2356,9 @@
       "dividendYield": 0.6902,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:43+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:10+00:00",
       "pe": 41.552094,
-      "forwardPe": 12.55658,
+      "forwardPe": 12.566418,
       "peg": 0.94,
       "profitMargin": 42.68,
       "operatingMargin": 51.74,
@@ -2373,7 +2373,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:43+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:10+00:00"
     },
     "TSM": {
       "symbol": "TSM",
@@ -2439,7 +2439,7 @@
       "changePercent": -0.61,
       "volume": 7402500,
       "marketCap": 1758681108542.0286,
-      "quoteUpdatedAt": "2027-01-01T21:55:46+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:13+00:00",
       "revenue": 1494243284000.0,
       "revenueGrowth": 50.9461,
       "roe": 41.86,
@@ -2447,7 +2447,7 @@
       "dividendYield": 1.2026,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:46+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:13+00:00",
       "pe": 21.97602,
       "forwardPe": 14.49315,
       "peg": 0.63,
@@ -2464,7 +2464,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:46+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:13+00:00"
     },
     "META": {
       "symbol": "META",
@@ -2473,6 +2473,13 @@
       "nameZh": "Meta",
       "theme": "AI / 平台 / 广告",
       "news": [
+        {
+          "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+          "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+          "source": "Fortune",
+          "publishedAt": "2027-01-01T22:37:00Z",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+        },
         {
           "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
           "summary": "Meta Platforms has delivered a strong multi year run while staying at the center of the AI build out and regulatory spotlight, which raises a simple question for you as an investor. Is the current share price mainly reflecting its earnings power or is it leaning more on hope about what those profits could become. Over the past 5 years Meta Platforms has returned 113.7%, putting real weight on whether that share price now lines up with what the business actually earns. Heavy AI and data...",
@@ -2500,13 +2507,6 @@
           "source": "Motley Fool",
           "publishedAt": "2027-01-01T19:15:01Z",
           "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
-        },
-        {
-          "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
-          "summary": "AppLovin's revenue grew nearly 47% in the trailing 12 months, while Reddit's rose over 62% during the same period.",
-          "source": "Motley Fool",
-          "publishedAt": "2027-01-01T18:40:33Z",
-          "url": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/"
         }
       ],
       "aiAnalysis": {
@@ -2530,7 +2530,7 @@
       "changePercent": -0.27,
       "volume": 14051700,
       "marketCap": 1797369924703.5366,
-      "quoteUpdatedAt": "2027-01-01T21:55:48+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:16+00:00",
       "revenue": 64601000000.0,
       "revenueGrowth": 26.0704,
       "roe": 32.264,
@@ -2538,9 +2538,9 @@
       "dividendYield": 0.2987,
       "reportDate": "2026-09-30",
       "sector": "Communication Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:48+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:16+00:00",
       "pe": 23.989424,
-      "forwardPe": 19.774527,
+      "forwardPe": 19.774183,
       "peg": 1.5,
       "profitMargin": 31.14,
       "operatingMargin": 37.78,
@@ -2555,7 +2555,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:48+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:16+00:00"
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -2564,6 +2564,13 @@
       "nameZh": "甲骨文",
       "theme": "AI / 云 / 软件",
       "news": [
+        {
+          "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+          "summary": "One preferred stock ETF holds a fraction of the assets of the category giant, yet it undercuts it on fees and pays more each month. Before you switch, learn what the price history and trading volume reveal about the tradeoff.",
+          "source": "24/7 Wall St.",
+          "publishedAt": "2027-01-01T22:33:29Z",
+          "url": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/"
+        },
         {
           "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
           "summary": "Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength.",
@@ -2591,13 +2598,6 @@
           "source": "24/7 Wall St.",
           "publishedAt": "2027-01-01T14:12:37Z",
           "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/"
-        },
-        {
-          "title": "“Single Best Long Idea” for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?",
-          "summary": "Key TakeawaysBloom Energy gained 137% in 2026 and raised its revenue guidance three times, to $4. 4-$4.",
-          "source": "TIKR",
-          "publishedAt": "2027-01-01T13:37:20Z",
-          "url": "https://www.tikr.com/blog/single-best-long-idea-for-2027-bloom-energy-ripped-137-in-2026-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-270101-8c4g49h9"
         }
       ],
       "aiAnalysis": {
@@ -2621,7 +2621,7 @@
       "changePercent": -1.91,
       "volume": 19478300,
       "marketCap": 348604197754.2496,
-      "quoteUpdatedAt": "2027-01-01T21:55:51+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:18+00:00",
       "revenue": 22089000000.0,
       "revenueGrowth": 37.5576,
       "roe": 31.636,
@@ -2629,7 +2629,7 @@
       "dividendYield": 1.8012,
       "reportDate": "2026-11-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:51+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:18+00:00",
       "pe": 18.948805,
       "forwardPe": 10.216757,
       "peg": 1.72,
@@ -2646,7 +2646,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:51+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:18+00:00"
     },
     "CRM": {
       "symbol": "CRM",
@@ -2712,7 +2712,7 @@
       "changePercent": -0.32,
       "volume": 5583000,
       "marketCap": 121413879028.32031,
-      "quoteUpdatedAt": "2027-01-01T21:55:53+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:21+00:00",
       "revenue": 11630000000.0,
       "revenueGrowth": 13.3639,
       "roe": 19.033,
@@ -2720,7 +2720,7 @@
       "dividendYield": 1.1539,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:53+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:21+00:00",
       "pe": 13.594474,
       "forwardPe": 9.471977,
       "peg": 0.31,
@@ -2737,7 +2737,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:53+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:21+00:00"
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -2803,7 +2803,7 @@
       "changePercent": -1.23,
       "volume": 15103500,
       "marketCap": 507295581998.91394,
-      "quoteUpdatedAt": "2027-01-01T21:55:56+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:24+00:00",
       "revenue": 2313411000.0,
       "revenueGrowth": 95.8705,
       "roe": 40.907,
@@ -2811,13 +2811,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:56+00:00",
-      "pe": 145.2,
-      "forwardPe": 82.00514,
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:24+00:00",
+      "pe": 138.51315,
+      "forwardPe": 82.04509,
       "peg": 1.42,
       "profitMargin": 50.34,
       "operatingMargin": 45.64,
-      "eps": 1.45,
+      "eps": 1.52,
       "week52High": 216.19,
       "week52Low": 106.37,
       "week52PositionPercent": 94.9,
@@ -2828,7 +2828,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:56+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:24+00:00"
     },
     "ARM": {
       "symbol": "ARM",
@@ -2894,7 +2894,7 @@
       "changePercent": -2.19,
       "volume": 2723600,
       "marketCap": 183569197387.6953,
-      "quoteUpdatedAt": "2027-01-01T21:55:58+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:26+00:00",
       "revenue": 1443000000.0,
       "revenueGrowth": 27.1366,
       "roe": 11.349,
@@ -2902,9 +2902,9 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:55:58+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:26+00:00",
       "pe": 197.1954,
-      "forwardPe": 55.465927,
+      "forwardPe": 55.444057,
       "peg": 19.92,
       "profitMargin": 17.13,
       "operatingMargin": 17.02,
@@ -2919,7 +2919,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:55:58+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:26+00:00"
     },
     "ASML": {
       "symbol": "ASML",
@@ -2985,7 +2985,7 @@
       "changePercent": -0.88,
       "volume": 635600,
       "marketCap": 521967408868.56055,
-      "quoteUpdatedAt": "2027-01-01T21:56:01+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:29+00:00",
       "revenue": 11662000000.0,
       "revenueGrowth": 55.1623,
       "roe": 65.636,
@@ -2993,7 +2993,7 @@
       "dividendYield": 0.6863,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:01+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:29+00:00",
       "pe": 33.324066,
       "forwardPe": 21.139301,
       "peg": 1.55,
@@ -3010,7 +3010,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:01+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:29+00:00"
     },
     "SMCI": {
       "symbol": "SMCI",
@@ -3076,7 +3076,7 @@
       "changePercent": -1.16,
       "volume": 16877600,
       "marketCap": 16909181712.074717,
-      "quoteUpdatedAt": "2027-01-01T21:56:04+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:31+00:00",
       "revenue": 19945832000.0,
       "revenueGrowth": 297.5023,
       "roe": 32.368,
@@ -3084,13 +3084,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:04+00:00",
-      "pe": 5.4113927,
-      "forwardPe": 3.6648355,
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:31+00:00",
+      "pe": 5.588235,
+      "forwardPe": 3.6932726,
       "peg": 0.06,
       "profitMargin": 6.77,
       "operatingMargin": 8.33,
-      "eps": 4.74,
+      "eps": 4.59,
       "week52High": 51.4,
       "week52Low": 19.48,
       "week52PositionPercent": 19.3,
@@ -3101,7 +3101,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:04+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:31+00:00"
     },
     "MU": {
       "symbol": "MU",
@@ -3110,6 +3110,13 @@
       "nameZh": "美光科技",
       "theme": "AI / 存储 / 半导体",
       "news": [
+        {
+          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+          "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+          "source": "Motley Fool",
+          "publishedAt": "2027-01-02T01:41:01Z",
+          "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
+        },
         {
           "title": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
           "summary": "Key TakeawaysMicron’s CEO said the company’s $250 billion US investment will create more than 90,000 jobs over time, including jobs at suppliers and partners. Memory prices squeezed PC margins at HP and Dell last quarter, and a Wall Street Journal reporter counts memory chips among the real cost shocks, so the jobs figure arrives at a useful time.",
@@ -3137,13 +3144,6 @@
           "source": "TIKR",
           "publishedAt": "2027-01-01T18:06:24Z",
           "url": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv"
-        },
-        {
-          "title": "Robots Will Have “10 Times the Memory” of Today’s Self-Driving Cars, Says Micron’s CEO. That’s Micron’s Next Wave",
-          "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra says robots will carry 10 times the memory of today’s driver-assist cars. He expects that wave of memory demand by the end of the decade.",
-          "source": "TIKR",
-          "publishedAt": "2027-01-01T17:56:32Z",
-          "url": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7"
         }
       ],
       "aiAnalysis": {
@@ -3167,7 +3167,7 @@
       "changePercent": -2.31,
       "volume": 26664600,
       "marketCap": 768879404456.9404,
-      "quoteUpdatedAt": "2027-01-01T21:56:06+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:34+00:00",
       "revenue": 63613000000.0,
       "revenueGrowth": 366.2684,
       "roe": 104.476,
@@ -3175,7 +3175,7 @@
       "dividendYield": 0.0882,
       "reportDate": "2026-11-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:06+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:34+00:00",
       "pe": 6.1341333,
       "forwardPe": 3.2688854,
       "peg": 0.08,
@@ -3192,7 +3192,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:06+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:34+00:00"
     },
     "ANET": {
       "symbol": "ANET",
@@ -3258,7 +3258,7 @@
       "changePercent": -2.24,
       "volume": 4638600,
       "marketCap": 288081005824.5371,
-      "quoteUpdatedAt": "2027-01-01T21:56:09+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:36+00:00",
       "revenue": 3657600000.0,
       "revenueGrowth": 58.4543,
       "roe": 33.519,
@@ -3266,13 +3266,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:09+00:00",
-      "pe": 61.131367,
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:36+00:00",
+      "pe": 59.38021,
       "forwardPe": 37.59152,
       "peg": 1.41,
       "profitMargin": 39.97,
       "operatingMargin": 43.83,
-      "eps": 3.73,
+      "eps": 3.84,
       "week52High": 238.28,
       "week52Low": 115.42,
       "week52PositionPercent": 91.6,
@@ -3283,7 +3283,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:09+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:36+00:00"
     },
     "VRT": {
       "symbol": "VRT",
@@ -3349,7 +3349,7 @@
       "changePercent": -2.15,
       "volume": 3317200,
       "marketCap": 67820693830.90784,
-      "quoteUpdatedAt": "2027-01-01T21:56:12+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:39+00:00",
       "revenue": 4312800000.0,
       "revenueGrowth": 61.178,
       "roe": 46.567,
@@ -3357,13 +3357,13 @@
       "dividendYield": 0.1641,
       "reportDate": "2026-09-30",
       "sector": "Industrials",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:12+00:00",
-      "pe": 32.921497,
-      "forwardPe": 17.837992,
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:39+00:00",
+      "pe": 35.36747,
+      "forwardPe": 17.739769,
       "peg": 0.5,
       "profitMargin": 16.0,
       "operatingMargin": 21.11,
-      "eps": 5.35,
+      "eps": 4.98,
       "week52High": 379.935,
       "week52Low": 158.77,
       "week52PositionPercent": 7.8,
@@ -3374,7 +3374,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:12+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:39+00:00"
     },
     "DELL": {
       "symbol": "DELL",
@@ -3383,6 +3383,13 @@
       "nameZh": "戴尔",
       "theme": "AI / 服务器 / 硬件",
       "news": [
+        {
+          "title": "Will AI Server Demand Change Dell Stock Narrative",
+          "summary": "Dell Technologies recently reported record demand for AI servers and infrastructure, supported by a large vetted AI backlog and strong ISG profitability, while also facing pressure from lower margin AI hardware, customer financing risks and higher component costs affecting its PC business. The same AI buildout lifting Dell Technologies' server revenue is compressing profitability, as mid single digit margin AI GPU systems and rising memory prices squeeze overall operating income and PC...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2027-01-02T01:11:00Z",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-server-demand-change-dell-011100510.html"
+        },
         {
           "title": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
           "summary": "Key TakeawaysMicron’s CEO said the company’s $250 billion US investment will create more than 90,000 jobs over time, including jobs at suppliers and partners. Memory prices squeezed PC margins at HP and Dell last quarter, and a Wall Street Journal reporter counts memory chips among the real cost shocks, so the jobs figure arrives at a useful time.",
@@ -3410,13 +3417,6 @@
           "source": "24/7 Wall St.",
           "publishedAt": "2027-01-01T16:04:28Z",
           "url": "https://247wallst.com/investing/2027/01/01/prediction-smci-stock-could-have-another-breakout-year/"
-        },
-        {
-          "title": "These Were the Hottest S&P 500 Stocks of 2026",
-          "summary": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
-          "source": "Kiplinger",
-          "publishedAt": "2026-12-31T21:57:36Z",
-          "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026"
         }
       ],
       "aiAnalysis": {
@@ -3440,14 +3440,14 @@
       "changePercent": -0.25,
       "volume": 3953400,
       "marketCap": 222975101360.93823,
-      "quoteUpdatedAt": "2027-01-01T21:56:14+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:41+00:00",
       "revenue": 54937000000.0,
       "revenueGrowth": 103.4327,
       "grossMargin": 20.131,
       "dividendYield": 0.6753,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:14+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:41+00:00",
       "pe": 15.075886,
       "forwardPe": 10.237598,
       "peg": 0.56,
@@ -3464,7 +3464,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:14+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:41+00:00"
     },
     "CNQ.TO": {
       "symbol": "CNQ.TO",
@@ -3516,7 +3516,7 @@
       "changePercent": 0.9,
       "volume": 8996000,
       "marketCap": 137208460873.56567,
-      "quoteUpdatedAt": "2027-01-01T21:56:17+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:44+00:00",
       "revenue": 15643000000.0,
       "revenueGrowth": 41.3098,
       "roe": 32.385,
@@ -3524,13 +3524,13 @@
       "dividendYield": 3.7081,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:17+00:00",
-      "pe": 9.88563,
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:44+00:00",
+      "pe": 10.123123,
       "forwardPe": 11.248965,
       "peg": 0.45,
       "profitMargin": 29.51,
       "operatingMargin": 30.67,
-      "eps": 6.82,
+      "eps": 6.66,
       "week52High": 78.6,
       "week52Low": 41.68,
       "week52PositionPercent": 69.7,
@@ -3541,7 +3541,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:17+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:44+00:00"
     },
     "TRP.TO": {
       "symbol": "TRP.TO",
@@ -3600,7 +3600,7 @@
       "changePercent": -1.51,
       "volume": 8261500,
       "marketCap": 101551440519.22229,
-      "quoteUpdatedAt": "2027-01-01T21:56:20+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:47+00:00",
       "revenue": 4030000000.0,
       "revenueGrowth": 8.8013,
       "roe": 12.145,
@@ -3608,9 +3608,9 @@
       "dividendYield": 3.6028,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:20+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:47+00:00",
       "pe": 26.274933,
-      "forwardPe": 24.66643,
+      "forwardPe": 24.665243,
       "peg": 1.85,
       "profitMargin": 25.05,
       "operatingMargin": 45.03,
@@ -3625,7 +3625,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:20+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:47+00:00"
     },
     "PPL.TO": {
       "symbol": "PPL.TO",
@@ -3655,7 +3655,7 @@
       "changePercent": -0.78,
       "volume": 1064300,
       "marketCap": 43927416460.05249,
-      "quoteUpdatedAt": "2027-01-01T21:56:22+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:50+00:00",
       "revenue": 2179000000.0,
       "revenueGrowth": 21.6639,
       "roe": 12.102,
@@ -3663,7 +3663,7 @@
       "dividendYield": 3.8594,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:22+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:50+00:00",
       "pe": 22.681683,
       "forwardPe": 23.493658,
       "peg": 2.06,
@@ -3680,7 +3680,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:22+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:50+00:00"
     },
     "CEG": {
       "symbol": "CEG",
@@ -3689,6 +3689,13 @@
       "nameZh": "Constellation Energy",
       "theme": "AI / 电力 / 核能",
       "news": [
+        {
+          "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+          "summary": "AI data centers are quietly turning the power grid into the next investment story, as regions like PJM race to secure enough electricity for servers that never sleep. That surge in demand creates real pressure on bills, regulators, and infrastructure, and also fresh openings for listed companies tied to generation and transmission. This article unpacks that tension and spotlights 3 U.S. electric utility and grid stocks exposed to the same news driving this shift. The stocks highlighted below...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2027-01-02T01:12:01Z",
+          "url": "https://finance.yahoo.com/energy/articles/3-u-utility-stocks-ai-011201850.html"
+        },
         {
           "title": "NRG's AI Plant Costs Five Times Its Spare Cash",
           "summary": "The easy way to read NRG Energy's new deal is as a win in the race to power AI. A large cloud and AI company has signed a 15-year contract for power from a gas plant NRG plans to build in Texas. But NRG expects the plant to cost about $3.2 billion and to start running in late 2029, so NRG pays first and collects later. NRG's own cash figures say it can't carry that bill from spare cash, so for owners this deal is a test of the balance sheet as much as a growth story.",
@@ -3716,13 +3723,6 @@
           "source": "TIKR",
           "publishedAt": "2026-12-31T05:18:34Z",
           "url": "https://www.tikr.com/blog/opinion-most-of-the-data-center-load-wont-show-up-in-2027-thats-a-problem-for-constellation-and-vistra?ref=yahoofinance&tlnk=yf-261231-566jhgwj"
-        },
-        {
-          "title": "Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160?",
-          "summary": "Key TakeawaysVistra stock is down 14% over the past year, most of it since June, as the post-midterm backlash against AI data centers hit power stocks, Constellation Energy and Oklo included. Vistra’s business kept improving: third-quarter adjusted EBITDA rose more than 50%, and Amazon signed a 20-year deal for its Beaver Valley nuclear plant.",
-          "source": "TIKR",
-          "publishedAt": "2026-12-31T00:20:21Z",
-          "url": "https://www.tikr.com/blog/vistra-is-down-14-in-a-year-what-will-it-take-to-get-vst-stock-back-to-160?ref=yahoofinance&tlnk=yf-261231-hc4jqccq"
         }
       ],
       "aiAnalysis": {
@@ -3746,7 +3746,7 @@
       "changePercent": -1.4,
       "volume": 1659000,
       "marketCap": 93949796560.896,
-      "quoteUpdatedAt": "2027-01-01T21:56:25+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:52+00:00",
       "revenue": 9550000000.0,
       "revenueGrowth": 45.3577,
       "roe": 18.344,
@@ -3754,9 +3754,9 @@
       "dividendYield": 0.6392,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:25+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:52+00:00",
       "pe": 21.479101,
-      "forwardPe": 19.969522,
+      "forwardPe": 19.966642,
       "peg": 0.66,
       "profitMargin": 12.76,
       "operatingMargin": 17.94,
@@ -3771,7 +3771,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:25+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:52+00:00"
     },
     "NEE": {
       "symbol": "NEE",
@@ -3837,7 +3837,7 @@
       "changePercent": -1.11,
       "volume": 7163500,
       "marketCap": 172503422530.25,
-      "quoteUpdatedAt": "2027-01-01T21:56:28+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:55+00:00",
       "revenue": 8090000000.0,
       "revenueGrowth": 1.5566,
       "roe": 14.064,
@@ -3845,13 +3845,13 @@
       "dividendYield": 3.0298,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:28+00:00",
-      "pe": 14.819819,
-      "forwardPe": 18.823147,
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:55+00:00",
+      "pe": 14.740144,
+      "forwardPe": 18.82444,
       "peg": 0.41,
       "profitMargin": 40.37,
       "operatingMargin": 30.03,
-      "eps": 5.55,
+      "eps": 5.58,
       "week52High": 98.75,
       "week52Low": 74.41,
       "week52PositionPercent": 32.2,
@@ -3862,7 +3862,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:28+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:55+00:00"
     },
     "TECK.B.TO": {
       "symbol": "TECK.B.TO",
@@ -3928,7 +3928,7 @@
       "changePercent": 4.65,
       "volume": 1141687,
       "marketCap": 35820388160.92337,
-      "quoteUpdatedAt": "2027-01-01T21:56:33+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:00+00:00",
       "revenue": 4517000000.0,
       "revenueGrowth": 33.4417,
       "roe": 13.577,
@@ -3936,7 +3936,7 @@
       "dividendYield": 0.6852,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:33+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:00+00:00",
       "pe": 9.415484,
       "forwardPe": 13.503386,
       "peg": 0.26,
@@ -3953,7 +3953,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:33+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:00+00:00"
     },
     "FCX": {
       "symbol": "FCX",
@@ -4019,7 +4019,7 @@
       "changePercent": 12.6,
       "volume": 42517600,
       "marketCap": 80786897619.4307,
-      "quoteUpdatedAt": "2027-01-01T21:56:36+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:03+00:00",
       "revenue": 7546000000.0,
       "revenueGrowth": 8.2329,
       "roe": 15.719,
@@ -4027,7 +4027,7 @@
       "dividendYield": 1.0657,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:36+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:03+00:00",
       "pe": 23.65546,
       "forwardPe": 13.849155,
       "peg": 19.29,
@@ -4044,7 +4044,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:36+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:03+00:00"
     },
     "NEM": {
       "symbol": "NEM",
@@ -4110,7 +4110,7 @@
       "changePercent": 1.34,
       "volume": 3451300,
       "marketCap": 110102514779.38408,
-      "quoteUpdatedAt": "2027-01-01T21:56:39+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:06+00:00",
       "revenue": 6363000000.0,
       "revenueGrowth": 15.1883,
       "roe": 27.259,
@@ -4118,7 +4118,7 @@
       "dividendYield": 0.9816,
       "reportDate": "2026-09-30",
       "sector": "Basic Materials",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:39+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:06+00:00",
       "pe": 12.291183,
       "forwardPe": 10.650382,
       "peg": 0.43,
@@ -4135,7 +4135,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:39+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:06+00:00"
     },
     "BNS.TO": {
       "symbol": "BNS.TO",
@@ -4197,11 +4197,11 @@
       },
       "currency": "CAD",
       "price": 115.08000183105469,
-      "change": -1.1599960327148438,
-      "changePercent": -1.0,
+      "change": -1.1399993896484375,
+      "changePercent": -0.98,
       "volume": 4125700,
       "marketCap": 139271199291.04437,
-      "quoteUpdatedAt": "2027-01-01T21:56:41+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:09+00:00",
       "revenue": 10172000000.0,
       "revenueGrowth": 3.7642,
       "roe": 12.088,
@@ -4209,7 +4209,7 @@
       "dividendYield": 3.8929,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:41+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:09+00:00",
       "pe": 14.137591,
       "forwardPe": 11.051655,
       "peg": 12.65,
@@ -4226,7 +4226,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:41+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:09+00:00"
     },
     "BMO.TO": {
       "symbol": "BMO.TO",
@@ -4292,7 +4292,7 @@
       "changePercent": -1.09,
       "volume": 1152400,
       "marketCap": 145996454247.21704,
-      "quoteUpdatedAt": "2027-01-01T21:56:44+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:11+00:00",
       "revenue": 9670000000.0,
       "revenueGrowth": 3.5221,
       "roe": 10.757,
@@ -4300,13 +4300,13 @@
       "dividendYield": 3.1956,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:44+00:00",
-      "pe": 16.656693,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:11+00:00",
+      "pe": 16.762281,
       "forwardPe": 11.510727,
       "peg": 8.94,
       "profitMargin": 26.04,
       "operatingMargin": 38.62,
-      "eps": 12.7,
+      "eps": 12.62,
       "week52High": 259.2,
       "week52Low": 178.31,
       "week52PositionPercent": 41.1,
@@ -4317,7 +4317,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:44+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:11+00:00"
     },
     "CM.TO": {
       "symbol": "CM.TO",
@@ -4383,7 +4383,7 @@
       "changePercent": -1.19,
       "volume": 2616400,
       "marketCap": 133289944359.94278,
-      "quoteUpdatedAt": "2027-01-01T21:56:47+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:14+00:00",
       "revenue": 8183000000.0,
       "revenueGrowth": 8.0121,
       "roe": 15.57,
@@ -4391,13 +4391,13 @@
       "dividendYield": 3.0189,
       "reportDate": "2026-10-31",
       "sector": "Financial Services",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:47+00:00",
-      "pe": 13.960488,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:14+00:00",
+      "pe": 14.160305,
       "forwardPe": 11.8206415,
       "peg": 1.58,
       "profitMargin": 33.58,
       "operatingMargin": 42.05,
-      "eps": 10.63,
+      "eps": 10.48,
       "week52High": 172.87,
       "week52Low": 124.47,
       "week52PositionPercent": 49.4,
@@ -4408,7 +4408,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:47+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:14+00:00"
     },
     "JNJ": {
       "symbol": "JNJ",
@@ -4473,14 +4473,14 @@
       "changePercent": -0.36,
       "volume": 4583700,
       "marketCap": 618895387470.1064,
-      "quoteUpdatedAt": "2027-01-01T21:56:50+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:17+00:00",
       "revenue": 25399000000.0,
       "revenueGrowth": 5.86,
       "grossMargin": 67.775,
       "dividendYield": 2.0693,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:50+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:17+00:00",
       "pe": 39.01214,
       "forwardPe": 22.862402,
       "peg": 7.29,
@@ -4497,7 +4497,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:50+00:00",
+      "newsUpdatedAt": "2027-01-02T03:13:17+00:00",
       "roe": 20.018
     },
     "UNH": {
@@ -4564,7 +4564,7 @@
       "changePercent": 0.32,
       "volume": 3552300,
       "marketCap": 313697521579.98804,
-      "quoteUpdatedAt": "2027-01-01T21:56:52+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:20+00:00",
       "revenue": 112694000000.0,
       "revenueGrowth": -0.4127,
       "roe": 15.773,
@@ -4572,7 +4572,7 @@
       "dividendYield": 2.6193,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:52+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:20+00:00",
       "pe": 19.982876,
       "forwardPe": 14.813292,
       "peg": 11.9,
@@ -4589,7 +4589,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:52+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:20+00:00"
     },
     "MRK": {
       "symbol": "MRK",
@@ -4655,7 +4655,7 @@
       "changePercent": 0.16,
       "volume": 6777600,
       "marketCap": 338700103569.65344,
-      "quoteUpdatedAt": "2027-01-01T21:56:55+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:22+00:00",
       "revenue": 18085000000.0,
       "revenueGrowth": 4.6828,
       "roe": 5.057,
@@ -4663,13 +4663,13 @@
       "dividendYield": 2.4965,
       "reportDate": "2026-09-30",
       "sector": "Healthcare",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:55+00:00",
-      "pe": 137.39,
-      "forwardPe": 15.325205,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:22+00:00",
+      "pe": 138.77777,
+      "forwardPe": 15.494267,
       "peg": 10.28,
       "profitMargin": 3.64,
       "operatingMargin": 35.16,
-      "eps": 1.0,
+      "eps": 0.99,
       "week52High": 156.92,
       "week52Low": 104.43,
       "week52PositionPercent": 62.8,
@@ -4680,7 +4680,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:55+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:22+00:00"
     },
     "XQQ.TO": {
       "symbol": "XQQ.TO",
@@ -4725,9 +4725,9 @@
       "changePercent": -1.13,
       "volume": 159900,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:01+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:28+00:00",
       "dividendYield": 0.5103,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:01+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:28+00:00",
       "pe": 24.819092,
       "week52High": 76.14,
       "week52Low": 56.0,
@@ -4739,7 +4739,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:01+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:28+00:00"
     },
     "SMH": {
       "symbol": "SMH",
@@ -4805,10 +4805,10 @@
       "changePercent": -1.28,
       "volume": 6791400,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:03+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:30+00:00",
       "dividendYield": 0.3276,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:03+00:00",
-      "pe": 23.272556,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:30+00:00",
+      "pe": 28.025833,
       "week52High": 671.83,
       "week52Low": 359.86,
       "week52PositionPercent": 22.8,
@@ -4819,7 +4819,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:03+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:30+00:00"
     },
     "SPCX": {
       "symbol": "SPCX",
@@ -4945,7 +4945,7 @@
       "changePercent": -1.12,
       "volume": 12194600,
       "marketCap": 139875370803.49457,
-      "quoteUpdatedAt": "2027-01-01T21:57:08+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:35+00:00",
       "revenue": 3155200000.0,
       "revenueGrowth": 52.0945,
       "roe": 8.645,
@@ -4953,9 +4953,9 @@
       "dividendYield": 0.1543,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:08+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:35+00:00",
       "pe": 97.212494,
-      "forwardPe": 17.974562,
+      "forwardPe": 17.948532,
       "peg": 17.9,
       "profitMargin": 13.59,
       "operatingMargin": 18.0,
@@ -4970,7 +4970,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:08+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:35+00:00"
     },
     "COHR": {
       "symbol": "COHR",
@@ -5036,7 +5036,7 @@
       "changePercent": -1.61,
       "volume": 3485000,
       "marketCap": 47163724201.094345,
-      "quoteUpdatedAt": "2027-01-01T21:57:12+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:38+00:00",
       "revenue": 2370324000.0,
       "revenueGrowth": 49.8898,
       "roe": 9.271,
@@ -5044,7 +5044,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:12+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:38+00:00",
       "pe": 49.57764,
       "forwardPe": 15.167091,
       "peg": 3.48,
@@ -5061,7 +5061,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:12+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:38+00:00"
     },
     "EQIX": {
       "symbol": "EQIX",
@@ -5127,7 +5127,7 @@
       "changePercent": -1.61,
       "volume": 410900,
       "marketCap": 103860520111.91162,
-      "quoteUpdatedAt": "2027-01-01T21:57:15+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:41+00:00",
       "revenue": 2571000000.0,
       "revenueGrowth": 11.0104,
       "roe": 11.45,
@@ -5135,13 +5135,13 @@
       "dividendYield": 1.9672,
       "reportDate": "2026-09-30",
       "sector": "Real Estate",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:15+00:00",
-      "pe": 63.937843,
-      "forwardPe": 51.51232,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:41+00:00",
+      "pe": 63.016216,
+      "forwardPe": 51.314953,
       "peg": 2.2,
       "profitMargin": 16.24,
       "operatingMargin": 24.54,
-      "eps": 16.41,
+      "eps": 16.65,
       "week52High": 1128.68,
       "week52Low": 755.4,
       "week52PositionPercent": 78.7,
@@ -5152,7 +5152,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:15+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:41+00:00"
     },
     "DLR": {
       "symbol": "DLR",
@@ -5218,7 +5218,7 @@
       "changePercent": -1.41,
       "volume": 1377700,
       "marketCap": 63380934884.69641,
-      "quoteUpdatedAt": "2027-01-01T21:57:17+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:43+00:00",
       "revenue": 1902418000.0,
       "revenueGrowth": 20.6174,
       "roe": 3.339,
@@ -5226,7 +5226,7 @@
       "dividendYield": 2.9129,
       "reportDate": "2026-09-30",
       "sector": "Real Estate",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:17+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:43+00:00",
       "pe": 70.68777,
       "forwardPe": 56.056534,
       "peg": 835.55,
@@ -5243,7 +5243,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:17+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:43+00:00"
     },
     "NOW": {
       "symbol": "NOW",
@@ -5309,7 +5309,7 @@
       "changePercent": 0.59,
       "volume": 16369300,
       "marketCap": 84725161859.27582,
-      "quoteUpdatedAt": "2027-01-01T21:57:20+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:46+00:00",
       "revenue": 4106000000.0,
       "revenueGrowth": 20.5166,
       "roe": 11.846,
@@ -5317,7 +5317,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:20+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:46+00:00",
       "pe": 58.726616,
       "forwardPe": 17.057314,
       "peg": 1.3,
@@ -5334,7 +5334,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:20+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:46+00:00"
     },
     "SNOW": {
       "symbol": "SNOW",
@@ -5400,7 +5400,7 @@
       "changePercent": 1.76,
       "volume": 4013400,
       "marketCap": 111419355651.85547,
-      "quoteUpdatedAt": "2027-01-01T21:57:23+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:49+00:00",
       "revenue": 1735375000.0,
       "revenueGrowth": 43.0754,
       "roe": -58.231,
@@ -5408,7 +5408,7 @@
       "dividendYield": 0.0,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:23+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:49+00:00",
       "forwardPe": 99.22693,
       "peg": 4.4617,
       "profitMargin": -17.22,
@@ -5424,7 +5424,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:23+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:49+00:00"
     },
     "DDOG": {
       "symbol": "DDOG",
@@ -5490,7 +5490,7 @@
       "changePercent": -1.53,
       "volume": 5697500,
       "marketCap": 72472068515.30983,
-      "quoteUpdatedAt": "2027-01-01T21:57:25+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:51+00:00",
       "revenue": 1197090000.0,
       "revenueGrowth": 35.165,
       "roe": 6.426,
@@ -5498,13 +5498,13 @@
       "dividendYield": 0.0,
       "reportDate": "2026-09-30",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:25+00:00",
-      "pe": 278.79166,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:51+00:00",
+      "pe": 274.9726,
       "forwardPe": 62.76716,
       "peg": 6.33,
       "profitMargin": 6.12,
       "operatingMargin": 2.36,
-      "eps": 0.72,
+      "eps": 0.73,
       "week52High": 300.68,
       "week52Low": 98.01,
       "week52PositionPercent": 50.7,
@@ -5515,7 +5515,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:25+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:51+00:00"
     },
     "AMAT": {
       "symbol": "AMAT",
@@ -5581,7 +5581,7 @@
       "changePercent": -1.33,
       "volume": 5413700,
       "marketCap": 225307388236.2473,
-      "quoteUpdatedAt": "2027-01-01T21:57:28+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:54+00:00",
       "revenue": 10409000000.0,
       "revenueGrowth": 53.0735,
       "roe": 43.37,
@@ -5589,13 +5589,13 @@
       "dividendYield": 0.7162,
       "reportDate": "2026-10-31",
       "sector": "Technology",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:28+00:00",
-      "pe": 23.177326,
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:54+00:00",
+      "pe": 22.681458,
       "forwardPe": 11.5441,
       "peg": 1.56,
       "profitMargin": 29.29,
       "operatingMargin": 32.94,
-      "eps": 12.35,
+      "eps": 12.62,
       "week52High": 739.67,
       "week52Low": 265.1,
       "week52PositionPercent": 4.5,
@@ -5606,7 +5606,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:28+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:54+00:00"
     },
     "VST": {
       "symbol": "VST",
@@ -5615,6 +5615,13 @@
       "nameZh": "Vistra",
       "theme": "AI / 电力 / 独立发电",
       "news": [
+        {
+          "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+          "summary": "AI data centers are quietly turning the power grid into the next investment story, as regions like PJM race to secure enough electricity for servers that never sleep. That surge in demand creates real pressure on bills, regulators, and infrastructure, and also fresh openings for listed companies tied to generation and transmission. This article unpacks that tension and spotlights 3 U.S. electric utility and grid stocks exposed to the same news driving this shift. The stocks highlighted below...",
+          "source": "Simply Wall St.",
+          "publishedAt": "2027-01-02T01:12:01Z",
+          "url": "https://finance.yahoo.com/energy/articles/3-u-utility-stocks-ai-011201850.html"
+        },
         {
           "title": "NRG's AI Plant Costs Five Times Its Spare Cash",
           "summary": "The easy way to read NRG Energy's new deal is as a win in the race to power AI. A large cloud and AI company has signed a 15-year contract for power from a gas plant NRG plans to build in Texas. But NRG expects the plant to cost about $3.2 billion and to start running in late 2029, so NRG pays first and collects later. NRG's own cash figures say it can't carry that bill from spare cash, so for owners this deal is a test of the balance sheet as much as a growth story.",
@@ -5642,13 +5649,6 @@
           "source": "24/7 Wall St.",
           "publishedAt": "2026-12-31T13:07:12Z",
           "url": "https://247wallst.com/investing/2026/12/31/nrg-stock-is-having-its-worst-year-since-2015-even-as-a-tech-giant-talks-about-2-4-gw-more/"
-        },
-        {
-          "title": "Amazon’s 20-Year Nuclear Deal Could Make This Energy Stock the Next Big Winner",
-          "summary": "Amazon's growing appetite for nuclear power could strengthen Vistra's earnings power and put its existing nuclear fleet in the spotlight.",
-          "source": "Barchart",
-          "publishedAt": "2026-12-31T12:30:03Z",
-          "url": "https://www.barchart.com/story/news/9492015/amazons-20-year-nuclear-deal-could-make-this-energy-stock-the-next-big-winner"
         }
       ],
       "aiAnalysis": {
@@ -5672,7 +5672,7 @@
       "changePercent": -2.5,
       "volume": 3191000,
       "marketCap": 47067252152.6391,
-      "quoteUpdatedAt": "2027-01-01T21:57:30+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:56+00:00",
       "revenue": 6347000000.0,
       "revenueGrowth": 27.6805,
       "roe": 46.329,
@@ -5680,7 +5680,7 @@
       "dividendYield": 0.662,
       "reportDate": "2026-09-30",
       "sector": "Utilities",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:30+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:56+00:00",
       "pe": 18.74054,
       "forwardPe": 14.101521,
       "peg": 1.72,
@@ -5697,7 +5697,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:30+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:56+00:00"
     },
     "GEV": {
       "symbol": "GEV",
@@ -5763,7 +5763,7 @@
       "changePercent": -0.71,
       "volume": 1525500,
       "marketCap": 210862923002.32727,
-      "quoteUpdatedAt": "2027-01-01T21:57:33+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:13:59+00:00",
       "revenue": 12642000000.0,
       "revenueGrowth": 26.8131,
       "roe": 93.035,
@@ -5771,7 +5771,7 @@
       "dividendYield": 0.251,
       "reportDate": "2026-09-30",
       "sector": "Industrials",
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:33+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:13:59+00:00",
       "pe": 20.915726,
       "forwardPe": 30.035719,
       "peg": 0.04,
@@ -5788,7 +5788,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:33+00:00"
+      "newsUpdatedAt": "2027-01-02T03:13:59+00:00"
     },
     "ZNQ.TO": {
       "symbol": "ZNQ.TO",
@@ -5818,9 +5818,9 @@
       "changePercent": -0.88,
       "volume": 7600,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:38+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:14:04+00:00",
       "dividendYield": 0.4683,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:38+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:14:04+00:00",
       "week52High": 144.14,
       "week52Low": 102.84,
       "week52PositionPercent": 58.1,
@@ -5831,7 +5831,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:38+00:00"
+      "newsUpdatedAt": "2027-01-02T03:14:04+00:00"
     },
     "ZQQ.TO": {
       "symbol": "ZQQ.TO",
@@ -5861,9 +5861,9 @@
       "changePercent": -1.04,
       "volume": 46300,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:40+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:14:06+00:00",
       "dividendYield": 0.5457,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:40+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:14:06+00:00",
       "week52High": 211.42,
       "week52Low": 155.32,
       "week52PositionPercent": 47.8,
@@ -5874,7 +5874,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:40+00:00"
+      "newsUpdatedAt": "2027-01-02T03:14:06+00:00"
     },
     "TEC.TO": {
       "symbol": "TEC.TO",
@@ -5904,9 +5904,9 @@
       "changePercent": -1.0,
       "volume": 81900,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:42+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:14:09+00:00",
       "dividendYield": 0.0774,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:42+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:14:09+00:00",
       "pe": 24.480812,
       "week52High": 66.99,
       "week52Low": 46.13,
@@ -5918,7 +5918,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:42+00:00"
+      "newsUpdatedAt": "2027-01-02T03:14:09+00:00"
     },
     "XIT.TO": {
       "symbol": "XIT.TO",
@@ -5963,9 +5963,9 @@
       "changePercent": -1.14,
       "volume": 5800,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:45+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:14:12+00:00",
       "dividendYield": 0.0283,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:45+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:14:12+00:00",
       "pe": 31.094427,
       "week52High": 86.55,
       "week52Low": 58.78,
@@ -5977,7 +5977,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:45+00:00"
+      "newsUpdatedAt": "2027-01-02T03:14:12+00:00"
     },
     "XCHP.TO": {
       "symbol": "XCHP.TO",
@@ -6022,9 +6022,9 @@
       "changePercent": -1.28,
       "volume": 37200,
       "marketCap": null,
-      "quoteUpdatedAt": "2027-01-01T21:57:48+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:14:14+00:00",
       "dividendYield": 0.079,
-      "fundamentalsUpdatedAt": "2027-01-01T21:57:48+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:14:14+00:00",
       "pe": 23.820866,
       "week52High": 161.33,
       "week52Low": 73.38,
@@ -6036,7 +6036,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:57:48+00:00"
+      "newsUpdatedAt": "2027-01-02T03:14:14+00:00"
     },
     "CCO.TO": {
       "symbol": "CCO.TO",
@@ -6102,7 +6102,7 @@
       "changePercent": 0.92,
       "volume": 687000,
       "marketCap": 41528068883.079414,
-      "quoteUpdatedAt": "2027-01-01T21:56:30+00:00",
+      "quoteUpdatedAt": "2027-01-02T03:12:58+00:00",
       "revenue": 619064000.0,
       "revenueGrowth": 0.7337,
       "roe": 5.676,
@@ -6110,7 +6110,7 @@
       "dividendYield": 0.2517,
       "reportDate": "2026-09-30",
       "sector": "Energy",
-      "fundamentalsUpdatedAt": "2027-01-01T21:56:30+00:00",
+      "fundamentalsUpdatedAt": "2027-01-02T03:12:58+00:00",
       "pe": 104.78021,
       "forwardPe": 40.50174,
       "peg": 1.77,
@@ -6127,7 +6127,7 @@
         "yfinance:news"
       ],
       "status": "ok",
-      "newsUpdatedAt": "2027-01-01T21:56:30+00:00"
+      "newsUpdatedAt": "2027-01-02T03:12:58+00:00"
     }
   }
 }
